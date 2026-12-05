@@ -172,6 +172,7 @@ def convert(c: dict, report_date: str) -> dict | None:
         return found
 
     foods = places(c.get("foods"), "맛집")
+    cafes = places(c.get("cafes"), "카페")
     lodgings = places(c.get("lodgings"), "숙소")
 
     food_center = foods[0] if foods else end
@@ -191,6 +192,7 @@ def convert(c: dict, report_date: str) -> dict | None:
         "landmarkZone": {"lat": end["lat"], "lon": end["lon"], "radiusM": 10000},
         "lodgingZone": {"lat": lodge_center["lat"], "lon": lodge_center["lon"], "radiusM": 10000} if tier == "OVERNIGHT" else None,
         "fixedFoods": foods,
+        "fixedCafes": cafes,
         "fixedLodgings": lodgings,
         "season": c.get("season"),
         "tags": [c.get("type") or "riding"],
@@ -234,7 +236,7 @@ def main() -> int:
                     log(f"  = '{course['title']}': 더 최신 리포트 값이 있어 유지")
                     continue
                 merged[course["id"]] = course
-                log(f"  + '{course['title']}' 반영 (경유 {len(course['waypoints'])} · 맛집 {len(course['fixedFoods'])})")
+                log(f"  + '{course['title']}' 반영 (경유 {len(course['waypoints'])} · 맛집 {len(course['fixedFoods'])} · 카페 {len(course['fixedCafes'])})")
 
     # 처음 들어온 날짜는 유지
     for cid, c in merged.items():
