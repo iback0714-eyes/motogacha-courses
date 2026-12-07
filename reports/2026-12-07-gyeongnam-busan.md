@@ -361,7 +361,16 @@
         "야간 가로등이 적어 속도를 낮추고 해무 낀 날은 전조등 점등"
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=bZfEDWHdiUE",
-      "lodgings": []
+      "lodgings": [
+        {
+          "name": "아몬드호텔",
+          "address": "경남 창원시 마산합포구 월영동11길 19",
+          "kakaoPlaceId": "1007442850",
+          "category": "호텔",
+          "hours": null,
+          "note": "브룸라이더카페에서 4.3km, 마산 원도심. 055-241-1230"
+        }
+      ]
     },
     {
       "id": "jinhae-coastal-loop",
@@ -414,7 +423,16 @@
         "제덕·사도 방면 야간 가로등이 드물어 감속"
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=ElQ6d-yuvfs",
-      "lodgings": []
+      "lodgings": [
+        {
+          "name": "마당넓은펜션",
+          "address": "경남 창원시 진해구 우도로5번길 14",
+          "kakaoPlaceId": "1510338610",
+          "category": "펜션",
+          "hours": null,
+          "note": "코피카페(행암)에서 3.6km, 우도 안쪽 해안. 010-4029-3336"
+        }
+      ]
     },
     {
       "id": "geoje-windyhill-hakdong",
@@ -468,7 +486,16 @@
         "바다 안개 낀 날 시야 확보 주의"
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=-F1OuDmz1L4",
-      "lodgings": []
+      "lodgings": [
+        {
+          "name": "거제도 해금강펜션",
+          "address": "경남 거제시 남부면 함목길 13-1",
+          "kakaoPlaceId": "13311514",
+          "category": "펜션",
+          "hours": null,
+          "note": "카페 바람의언덕에서 1.1km, 남부면 해금강 방면. 010-4594-5854"
+        }
+      ]
     },
     {
       "id": "tongyeong-mireukdo-dalla",
@@ -518,7 +545,16 @@
         "동백 가로수 구간 겨울 결빙 주의"
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=wOeI6mFyWQY",
-      "lodgings": []
+      "lodgings": [
+        {
+          "name": "통영767",
+          "address": "경남 통영시 산양읍 달아1길 38",
+          "kakaoPlaceId": "826877821",
+          "category": "펜션",
+          "hours": null,
+          "note": "도착지 통영767카페와 같은 건물(달아공원 아래). 010-4473-1752"
+        }
+      ]
     },
     {
       "id": "namhae-mulmi-daraengi",
@@ -572,7 +608,16 @@
         "겨울 해안 바람 강함"
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=F1kh7ihaEhM",
-      "lodgings": []
+      "lodgings": [
+        {
+          "name": "브리앙뜨스파펜션",
+          "address": "경남 남해군 남면 남면로 788-38",
+          "kakaoPlaceId": "467785935",
+          "category": "펜션",
+          "hours": null,
+          "note": "고운동커피 남해점에서 0.9km, 남면로변. 010-9772-3400"
+        }
+      ]
     },
     {
       "id": "busan-gijang-songjeong",
@@ -604,7 +649,7 @@
         {
           "name": "수변최고돼지국밥 송정점",
           "address": "부산 해운대구 송정중앙로9번길 8",
-          "kakaoPlaceId": null,
+          "kakaoPlaceId": "1615039523",
           "category": "돼지국밥",
           "hours": "매일 08:30~21:30",
           "note": "전용 주차장 없음 — 송정 공영주차장 이용. 송정역 2번 출구 도보 8분"
@@ -614,7 +659,7 @@
         {
           "name": "웨이브온커피",
           "address": "부산 기장군 기장읍 해맞이로 286",
-          "kakaoPlaceId": null,
+          "kakaoPlaceId": "528293263",
           "category": "오션뷰 베이커리 카페",
           "hours": "매일 10:00~24:00",
           "note": "전용 주차장(웨이브온커피 주차장) 운영. 리뷰 1,000건 넘는 기장 대표 오션뷰 카페"
@@ -626,7 +671,16 @@
         "바다 안개·강풍 시 감속"
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=CyEqKTsfVrU",
-      "lodgings": []
+      "lodgings": [
+        {
+          "name": "비우담 기장점",
+          "address": "부산 기장군 장안읍 해맞이로 336",
+          "kakaoPlaceId": "1376038398",
+          "category": "펜션",
+          "hours": null,
+          "note": "웨이브온커피(오랑대)에서 0.5km. 0503-7150-0760"
+        }
+      ]
     },
     {
       "id": "sacheon-bito-samcheonpo",
@@ -680,7 +734,16 @@
         "굴철(11~3월) 주말 식당 대기 길다"
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=D56fQJEYw6k",
-      "lodgings": []
+      "lodgings": [
+        {
+          "name": "시엘로리조트",
+          "address": "경남 사천시 서포면 용궁로 211",
+          "kakaoPlaceId": "1619196202",
+          "category": "펜션",
+          "hours": null,
+          "note": "커피팀버(비토섬)에서 0.8km. 055-855-1700"
+        }
+      ]
     },
     {
       "id": "miryang-eoreumgol-unmunsan",
@@ -688,7 +751,7 @@
       "region": "경남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "season": null,
+      "season": "4-11",
       "intro": "밀양 얼음골 계곡을 따라 운문산 방면 고갯길을 오르내리는 영남알프스 입문 코스",
       "start": {
         "name": "가마솥에누룽지",
@@ -734,7 +797,16 @@
         "겨울 해발 고지 기온 급강하"
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=AjxIfvHi6Q8",
-      "lodgings": []
+      "lodgings": [
+        {
+          "name": "에버미라클호텔",
+          "address": "경남 밀양시 산내면 얼음골옛길 358-9",
+          "kakaoPlaceId": "1629735071",
+          "category": "호텔",
+          "hours": null,
+          "note": "카페미량에서 0.5km, 얼음골 계곡 입구. 055-351-0100"
+        }
+      ]
     },
     {
       "id": "hadong-hwagae-ssanggyesa",
@@ -766,7 +838,7 @@
         {
           "name": "섬진강맛집",
           "address": "경남 하동군 화개면 화개로 15",
-          "kakaoPlaceId": null,
+          "kakaoPlaceId": "155096492",
           "category": "제첩국·민물고기",
           "hours": "매일 11:00~19:00",
           "note": "화개장터 공영주차장 이용(도보 1분). 제첩국·민물고기"
@@ -788,7 +860,16 @@
         "쌍계사 주차장 만차 시 계곡길 갓길 정차 금지"
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=-uJIoAjzea8",
-      "lodgings": []
+      "lodgings": [
+        {
+          "name": "켄싱턴리조트 지리산하동",
+          "address": "경남 하동군 화개면 쌍계로 532-6",
+          "kakaoPlaceId": "26621351",
+          "category": "콘도·리조트",
+          "hours": null,
+          "note": "티카페하동에서 0.1km. 리조트 주차장 보유. 1588-9337"
+        }
+      ]
     },
     {
       "id": "uiryeong-hanwoosan-saxophone",
@@ -796,7 +877,7 @@
       "region": "경남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "season": null,
+      "season": "4-11",
       "intro": "의령 한우산 자락의 색소폰도로 커브를 오르내리고 가례면 카페에서 마무리하는 내륙 라이딩",
       "start": {
         "name": "초가산장",
@@ -842,7 +923,16 @@
         "겨울 응달 커브 결빙"
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=7qx5iJYcVWQ",
-      "lodgings": []
+      "lodgings": [
+        {
+          "name": "자굴산사랑펜션",
+          "address": "경남 의령군 가례면 가례로 885-28",
+          "kakaoPlaceId": "26918163",
+          "category": "펜션",
+          "hours": null,
+          "note": "카페모스에서 7.1km, 자굴산 자락. 055-574-3888"
+        }
+      ]
     }
   ]
 }
