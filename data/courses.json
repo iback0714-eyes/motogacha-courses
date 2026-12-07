@@ -1,6 +1,6 @@
 {
   "version": "2026-12-07",
-  "generatedAt": "2026-12-07T16:14:40+09:00",
+  "generatedAt": "2026-12-07T17:20:25+09:00",
   "courses": [
     {
       "id": "yeosu-dolsan-baekri-seomsum",
@@ -74,7 +74,17 @@
           "url": "http://place.map.kakao.com/186032184"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "나폴리펜션",
+          "lat": 34.73308707926386,
+          "lon": 127.74262770263053,
+          "category": "펜션",
+          "hours": null,
+          "note": "하얀파도(진두)에서 0.5km, 진두해안길. 061-644-6600",
+          "url": "http://place.map.kakao.com/1818860800"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -161,7 +171,17 @@
           "url": "http://place.map.kakao.com/2069226549"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "인천 리베라베리움호텔",
+          "lat": 37.485380296158965,
+          "lon": 126.56135996552237,
+          "category": "호텔",
+          "hours": null,
+          "note": "카페 리트리트에서 2.1km, 영종도 남단. 032-710-3323",
+          "url": "http://place.map.kakao.com/355388365"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -248,7 +268,17 @@
           "url": "http://place.map.kakao.com/576671147"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "노을연가",
+          "lat": 35.32332300474014,
+          "lon": 126.3792004706084,
+          "category": "펜션",
+          "hours": null,
+          "note": "카페뜰107에서 1.1km. 010-2767-7717",
+          "url": "http://place.map.kakao.com/12380824"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -344,7 +374,17 @@
           "url": "http://place.map.kakao.com/1702601234"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "미드미펜션",
+          "lat": 37.3827104572609,
+          "lon": 127.494978417973,
+          "category": "펜션",
+          "hours": null,
+          "note": "렉카페에서 3.5km, 금사면 산자락. 010-9528-1500",
+          "url": "http://place.map.kakao.com/26881816"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -440,8 +480,18 @@
           "url": "http://place.map.kakao.com/698419576"
         }
       ],
-      "fixedLodgings": [],
-      "season": null,
+      "fixedLodgings": [
+        {
+          "name": "산천펜션",
+          "lat": 37.4560449248768,
+          "lon": 127.386932586571,
+          "category": "펜션",
+          "hours": null,
+          "note": "카페로드러너에서 2.8km, 강하면 남한강변. 031-774-2249",
+          "url": "http://place.map.kakao.com/26634344"
+        }
+      ],
+      "season": "4-11",
       "tags": [
         "riding"
       ],
@@ -527,7 +577,17 @@
           "url": "http://place.map.kakao.com/323514025"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "명사십리해오름펜션",
+          "lat": 34.3274412966855,
+          "lon": 126.806043454958,
+          "category": "펜션",
+          "hours": null,
+          "note": "루트66에서 1.7km, 명사십리 해변. 061-552-8879",
+          "url": "http://place.map.kakao.com/23945742"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -605,8 +665,18 @@
           "url": "http://place.map.kakao.com/488576393"
         }
       ],
-      "fixedLodgings": [],
-      "season": null,
+      "fixedLodgings": [
+        {
+          "name": "자굴산사랑펜션",
+          "lat": 35.3857418215052,
+          "lon": 128.217024481612,
+          "category": "펜션",
+          "hours": null,
+          "note": "카페모스에서 7.1km, 자굴산 자락. 055-574-3888",
+          "url": "http://place.map.kakao.com/26918163"
+        }
+      ],
+      "season": "4-11",
       "tags": [
         "riding"
       ],
@@ -678,7 +748,17 @@
           "url": "http://place.map.kakao.com/1744141108"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "통영767",
+          "lat": 34.7701653633907,
+          "lon": 128.407463927406,
+          "category": "펜션",
+          "hours": null,
+          "note": "도착지 통영767카페와 같은 건물(달아공원 아래). 010-4473-1752",
+          "url": "http://place.map.kakao.com/826877821"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -765,8 +845,18 @@
           "url": "http://place.map.kakao.com/927875391"
         }
       ],
-      "fixedLodgings": [],
-      "season": null,
+      "fixedLodgings": [
+        {
+          "name": "강천산풍경펜션",
+          "lat": 35.4087248251718,
+          "lon": 127.069499795536,
+          "category": "펜션",
+          "hours": null,
+          "note": "다래에서 1.7km, 강천산 들머리. 063-652-2657",
+          "url": "http://place.map.kakao.com/13114430"
+        }
+      ],
+      "season": "4-11",
       "tags": [
         "riding"
       ],
@@ -774,6 +864,7 @@
       "cautions": [
         "단풍철 주말 강천산 진입로가 극심하게 정체된다",
         "계곡길은 그늘져 젖은 노면·낙엽이 오래 남는다",
+        "동절기(12~3월) 강천재 고갯길 결빙 — 순창군 제설 취약 고개로 지정된 구간, 서행",
         "군립공원 안은 이륜차 통행이 제한될 수 있다 — 입구 주차 후 도보"
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=3sX2XZvdAO8",
@@ -861,7 +952,17 @@
           "url": "http://place.map.kakao.com/546789093"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "스카이스위트",
+          "lat": 37.5213651082493,
+          "lon": 126.960795357747,
+          "category": "호텔",
+          "hours": null,
+          "note": "어반플랜트 한강대교점 바로 옆(0.1km). 전화번호 카카오맵 미표기",
+          "url": "http://place.map.kakao.com/1734207996"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -952,8 +1053,18 @@
           "url": "http://place.map.kakao.com/1915661772"
         }
       ],
-      "fixedLodgings": [],
-      "season": null,
+      "fixedLodgings": [
+        {
+          "name": "호텔 이매지너리",
+          "lat": 37.59513715729385,
+          "lon": 127.00040311104907,
+          "category": "호텔",
+          "hours": null,
+          "note": "다원에서 1.5km, 성북동 길상사 방향. 010-7287-1717",
+          "url": "http://place.map.kakao.com/725403301"
+        }
+      ],
+      "season": "4-11",
       "tags": [
         "riding"
       ],
@@ -1030,7 +1141,17 @@
           "url": "http://place.map.kakao.com/137389427"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "시엘로리조트",
+          "lat": 34.9665193205102,
+          "lon": 127.974162466825,
+          "category": "펜션",
+          "hours": null,
+          "note": "커피팀버(비토섬)에서 0.8km. 055-855-1700",
+          "url": "http://place.map.kakao.com/1619196202"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -1121,8 +1242,18 @@
           "url": "http://place.map.kakao.com/1857671932"
         }
       ],
-      "fixedLodgings": [],
-      "season": null,
+      "fixedLodgings": [
+        {
+          "name": "호텔더봄",
+          "lat": 37.8085777906942,
+          "lon": 127.25253817931,
+          "category": "호텔",
+          "hours": null,
+          "note": "블랙레빗라이더카페에서 3.3km, 금강로변. 031-532-5333",
+          "url": "http://place.map.kakao.com/517394682"
+        }
+      ],
+      "season": "4-11",
       "tags": [
         "riding"
       ],
@@ -1212,7 +1343,17 @@
           "url": "http://place.map.kakao.com/18924268"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "이안에서",
+          "lat": 37.8867410953603,
+          "lon": 126.795484505912,
+          "category": "펜션",
+          "hours": null,
+          "note": "온더레일에서 3.4km, 임진나루 인근. 0503-7152-8521",
+          "url": "http://place.map.kakao.com/801721706"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -1308,7 +1449,17 @@
           "url": "http://place.map.kakao.com/1012506923"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "펜션121",
+          "lat": 37.601165699297184,
+          "lon": 127.33094529429775,
+          "category": "펜션",
+          "hours": null,
+          "note": "카페대너리스 북한강지점에서 0.8km. 010-8931-2311",
+          "url": "http://place.map.kakao.com/1581467354"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -1386,7 +1537,17 @@
           "url": "http://place.map.kakao.com/221935482"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "브리앙뜨스파펜션",
+          "lat": 34.72662211051261,
+          "lon": 127.88412497563269,
+          "category": "펜션",
+          "hours": null,
+          "note": "고운동커피 남해점에서 0.9km, 남면로변. 010-9772-3400",
+          "url": "http://place.map.kakao.com/467785935"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -1473,8 +1634,18 @@
           "url": "http://place.map.kakao.com/1408341728"
         }
       ],
-      "fixedLodgings": [],
-      "season": null,
+      "fixedLodgings": [
+        {
+          "name": "덕유산펜션",
+          "lat": 35.898914306383,
+          "lon": 127.775768731305,
+          "category": "펜션",
+          "hours": null,
+          "note": "덕유산정원카페&마트에서 0.1km, 구천동 계곡길. 063-322-3074",
+          "url": "http://place.map.kakao.com/8886020"
+        }
+      ],
+      "season": "4-11",
       "tags": [
         "riding"
       ],
@@ -1551,8 +1722,18 @@
           "url": "http://place.map.kakao.com/116797877"
         }
       ],
-      "fixedLodgings": [],
-      "season": null,
+      "fixedLodgings": [
+        {
+          "name": "에버미라클호텔",
+          "lat": 35.577455910041934,
+          "lon": 128.9831401452263,
+          "category": "호텔",
+          "hours": null,
+          "note": "카페미량에서 0.5km, 얼음골 계곡 입구. 055-351-0100",
+          "url": "http://place.map.kakao.com/1629735071"
+        }
+      ],
+      "season": "4-11",
       "tags": [
         "riding"
       ],
@@ -1629,7 +1810,17 @@
           "url": "http://place.map.kakao.com/739382583"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "마당넓은펜션",
+          "lat": 35.0874879435526,
+          "lon": 128.721574423791,
+          "category": "펜션",
+          "hours": null,
+          "note": "코피카페(행암)에서 3.6km, 우도 안쪽 해안. 010-4029-3336",
+          "url": "http://place.map.kakao.com/1510338610"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -1715,8 +1906,18 @@
           "url": "http://place.map.kakao.com/390964849"
         }
       ],
-      "fixedLodgings": [],
-      "season": null,
+      "fixedLodgings": [
+        {
+          "name": "지상낙원펜션",
+          "lat": 35.82435209177114,
+          "lon": 127.3973653776468,
+          "category": "펜션",
+          "hours": null,
+          "note": "부기로와에서 3.5km, 모래재 아래 부귀면. 010-9132-7763",
+          "url": "http://place.map.kakao.com/1970796315"
+        }
+      ],
+      "season": "4-11",
       "tags": [
         "riding"
       ],
@@ -1793,7 +1994,17 @@
           "url": "http://place.map.kakao.com/526833293"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "전라해남땅끝마을펜션",
+          "lat": 34.29896460682246,
+          "lon": 126.52673173649397,
+          "category": "펜션",
+          "hours": null,
+          "note": "카페시작에서 0.2km, 땅끝마을 안. 010-2206-0441",
+          "url": "http://place.map.kakao.com/16032488"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -1871,7 +2082,17 @@
           "url": "http://place.map.kakao.com/616628837"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "켄싱턴리조트 지리산하동",
+          "lat": 35.2263328204144,
+          "lon": 127.64450902904,
+          "category": "콘도·리조트",
+          "hours": null,
+          "note": "티카페하동에서 0.1km. 리조트 주차장 보유. 1588-9337",
+          "url": "http://place.map.kakao.com/26621351"
+        }
+      ],
       "season": "3-11",
       "tags": [
         "riding"
@@ -1944,8 +2165,18 @@
           "url": "http://place.map.kakao.com/694536198"
         }
       ],
-      "fixedLodgings": [],
-      "season": null,
+      "fixedLodgings": [
+        {
+          "name": "지리산호수리조트",
+          "lat": 35.27993472036417,
+          "lon": 127.42616516640973,
+          "category": "펜션",
+          "hours": null,
+          "note": "카페구만에서 0.1km. 061-783-0011",
+          "url": "http://place.map.kakao.com/864196397"
+        }
+      ],
+      "season": "4-11",
       "tags": [
         "riding"
       ],
@@ -2031,7 +2262,17 @@
           "url": "http://place.map.kakao.com/1070019086"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "빛여울펜션",
+          "lat": 34.631888526086,
+          "lon": 127.477706185268,
+          "category": "펜션",
+          "hours": null,
+          "note": "카페마레에서 1.6km, 남열해변 안쪽. 061-832-0062",
+          "url": "http://place.map.kakao.com/1402835807"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -2109,7 +2350,17 @@
           "url": "http://place.map.kakao.com/1568331797"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "거제도 해금강펜션",
+          "lat": 34.740014207729146,
+          "lon": 128.65171820011824,
+          "category": "펜션",
+          "hours": null,
+          "note": "카페 바람의언덕에서 1.1km, 남부면 해금강 방면. 010-4594-5854",
+          "url": "http://place.map.kakao.com/13311514"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -2205,8 +2456,18 @@
           "url": "http://place.map.kakao.com/1727843177"
         }
       ],
-      "fixedLodgings": [],
-      "season": null,
+      "fixedLodgings": [
+        {
+          "name": "더스테이힐링파크",
+          "lat": 37.66181777794794,
+          "lon": 127.52435220633134,
+          "category": "콘도·리조트",
+          "hours": null,
+          "note": "마일409에서 3.1km. 031-580-3800",
+          "url": "http://place.map.kakao.com/1394026667"
+        }
+      ],
+      "season": "4-11",
       "tags": [
         "riding"
       ],
@@ -2301,7 +2562,17 @@
           "url": "http://place.map.kakao.com/1404024379"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "천사의아침펜션",
+          "lat": 37.59590736291668,
+          "lon": 126.45566636940065,
+          "category": "펜션",
+          "hours": null,
+          "note": "카페갈릴리에서 0.4km, 동막해변 뒤편. 032-937-9612",
+          "url": "http://place.map.kakao.com/11455254"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -2379,8 +2650,18 @@
           "url": "http://place.map.kakao.com/2002091136"
         }
       ],
-      "fixedLodgings": [],
-      "season": null,
+      "fixedLodgings": [
+        {
+          "name": "공감펜션",
+          "lat": 35.4138314823301,
+          "lon": 126.990174639594,
+          "category": "펜션",
+          "hours": null,
+          "note": "담만장에서 1.3km, 추월산 자락. 010-9885-9736",
+          "url": "http://place.map.kakao.com/413487902"
+        }
+      ],
+      "season": "4-11",
       "tags": [
         "riding"
       ],
@@ -2466,7 +2747,17 @@
           "url": "http://place.map.kakao.com/1570418656"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "아몬드호텔",
+          "lat": 35.180650577357795,
+          "lon": 128.56509554278338,
+          "category": "호텔",
+          "hours": null,
+          "note": "브룸라이더카페에서 4.3km, 마산 원도심. 055-241-1230",
+          "url": "http://place.map.kakao.com/1007442850"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -2544,7 +2835,17 @@
           "url": "http://place.map.kakao.com/528293263"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "비우담 기장점",
+          "lat": 35.3245606415374,
+          "lon": 129.274380163201,
+          "category": "펜션",
+          "hours": null,
+          "note": "웨이브온커피(오랑대)에서 0.5km. 0503-7150-0760",
+          "url": "http://place.map.kakao.com/1376038398"
+        }
+      ],
       "season": null,
       "tags": [
         "riding"
@@ -2569,8 +2870,8 @@
       "intro": "33.9km 새만금방조제를 건너 고군산군도 장자도, 부안 채석강·곰소까지 도는 서해안 1박 코스",
       "entry": {
         "name": "새만금방조제",
-        "lat": 35.8950832269423,
-        "lon": 126.516681385943
+        "lat": 35.9132098153197,
+        "lon": 126.5242150086
       },
       "waypoints": [
         {
@@ -2581,8 +2882,8 @@
       ],
       "exit": {
         "name": "채석강",
-        "lat": 35.6242356780005,
-        "lon": 126.466064101223
+        "lat": 35.6251469736233,
+        "lon": 126.468942365531
       },
       "foodZone": {
         "lat": 35.624250903459384,
@@ -2590,8 +2891,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 35.6242356780005,
-        "lon": 126.466064101223,
+        "lat": 35.6251469736233,
+        "lon": 126.468942365531,
         "radiusM": 10000
       },
       "lodgingZone": {
@@ -2735,7 +3036,17 @@
           "url": "http://place.map.kakao.com/1419028519"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "소금산빌리지",
+          "lat": 37.3675902429347,
+          "lon": 127.82310818953,
+          "category": "펜션",
+          "hours": null,
+          "note": "소금산 그랜드밸리 매표소에서 1.2km, 033-732-9954",
+          "url": "http://place.map.kakao.com/866238407"
+        }
+      ],
       "season": null,
       "tags": [
         "destination"
@@ -2832,7 +3143,17 @@
           "url": "http://place.map.kakao.com/1763391376"
         }
       ],
-      "fixedLodgings": [],
+      "fixedLodgings": [
+        {
+          "name": "STX리조트",
+          "lat": 36.56934201086135,
+          "lon": 127.96422072996063,
+          "category": "콘도·리조트",
+          "hours": null,
+          "note": "쌍룡계곡 도착지에서 2.5km. 리조트 부설 주차장 운영(카카오맵 주차장 별도 등록), 054-460-5000",
+          "url": "http://place.map.kakao.com/8002480"
+        }
+      ],
       "season": "4-11",
       "tags": [
         "riding"
