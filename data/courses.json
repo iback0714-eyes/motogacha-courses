@@ -1,7 +1,790 @@
 {
-  "version": "2026-12-05",
-  "generatedAt": "2026-12-05T23:04:17+09:00",
+  "version": "2026-12-07",
+  "generatedAt": "2026-12-07T15:33:32+09:00",
   "courses": [
+    {
+      "id": "uiryeong-hanwoosan-saxophone",
+      "title": "의령 한우산·색소폰도로",
+      "region": "경남",
+      "tier": "THREE_HOURS",
+      "type": "riding",
+      "courseKm": null,
+      "intro": "의령 한우산 자락의 색소폰도로 커브를 오르내리고 가례면 카페에서 마무리하는 내륙 라이딩",
+      "entry": {
+        "name": "초가산장",
+        "lat": 35.3288399165026,
+        "lon": 128.229340921969
+      },
+      "waypoints": [
+        {
+          "name": "한우산",
+          "lat": 35.326749349258,
+          "lon": 128.245287007838
+        },
+        {
+          "name": "자굴산",
+          "lat": 35.4473673891066,
+          "lon": 128.249001652338
+        }
+      ],
+      "exit": {
+        "name": "카페모스",
+        "lat": 35.3252749338631,
+        "lon": 128.243241687917
+      },
+      "foodZone": {
+        "lat": 35.3287850456354,
+        "lon": 128.229552015833,
+        "radiusM": 5000
+      },
+      "landmarkZone": {
+        "lat": 35.3252749338631,
+        "lon": 128.243241687917,
+        "radiusM": 10000
+      },
+      "lodgingZone": null,
+      "fixedFoods": [
+        {
+          "name": "초가산장",
+          "lat": 35.3287850456354,
+          "lon": 128.229552015833,
+          "category": "한우 정육식당",
+          "hours": "매일 11:00~20:30 (평일 브레이크 15:00~16:00, 라스트오더 19:30)",
+          "note": "100대 주차장. 갈비살 30,600원·한우모듬 27,000원",
+          "url": "http://place.map.kakao.com/19380080"
+        }
+      ],
+      "fixedCafes": [
+        {
+          "name": "카페모스",
+          "lat": 35.3252386471032,
+          "lon": 128.243290949409,
+          "category": "정원 카페",
+          "hours": "월~일 11:00~17:30 (매주 토요일 휴무)",
+          "note": "골목 끝 무료 주차장. 아메리카노 2,500원·레몬스무디 5,000원",
+          "url": "http://place.map.kakao.com/488576393"
+        }
+      ],
+      "fixedLodgings": [],
+      "season": null,
+      "tags": [
+        "riding"
+      ],
+      "island": null,
+      "cautions": [
+        "색소폰도로는 급커브 연속 — 진입 전 감속",
+        "농로·임도 진입 금지, 포장도로만 이용",
+        "겨울 응달 커브 결빙"
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=7qx5iJYcVWQ",
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "tongyeong-mireukdo-dalla",
+      "title": "통영 미륵도 산양일주로·달아공원",
+      "region": "경남",
+      "tier": "THREE_HOURS",
+      "type": "riding",
+      "courseKm": null,
+      "intro": "통영대교를 건너 미륵도 산양일주로 23.9km를 돌아 달아공원 일몰을 보고 돌아오는 해안 코스",
+      "entry": {
+        "name": "소반",
+        "lat": 34.7866213027582,
+        "lon": 128.392089744249
+      },
+      "waypoints": [
+        {
+          "name": "달아공원",
+          "lat": 34.7698001783797,
+          "lon": 128.401242404975
+        }
+      ],
+      "exit": {
+        "name": "통영767카페",
+        "lat": 34.7704073531606,
+        "lon": 128.407332703792
+      },
+      "foodZone": {
+        "lat": 34.7866200349534,
+        "lon": 128.392090269196,
+        "radiusM": 5000
+      },
+      "landmarkZone": {
+        "lat": 34.7704073531606,
+        "lon": 128.407332703792,
+        "radiusM": 10000
+      },
+      "lodgingZone": null,
+      "fixedFoods": [
+        {
+          "name": "소반",
+          "lat": 34.7866200349534,
+          "lon": 128.392090269196,
+          "category": "솥밥정식",
+          "hours": "매일 08:00~18:00 (재료 소진 시 조기 마감)",
+          "note": "무료 주차. 솥밥정식 10,000원·갈치조림 17,000원",
+          "url": "http://place.map.kakao.com/804544924"
+        }
+      ],
+      "fixedCafes": [
+        {
+          "name": "통영767카페",
+          "lat": 34.769948331016,
+          "lon": 128.407525778197,
+          "category": "베이커리 카페",
+          "hours": "월·목·금·토·일 11:00~19:00 (화·수 휴무, 라스트오더 18:00)",
+          "note": "주차 가능(진입로 좁고 경사). 아메리카노 5,500원",
+          "url": "http://place.map.kakao.com/1744141108"
+        }
+      ],
+      "fixedLodgings": [],
+      "season": null,
+      "tags": [
+        "riding"
+      ],
+      "island": null,
+      "cautions": [
+        "산양일주로는 코너가 많고 일몰 후 가로등이 적음",
+        "달아공원 주차장은 일몰 시간대 만차 가능",
+        "동백 가로수 구간 겨울 결빙 주의"
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=wOeI6mFyWQY",
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "sacheon-bito-samcheonpo",
+      "title": "사천 비토섬·삼천포대교",
+      "region": "경남",
+      "tier": "THREE_HOURS",
+      "type": "riding",
+      "courseKm": null,
+      "intro": "비토섬 굴구이로 점심을 먹고 삼천포대교를 건너 왕복하는 남해안 다리 코스",
+      "entry": {
+        "name": "원조굴구이한마당",
+        "lat": 34.9659102236505,
+        "lon": 127.975315218344
+      },
+      "waypoints": [
+        {
+          "name": "삼천포대교",
+          "lat": 34.9356952420422,
+          "lon": 128.056744718677
+        },
+        {
+          "name": "비토섬",
+          "lat": 34.9699585373596,
+          "lon": 127.971500779033
+        }
+      ],
+      "exit": {
+        "name": "커피팀버",
+        "lat": 34.9702891813864,
+        "lon": 127.9665496689
+      },
+      "foodZone": {
+        "lat": 34.96591067784295,
+        "lon": 127.9753147857633,
+        "radiusM": 5000
+      },
+      "landmarkZone": {
+        "lat": 34.9702891813864,
+        "lon": 127.9665496689,
+        "radiusM": 10000
+      },
+      "lodgingZone": null,
+      "fixedFoods": [
+        {
+          "name": "원조굴구이한마당",
+          "lat": 34.96591067784295,
+          "lon": 127.9753147857633,
+          "category": "굴구이·가리비",
+          "hours": "매일 10:00~21:00 (라스트오더 19:00)",
+          "note": "넓은 주차장. 모둠구이 65,000원·굴전 15,000원·굴떡국 8,000원",
+          "url": "http://place.map.kakao.com/1564649592"
+        }
+      ],
+      "fixedCafes": [
+        {
+          "name": "팀버",
+          "lat": 34.9702838244236,
+          "lon": 127.966543255077,
+          "category": "남해뷰 카페",
+          "hours": "매일 10:00~21:00",
+          "note": "매장 앞 4~6대 주차. 카페라떼 5,600원·자몽에이드 6,500원",
+          "url": "http://place.map.kakao.com/137389427"
+        }
+      ],
+      "fixedLodgings": [],
+      "season": null,
+      "tags": [
+        "riding"
+      ],
+      "island": null,
+      "cautions": [
+        "삼천포대교는 측풍이 강한 해상 교량 — 차로 유지와 감속",
+        "비토섬 해안도로 야간 조명 부족",
+        "굴철(11~3월) 주말 식당 대기 길다"
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=D56fQJEYw6k",
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "namhae-mulmi-daraengi",
+      "title": "남해 물미해안도로·다랭이마을",
+      "region": "경남",
+      "tier": "THREE_HOURS",
+      "type": "riding",
+      "courseKm": null,
+      "intro": "미조항에서 물미해안도로를 따라 물건리·다랭이마을로 이어지는 남해 동부 해안 코스",
+      "entry": {
+        "name": "미조식당",
+        "lat": 34.7107423752975,
+        "lon": 128.047593540705
+      },
+      "waypoints": [
+        {
+          "name": "물건리 방조어부림",
+          "lat": 34.781120842041,
+          "lon": 128.042520821342
+        },
+        {
+          "name": "가천다랭이마을",
+          "lat": 34.7275303909963,
+          "lon": 127.89404799878
+        }
+      ],
+      "exit": {
+        "name": "고운동커피 남해점",
+        "lat": 34.7266536387133,
+        "lon": 127.893774350776
+      },
+      "foodZone": {
+        "lat": 34.7107236166562,
+        "lon": 128.047605201957,
+        "radiusM": 5000
+      },
+      "landmarkZone": {
+        "lat": 34.7266536387133,
+        "lon": 127.893774350776,
+        "radiusM": 10000
+      },
+      "lodgingZone": null,
+      "fixedFoods": [
+        {
+          "name": "미조식당",
+          "lat": 34.7107236166562,
+          "lon": 128.047605201957,
+          "category": "멸치회·멸치쌈밥",
+          "hours": "매일 09:00~20:00",
+          "note": "수협 주차장 무료. 멸치회 40,000원·멸치쌈밥 20,000원",
+          "url": "http://place.map.kakao.com/8989055"
+        }
+      ],
+      "fixedCafes": [
+        {
+          "name": "고운동커피 남해점",
+          "lat": 34.726653548582874,
+          "lon": 127.89377434980534,
+          "category": "다랭이 오션뷰 카페",
+          "hours": "매일 10:00~18:00 (휴무일 변동 — 방문 전 확인)",
+          "note": "다랭이마을 입구 무료 주차장. 아메리카노 5,500원·고운소금커피 8,000원",
+          "url": "http://place.map.kakao.com/221935482"
+        }
+      ],
+      "fixedLodgings": [],
+      "season": null,
+      "tags": [
+        "riding"
+      ],
+      "island": null,
+      "cautions": [
+        "물미해안도로는 굽은 길과 낙석 구간이 있음",
+        "다랭이마을 진입로가 좁고 주차 혼잡",
+        "겨울 해안 바람 강함"
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=F1kh7ihaEhM",
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "miryang-eoreumgol-unmunsan",
+      "title": "밀양 얼음골·운문산",
+      "region": "경남",
+      "tier": "THREE_HOURS",
+      "type": "riding",
+      "courseKm": null,
+      "intro": "밀양 얼음골 계곡을 따라 운문산 방면 고갯길을 오르내리는 영남알프스 입문 코스",
+      "entry": {
+        "name": "가마솥에누룽지",
+        "lat": 35.5826301990633,
+        "lon": 128.969220159023
+      },
+      "waypoints": [
+        {
+          "name": "얼음골",
+          "lat": 35.5802931261936,
+          "lon": 128.980908353319
+        },
+        {
+          "name": "운문산",
+          "lat": 35.7156083938855,
+          "lon": 128.913121329475
+        }
+      ],
+      "exit": {
+        "name": "카페미량",
+        "lat": 35.5815223105003,
+        "lon": 128.986405936277
+      },
+      "foodZone": {
+        "lat": 35.5826139736975,
+        "lon": 128.969016460811,
+        "radiusM": 5000
+      },
+      "landmarkZone": {
+        "lat": 35.5815223105003,
+        "lon": 128.986405936277,
+        "radiusM": 10000
+      },
+      "lodgingZone": null,
+      "fixedFoods": [
+        {
+          "name": "가마솥에누룽지",
+          "lat": 35.5826139736975,
+          "lon": 128.969016460811,
+          "category": "오리불고기·백숙",
+          "hours": "평일 11:00~16:00, 주말 11:00~17:00",
+          "note": "가게 앞 무료 주차. 오리불고기 2인 38,000원·촌닭백숙 70,000원",
+          "url": "http://place.map.kakao.com/10120204"
+        }
+      ],
+      "fixedCafes": [
+        {
+          "name": "카페미량",
+          "lat": 35.5815174038446,
+          "lon": 128.986413867549,
+          "category": "한옥 카페",
+          "hours": "매일 11:00~17:00",
+          "note": "맞은편 공터 5~6대 주차. 아메리카노 5,000원·자몽주스 5,500원",
+          "url": "http://place.map.kakao.com/116797877"
+        }
+      ],
+      "fixedLodgings": [],
+      "season": null,
+      "tags": [
+        "riding"
+      ],
+      "island": null,
+      "cautions": [
+        "얼음골~운문산 고갯길은 낙엽·결빙 구간",
+        "계곡 진입로 협소, 주말 정체",
+        "겨울 해발 고지 기온 급강하"
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=AjxIfvHi6Q8",
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "jinhae-coastal-loop",
+      "title": "진해 해안도로 (소죽도~행암~제덕~사도)",
+      "region": "경남",
+      "tier": "THREE_HOURS",
+      "type": "riding",
+      "courseKm": null,
+      "intro": "진해 남부 해안을 소죽도에서 사도까지 잇는 해안도로. 행암철길마을과 제덕해수욕장을 지나 오션뷰 카페에서 마무리",
+      "entry": {
+        "name": "대섬횟집",
+        "lat": 35.1150586536928,
+        "lon": 128.700450576328
+      },
+      "waypoints": [
+        {
+          "name": "행암철길마을",
+          "lat": 35.1134739578125,
+          "lon": 128.701154901779
+        },
+        {
+          "name": "제덕해수욕장",
+          "lat": 35.1051068368644,
+          "lon": 128.73473204902
+        }
+      ],
+      "exit": {
+        "name": "코피카페",
+        "lat": 35.1149393596035,
+        "lon": 128.700165889544
+      },
+      "foodZone": {
+        "lat": 35.11505742007636,
+        "lon": 128.7004485764505,
+        "radiusM": 5000
+      },
+      "landmarkZone": {
+        "lat": 35.1149393596035,
+        "lon": 128.700165889544,
+        "radiusM": 10000
+      },
+      "lodgingZone": null,
+      "fixedFoods": [
+        {
+          "name": "대섬횟집",
+          "lat": 35.11505742007636,
+          "lon": 128.7004485764505,
+          "category": "활어회·해물모둠",
+          "hours": "화~일 11:00~20:00 (브레이크 14:30~16:40), 월 휴무",
+          "note": "무료 주차. 해물모둠 소 30,000원·통우럭매운탕 30,000원",
+          "url": "http://place.map.kakao.com/11312966"
+        }
+      ],
+      "fixedCafes": [
+        {
+          "name": "코피카페",
+          "lat": 35.1149397122991,
+          "lon": 128.700166445275,
+          "category": "루프탑 오션뷰 카페",
+          "hours": "매일 11:00~22:00 (라스트오더 21:00)",
+          "note": "매장 앞 4~6대 주차. 아메리카노 5,000원·땅콩커피 6,000원",
+          "url": "http://place.map.kakao.com/739382583"
+        }
+      ],
+      "fixedLodgings": [],
+      "season": null,
+      "tags": [
+        "riding"
+      ],
+      "island": null,
+      "cautions": [
+        "소죽도~행암 구간은 폭이 좁고 어선 차량 통행이 잦음",
+        "제덕·사도 방면 야간 가로등이 드물어 감속"
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=ElQ6d-yuvfs",
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "hadong-hwagae-ssanggyesa",
+      "title": "하동 화개장터·쌍계사 십리벚꽃길",
+      "region": "경남",
+      "tier": "THREE_HOURS",
+      "type": "riding",
+      "courseKm": null,
+      "intro": "화개장터에서 제첩국으로 점심을 먹고 쌍계사 십리벚꽃길을 따라 오르는 지리산 자락 코스",
+      "entry": {
+        "name": "섬진강맛집",
+        "lat": 35.1898770242028,
+        "lon": 127.623228827651
+      },
+      "waypoints": [
+        {
+          "name": "화개장터",
+          "lat": 35.1898770242028,
+          "lon": 127.623228827651
+        },
+        {
+          "name": "쌍계사",
+          "lat": 35.23284434960259,
+          "lon": 127.64984335713582
+        }
+      ],
+      "exit": {
+        "name": "티카페하동",
+        "lat": 35.2264632094596,
+        "lon": 127.643464890854
+      },
+      "foodZone": {
+        "lat": 35.1898157557993,
+        "lon": 127.623241974398,
+        "radiusM": 5000
+      },
+      "landmarkZone": {
+        "lat": 35.2264632094596,
+        "lon": 127.643464890854,
+        "radiusM": 10000
+      },
+      "lodgingZone": null,
+      "fixedFoods": [
+        {
+          "name": "섬진강맛집",
+          "lat": 35.1898157557993,
+          "lon": 127.623241974398,
+          "category": "제첩국·민물고기",
+          "hours": "매일 11:00~19:00",
+          "note": "화개장터 공영주차장 이용(도보 1분). 제첩국·민물고기",
+          "url": "http://place.map.kakao.com/155096492"
+        }
+      ],
+      "fixedCafes": [
+        {
+          "name": "티카페하동",
+          "lat": 35.22646280848519,
+          "lon": 127.64345555091914,
+          "category": "차 전문 카페",
+          "hours": "매일 09:00~18:00 (매주 월요일 휴무)",
+          "note": "하동야생차치유관 내, 넓은 주차장. 말차라떼 4,000원·말차유자에이드 4,500원",
+          "url": "http://place.map.kakao.com/616628837"
+        }
+      ],
+      "fixedLodgings": [],
+      "season": "3-11",
+      "tags": [
+        "riding"
+      ],
+      "island": null,
+      "cautions": [
+        "4월 벚꽃철 화개~쌍계사 구간 극심한 정체",
+        "겨울 그늘 진 커브 결빙",
+        "쌍계사 주차장 만차 시 계곡길 갓길 정차 금지"
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=-uJIoAjzea8",
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "geoje-windyhill-hakdong",
+      "title": "거제 바람의언덕·학동 몽돌해변",
+      "region": "경남",
+      "tier": "THREE_HOURS",
+      "type": "riding",
+      "courseKm": null,
+      "intro": "지세포에서 시작해 바람의언덕과 학동 몽돌해변을 잇는 거제 남부 해안도로. 업다운이 이어지지만 바다 조망이 계속 열림",
+      "entry": {
+        "name": "거제멸치쌈밥",
+        "lat": 34.835158424646,
+        "lon": 128.700368865016
+      },
+      "waypoints": [
+        {
+          "name": "바람의언덕",
+          "lat": 34.7406311738545,
+          "lon": 128.672022241146
+        },
+        {
+          "name": "학동몽돌해수욕장",
+          "lat": 34.7741834291638,
+          "lon": 128.633582225364
+        }
+      ],
+      "exit": {
+        "name": "카페 바람의언덕",
+        "lat": 34.7397543675624,
+        "lon": 128.663410727446
+      },
+      "foodZone": {
+        "lat": 34.8351573144547,
+        "lon": 128.700370919037,
+        "radiusM": 5000
+      },
+      "landmarkZone": {
+        "lat": 34.7397543675624,
+        "lon": 128.663410727446,
+        "radiusM": 10000
+      },
+      "lodgingZone": null,
+      "fixedFoods": [
+        {
+          "name": "거제멸치쌈밥",
+          "lat": 34.8351573144547,
+          "lon": 128.700370919037,
+          "category": "멸치쌈밥",
+          "hours": "매일 10:30~20:30 (브레이크 15:00~17:30)",
+          "note": "자체 주차장. A코스 17,000원·B코스 14,000원",
+          "url": "http://place.map.kakao.com/26624895"
+        }
+      ],
+      "fixedCafes": [
+        {
+          "name": "카페 바람의언덕",
+          "lat": 34.739762733444344,
+          "lon": 128.6634382999376,
+          "category": "바다뷰 카페",
+          "hours": "매일 10:00~18:30",
+          "note": "전용 주차장 넉넉. 민트바닐라화이트 8,000원·블루베리 크로플 8,500원",
+          "url": "http://place.map.kakao.com/1568331797"
+        }
+      ],
+      "fixedLodgings": [],
+      "season": null,
+      "tags": [
+        "riding"
+      ],
+      "island": null,
+      "cautions": [
+        "거제 해안도로는 오르내리막이 계속되고 갓길이 좁음",
+        "바람의언덕·학동 주말 관광객 차량 혼잡",
+        "바다 안개 낀 날 시야 확보 주의"
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=-F1OuDmz1L4",
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "changwon-machang-guisan",
+      "title": "창원 마창대교·귀산 바다길",
+      "region": "경남",
+      "tier": "THREE_HOURS",
+      "type": "riding",
+      "courseKm": null,
+      "intro": "마창대교를 옆에 두고 삼귀해안로~귀산 바다길을 달린 뒤 라이더 카페 브룸과 오션뷰 카페모조에서 쉬는 반나절 코스",
+      "entry": {
+        "name": "삼귀해안로 입구",
+        "lat": 35.165896184923,
+        "lon": 128.615890796017
+      },
+      "waypoints": [
+        {
+          "name": "마창대교",
+          "lat": 35.165896184923,
+          "lon": 128.615890796017
+        },
+        {
+          "name": "카페모조",
+          "lat": 35.1548471139988,
+          "lon": 128.609608031738
+        }
+      ],
+      "exit": {
+        "name": "브룸라이더카페",
+        "lat": 35.163950209968,
+        "lon": 128.607385796384
+      },
+      "foodZone": {
+        "lat": 35.1630896269773,
+        "lon": 128.611366385476,
+        "radiusM": 5000
+      },
+      "landmarkZone": {
+        "lat": 35.163950209968,
+        "lon": 128.607385796384,
+        "radiusM": 10000
+      },
+      "lodgingZone": null,
+      "fixedFoods": [
+        {
+          "name": "성산옥프리미엄",
+          "lat": 35.1630896269773,
+          "lon": 128.611366385476,
+          "category": "한우·평양냉면",
+          "hours": "매일 11:00~20:30 (평일 브레이크 15:00~17:00, 라스트오더 20:00)",
+          "note": "매장 내 주차 협소 — 뒤편 공영주차장 이용. 한우육회비빔밥 14,000원·어복쟁반 55,000원",
+          "url": "http://place.map.kakao.com/1551976290"
+        }
+      ],
+      "fixedCafes": [
+        {
+          "name": "브룸라이더카페",
+          "lat": 35.163950022530635,
+          "lon": 128.60738634144357,
+          "category": "라이더 카페",
+          "hours": "카카오맵 영업정보: 우천 시 휴무·오픈/마감 변동 (2025년 블로그 기준 14:00~01:00)",
+          "note": "바이크 무료 주차·라면 3,500원·아메리카노 4,500원. 방문 전 인스타 @_vroom_cafe 확인",
+          "url": "http://place.map.kakao.com/603980231"
+        },
+        {
+          "name": "카페모조",
+          "lat": 35.1548257970202,
+          "lon": 128.609631973096,
+          "category": "오션뷰 대형카페",
+          "hours": "매일 11:00~23:00 (라스트오더 22:00)",
+          "note": "맞은편 전용주차장. 아메리카노 5,500원·마창대교 뷰",
+          "url": "http://place.map.kakao.com/1570418656"
+        }
+      ],
+      "fixedLodgings": [],
+      "season": null,
+      "tags": [
+        "riding"
+      ],
+      "island": null,
+      "cautions": [
+        "마창대교와 접속도로는 자동차전용도로 — 이륜차 통행 금지, 귀산 방향은 삼귀해안로로 우회",
+        "삼귀해안로는 차박·낚시 차량이 많아 주말 오후 갓길 정차 주의",
+        "야간 가로등이 적어 속도를 낮추고 해무 낀 날은 전조등 점등"
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=bZfEDWHdiUE",
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "busan-gijang-songjeong",
+      "title": "부산 기장·송정 해안도로",
+      "region": "부산",
+      "tier": "THREE_HOURS",
+      "type": "riding",
+      "courseKm": null,
+      "intro": "송정해수욕장에서 기장 해맞이로를 따라 웨이브온까지, 부산 동부 해안을 달리는 코스",
+      "entry": {
+        "name": "수변최고돼지국밥 송정점",
+        "lat": 35.1838268819357,
+        "lon": 129.202309562009
+      },
+      "waypoints": [
+        {
+          "name": "송정해수욕장",
+          "lat": 35.1791253316166,
+          "lon": 129.199453827534
+        },
+        {
+          "name": "죽성 드라마세트장",
+          "lat": 35.2428210801659,
+          "lon": 129.241385297588
+        }
+      ],
+      "exit": {
+        "name": "웨이브온커피",
+        "lat": 35.3222915727433,
+        "lon": 129.269784558837
+      },
+      "foodZone": {
+        "lat": 35.1838309632797,
+        "lon": 129.202313074796,
+        "radiusM": 5000
+      },
+      "landmarkZone": {
+        "lat": 35.3222915727433,
+        "lon": 129.269784558837,
+        "radiusM": 10000
+      },
+      "lodgingZone": null,
+      "fixedFoods": [
+        {
+          "name": "수변최고돼지국밥 송정점",
+          "lat": 35.1838309632797,
+          "lon": 129.202313074796,
+          "category": "돼지국밥",
+          "hours": "매일 08:30~21:30",
+          "note": "전용 주차장 없음 — 송정 공영주차장 이용. 송정역 2번 출구 도보 8분",
+          "url": "http://place.map.kakao.com/1615039523"
+        }
+      ],
+      "fixedCafes": [
+        {
+          "name": "웨이브온커피",
+          "lat": 35.3222915727433,
+          "lon": 129.269784558837,
+          "category": "오션뷰 베이커리 카페",
+          "hours": "매일 10:00~24:00",
+          "note": "전용 주차장(웨이브온커피 주차장) 운영. 리뷰 1,000건 넘는 기장 대표 오션뷰 카페",
+          "url": "http://place.map.kakao.com/528293263"
+        }
+      ],
+      "fixedLodgings": [],
+      "season": null,
+      "tags": [
+        "riding"
+      ],
+      "island": null,
+      "cautions": [
+        "송정~기장 해안도로는 주말 차량 정체",
+        "해맞이로 일부 구간 과속 방지턱",
+        "바다 안개·강풍 시 감속"
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=CyEqKTsfVrU",
+      "addedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
     {
       "id": "saemangeum-janjado-buan",
       "title": "새만금방조제~장자도~부안 1박 투어",
