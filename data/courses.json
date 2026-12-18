@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-15",
-  "generatedAt": "2026-12-15T17:40:57+09:00",
+  "version": "2026-12-18",
+  "generatedAt": "2026-12-18T22:07:32+09:00",
   "courses": [
     {
       "id": "ulleungdo-coastal-loop",
@@ -8,7 +8,6 @@
       "region": "경북",
       "tier": "OVERNIGHT",
       "type": "riding",
-      "courseKm": null,
       "intro": "도동항에서 울릉순환로를 따라 관음도와 나리분지를 돌아 저동항으로 돌아오는, 절벽과 바다가 이어지는 섬 일주 코스",
       "entry": {
         "name": "울릉여객선터미널",
@@ -110,7 +109,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=MSERhGlhQoI",
       "addedAt": "2026-12-15",
-      "updatedAt": "2026-12-15"
+      "updatedAt": "2026-12-15",
+      "courseKm": 32,
+      "courseKmCalc": 32
     },
     {
       "id": "sejong-geumgang-gobok",
@@ -118,7 +119,6 @@
       "region": "세종",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "세종호수공원에서 금강보행교를 건너 금강변을 달리고, 연서면 고복저수지를 돌아 도심 라이더 카페로 돌아오는 세종 순환 코스",
       "entry": {
         "name": "세종호수공원",
@@ -216,7 +216,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=drFuiLpeYLg",
       "addedAt": "2026-12-15",
-      "updatedAt": "2026-12-15"
+      "updatedAt": "2026-12-15",
+      "courseKm": 53,
+      "courseKmCalc": 53
     },
     {
       "id": "samcheok-jangho-chogok",
@@ -224,23 +226,22 @@
       "region": "강원",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "장호항에서 초곡 용굴촛대바위길과 용화해변을 지나 원덕 해신당공원까지, 삼척 남부 해안도로를 그대로 따라가는 코스",
       "entry": {
-        "name": "장호항",
-        "lat": 37.2885356038522,
-        "lon": 129.317871158324
+        "name": "장호마을주차장",
+        "lat": 37.2842078125842,
+        "lon": 129.31182461984
       },
       "waypoints": [
         {
-          "name": "초곡용굴촛대바위길",
-          "lat": 37.3106228072803,
-          "lon": 129.296995862868
+          "name": "초곡항",
+          "lat": 37.3099977534195,
+          "lon": 129.294492176862
         },
         {
-          "name": "용화해변",
-          "lat": 37.2896039674962,
-          "lon": 129.305291356327
+          "name": "갈남항",
+          "lat": 37.2807185546706,
+          "lon": 129.325092824415
         }
       ],
       "exit": {
@@ -322,7 +323,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=_7OOYvUsYNc",
       "addedAt": "2026-12-15",
-      "updatedAt": "2026-12-15"
+      "updatedAt": "2026-12-18",
+      "courseKm": 17,
+      "courseKmCalc": 17
     },
     {
       "id": "pyeongchang-daegwallyeong-woljeongsa",
@@ -330,7 +333,6 @@
       "region": "강원",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "대관령양떼목장에서 고갯길을 내려와 오대산 월정사 전나무숲을 지나 봉평 효석문화마을로 마무리하는 영동 고갯길 코스",
       "entry": {
         "name": "대관령양떼목장",
@@ -428,7 +430,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=j7YzYgtQSC4",
       "addedAt": "2026-12-15",
-      "updatedAt": "2026-12-15"
+      "updatedAt": "2026-12-15",
+      "courseKm": 60,
+      "courseKmCalc": 60
     },
     {
       "id": "jeju-seongsan-seopjikoji",
@@ -436,18 +440,17 @@
       "region": "제주",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "성산일출봉에서 광치기해변을 따라 섭지코지로 들어가는 제주 동부 해안 코스 — 오름과 바다가 번갈아 나온다",
       "entry": {
-        "name": "성산일출봉",
+        "name": "성산일출봉 공영주차장",
         "lat": 33.4626034733867,
         "lon": 126.935333701275
       },
       "waypoints": [
         {
-          "name": "광치기해변",
-          "lat": 33.4496795830286,
-          "lon": 126.922259744907
+          "name": "광치기해변 공영주차장",
+          "lat": 33.4554172166642,
+          "lon": 126.925576550572
         },
         {
           "name": "섭지코지",
@@ -456,9 +459,9 @@
         }
       ],
       "exit": {
-        "name": "섭지코지",
-        "lat": 33.4260423785235,
-        "lon": 126.926442688389
+        "name": "섭지코지 올인휴게소",
+        "lat": 33.4236334564484,
+        "lon": 126.929731242321
       },
       "foodZone": {
         "lat": 33.43860508447686,
@@ -466,8 +469,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 33.4260423785235,
-        "lon": 126.926442688389,
+        "lat": 33.4236334564484,
+        "lon": 126.929731242321,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -534,7 +537,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=kB_LnTQdIj4",
       "addedAt": "2026-12-15",
-      "updatedAt": "2026-12-15"
+      "updatedAt": "2026-12-18",
+      "courseKm": 8,
+      "courseKmCalc": 8
     },
     {
       "id": "jecheon-cheongpungho-oksunbong",
@@ -542,7 +547,6 @@
       "region": "충북",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "청풍문화유산단지에서 청풍호반로를 따라 호수를 돌고 옥순봉 출렁다리까지 이어지는, 라이더들이 '환상 코스'라 부르는 호반 와인딩",
       "entry": {
         "name": "청풍문화유산단지",
@@ -556,15 +560,15 @@
           "lon": 128.181189016478
         },
         {
-          "name": "제천 옥순봉 출렁다리",
-          "lat": 36.9442451087476,
-          "lon": 128.231470073903
+          "name": "수산면행정복지센터",
+          "lat": 36.9338293053569,
+          "lon": 128.180761391014
         }
       ],
       "exit": {
-        "name": "제천 옥순봉 출렁다리",
-        "lat": 36.9442451087476,
-        "lon": 128.231470073903
+        "name": "제천옥순봉출렁다리 제1주차장",
+        "lat": 36.9442428346494,
+        "lon": 128.231498213461
       },
       "foodZone": {
         "lat": 37.020685594759684,
@@ -572,8 +576,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 36.9442451087476,
-        "lon": 128.231470073903,
+        "lat": 36.9442428346494,
+        "lon": 128.231498213461,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -640,7 +644,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=xmGvO894A1g",
       "addedAt": "2026-12-15",
-      "updatedAt": "2026-12-15"
+      "updatedAt": "2026-12-18",
+      "courseKm": 22,
+      "courseKmCalc": 22
     },
     {
       "id": "gwangju-mudeungsan-jeungsimsa",
@@ -648,7 +654,6 @@
       "region": "광주",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "증심사에서 무등산 자락을 돌아 원효사를 지나 광주호 호수생태원으로 내려오는 광주 시내 근교 산악 코스",
       "entry": {
         "name": "증심사",
@@ -657,20 +662,20 @@
       },
       "waypoints": [
         {
+          "name": "학동행정복지센터",
+          "lat": 35.1363662640727,
+          "lon": 126.92269450524
+        },
+        {
           "name": "원효사",
           "lat": 35.1486419387161,
           "lon": 126.985749886037
-        },
-        {
-          "name": "광주호호수생태원",
-          "lat": 35.1842189479908,
-          "lon": 127.001121393505
         }
       ],
       "exit": {
         "name": "광주호호수생태원",
-        "lat": 35.1842189479908,
-        "lon": 127.001121393505
+        "lat": 35.1849350804882,
+        "lon": 126.999934125514
       },
       "foodZone": {
         "lat": 35.1329918693545,
@@ -678,8 +683,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 35.1842189479908,
-        "lon": 127.001121393505,
+        "lat": 35.1849350804882,
+        "lon": 126.999934125514,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -746,7 +751,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=Xy0sleXA5WY",
       "addedAt": "2026-12-15",
-      "updatedAt": "2026-12-15"
+      "updatedAt": "2026-12-18",
+      "courseKm": 25,
+      "courseKmCalc": 25
     },
     {
       "id": "daejeon-daecheongho-dam",
@@ -754,7 +761,6 @@
       "region": "대전",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "대청댐휴게소에서 출발해 대청호반로 남측(추동·회남로)을 따라 호수를 돌고 세천을 지나 만인산으로 오르는 대전 대표 레이크 코스",
       "entry": {
         "name": "대청댐휴게소",
@@ -852,7 +858,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=iYzsv7dWF4c",
       "addedAt": "2026-12-15",
-      "updatedAt": "2026-12-15"
+      "updatedAt": "2026-12-15",
+      "courseKm": 51,
+      "courseKmCalc": 51
     },
     {
       "id": "daegu-palgongsan-donghwasa",
@@ -860,7 +868,6 @@
       "region": "대구",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "동화사에서 팔공산로를 타고 파계사·북지장사를 잇는, 대구 시내에서 30분이면 닿는 산악 와인딩 코스",
       "entry": {
         "name": "동화사",
@@ -958,7 +965,8 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=3jOklh4ZPiA",
       "addedAt": "2026-12-15",
-      "updatedAt": "2026-12-15"
+      "updatedAt": "2026-12-15",
+      "courseKm": null
     },
     {
       "id": "busan-yeongdo-taejongdae",
@@ -966,7 +974,6 @@
       "region": "부산",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "태종대에서 영도 순환도로를 돌아 흰여울문화마을을 지나 감천문화마을로 넘어가는 부산 남항 바다 코스",
       "entry": {
         "name": "태종대유원지",
@@ -976,8 +983,8 @@
       "waypoints": [
         {
           "name": "흰여울문화마을",
-          "lat": 35.0798897489113,
-          "lon": 129.043539607828
+          "lat": 35.0794457241005,
+          "lon": 129.043754359589
         },
         {
           "name": "감천문화마을",
@@ -986,9 +993,9 @@
         }
       ],
       "exit": {
-        "name": "감천문화마을",
-        "lat": 35.0974881365854,
-        "lon": 129.010608479318
+        "name": "감천항 주차장",
+        "lat": 35.0810460566301,
+        "lon": 129.005034092
       },
       "foodZone": {
         "lat": 35.094025368019814,
@@ -996,8 +1003,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 35.0974881365854,
-        "lon": 129.010608479318,
+        "lat": 35.0810460566301,
+        "lon": 129.005034092,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -1064,7 +1071,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=L0q1IFTCv0c",
       "addedAt": "2026-12-15",
-      "updatedAt": "2026-12-15"
+      "updatedAt": "2026-12-18",
+      "courseKm": 17,
+      "courseKmCalc": 16
     },
     {
       "id": "ulsan-daewangam-jujeon-gangdong",
@@ -1072,7 +1081,6 @@
       "region": "울산",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "대왕암공원에서 주전·강동 몽돌해변을 지나 정자항까지 이어지는 울산 동해안 해안도로 코스",
       "entry": {
         "name": "대왕암공원",
@@ -1170,7 +1178,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=fXxeOb7XWKQ",
       "addedAt": "2026-12-08",
-      "updatedAt": "2026-12-08"
+      "updatedAt": "2026-12-08",
+      "courseKm": 25,
+      "courseKmCalc": 25
     },
     {
       "id": "taean-anmyeondo-coastal",
@@ -1178,7 +1188,6 @@
       "region": "충남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "꽃지해수욕장에서 안면암과 삼봉해변을 돌아 방포·꽃지해안로로 마무리하는 안면도 서해 해안 코스",
       "entry": {
         "name": "꽃지해수욕장",
@@ -1276,7 +1285,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=HiXy7namkcc",
       "addedAt": "2026-12-08",
-      "updatedAt": "2026-12-08"
+      "updatedAt": "2026-12-08",
+      "courseKm": 33,
+      "courseKmCalc": 33
     },
     {
       "id": "pohang-homigot-yeongdeok-coast",
@@ -1284,7 +1295,6 @@
       "region": "경북",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "호미곶 해맞이광장에서 7번 국도를 타고 고래불·영덕해맞이공원을 지나 강구 대게거리로 내려오는 동해안 코스",
       "entry": {
         "name": "호미곶 해맞이광장",
@@ -1382,7 +1392,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=iVHCmgLu3Wc",
       "addedAt": "2026-12-08",
-      "updatedAt": "2026-12-08"
+      "updatedAt": "2026-12-08",
+      "courseKm": 142,
+      "courseKmCalc": 142
     },
     {
       "id": "jeongseon-donggang-yeongwol",
@@ -1390,7 +1402,6 @@
       "region": "강원",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "아우라지에서 동강을 따라 신동을 거쳐 영월 청령포와 별마로천문대까지 이어지는 강변 코스",
       "entry": {
         "name": "아우라지",
@@ -1488,7 +1499,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=oVvsV8tz-2g",
       "addedAt": "2026-12-08",
-      "updatedAt": "2026-12-08"
+      "updatedAt": "2026-12-08",
+      "courseKm": 115,
+      "courseKmCalc": 115
     },
     {
       "id": "jeju-aewol-hallim-coast",
@@ -1496,7 +1509,6 @@
       "region": "제주",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "한담해변에서 곽지·협재를 지나 수월봉까지, 제주 서쪽 해안도로를 따라 이어지는 코스",
       "entry": {
         "name": "한담해변",
@@ -1594,7 +1606,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=P5LSKok5-NU",
       "addedAt": "2026-12-08",
-      "updatedAt": "2026-12-08"
+      "updatedAt": "2026-12-08",
+      "courseKm": 28,
+      "courseKmCalc": 28
     },
     {
       "id": "inje-misiryeong-sokcho",
@@ -1602,7 +1616,6 @@
       "region": "강원",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "원통에서 미시령 옛길로 백두대간을 넘어 속초 영랑호와 중앙시장으로 내려오는 고갯길 코스",
       "entry": {
         "name": "원통버스터미널",
@@ -1691,7 +1704,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=YokXiCqY4kc",
       "addedAt": "2026-12-08",
-      "updatedAt": "2026-12-08"
+      "updatedAt": "2026-12-08",
+      "courseKm": 47,
+      "courseKmCalc": 47
     },
     {
       "id": "gangneung-jumunjin-jeongdongjin-coast",
@@ -1699,7 +1714,6 @@
       "region": "강원",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "주문진 수산시장에서 출발해 정동진역과 사근진 해변을 지나 안목 커피거리로 내려오는 동해안 해안로 코스",
       "entry": {
         "name": "주문진수산시장",
@@ -1797,7 +1811,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=SO9f29aZewc",
       "addedAt": "2026-12-08",
-      "updatedAt": "2026-12-08"
+      "updatedAt": "2026-12-08",
+      "courseKm": 74,
+      "courseKmCalc": 74
     },
     {
       "id": "danyang-dodamsambong-bobaljae",
@@ -1805,7 +1821,6 @@
       "region": "충북",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "도담삼봉에서 남한강을 따라 보발재 고개를 넘고 사인암을 지나 단양 구경시장으로 돌아오는 코스",
       "entry": {
         "name": "도담삼봉관광지",
@@ -1894,7 +1909,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=fj2lnlekjHk",
       "addedAt": "2026-12-08",
-      "updatedAt": "2026-12-08"
+      "updatedAt": "2026-12-08",
+      "courseKm": 80,
+      "courseKmCalc": 80
     },
     {
       "id": "boryeong-muchangpo-daecheon",
@@ -1902,7 +1919,6 @@
       "region": "충남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "무창포 바닷길에서 대천해수욕장·대천항을 지나 성주산 임도로 올라 마무리하는 서해 코스",
       "entry": {
         "name": "무창포해수욕장",
@@ -2000,7 +2016,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=vc64BBbLhWY",
       "addedAt": "2026-12-08",
-      "updatedAt": "2026-12-08"
+      "updatedAt": "2026-12-08",
+      "courseKm": 31,
+      "courseKmCalc": 31
     },
     {
       "id": "andong-hahoe-bultangodo",
@@ -2008,7 +2026,6 @@
       "region": "경북",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "하회마을에서 부용대·도산서원을 지나 안동호 선성수상길까지 낙동강을 따라 도는 내륙 코스",
       "entry": {
         "name": "안동하회마을",
@@ -2106,7 +2123,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=3EKYjVuCtfA",
       "addedAt": "2026-12-08",
-      "updatedAt": "2026-12-08"
+      "updatedAt": "2026-12-08",
+      "courseKm": 71,
+      "courseKmCalc": 71
     },
     {
       "id": "yeosu-dolsan-baekri-seomsum",
@@ -2114,7 +2133,6 @@
       "region": "전남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "돌산대교를 건너 진두해안길에서 시작해 무술목·향일암으로 이어지는 백리섬섬길 해안 구간. 바다를 왼쪽에 두고 섬과 섬 사이를 잇는 100리 길",
       "entry": {
         "name": "민들레집",
@@ -2203,7 +2221,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=DLkQt-6VMzc",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 130,
+      "courseKmCalc": 130
     },
     {
       "id": "yeongjong-muuido-coastal",
@@ -2211,7 +2231,6 @@
       "region": "인천",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "마시안해변에서 무의대교를 건너 하나개해수욕장과 소무의도를 돌고 영종도 카페로 돌아오는 섬 해안 코스",
       "entry": {
         "name": "마시안해변",
@@ -2300,7 +2319,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=D3ZZYTo23Do",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 35,
+      "courseKmCalc": 35
     },
     {
       "id": "yeonggwang-baeksu-coastal",
@@ -2308,7 +2329,6 @@
       "region": "전남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "백수읍 해안로를 따라 모래미해변에서 계마항까지, 서해 노을과 풍력발전기 사이를 달리는 해안 코스",
       "entry": {
         "name": "모래골",
@@ -2397,7 +2417,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=JtkfOE1N5iM",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 29,
+      "courseKmCalc": 29
     },
     {
       "id": "yeoju-namhangang-silleuksa",
@@ -2405,7 +2427,6 @@
       "region": "경기",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "신륵사에서 남한강을 따라 여주보와 당남리섬을 지나 금사면 밀리터리 카페까지 이어지는 강변 코스",
       "entry": {
         "name": "신륵사",
@@ -2503,7 +2524,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=a30gC5AswCg",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 25,
+      "courseKmCalc": 25
     },
     {
       "id": "yangpyeong-dumulmeori-jungmisan",
@@ -2511,7 +2534,6 @@
       "region": "경기",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "두물머리에서 세미원을 지나 중미산 와인딩으로 넘어간 뒤 라이더 카페에서 마무리하는 양평 반나절 코스",
       "entry": {
         "name": "두물머리닭갈비",
@@ -2609,7 +2631,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=QMKCDK4ctXQ",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 53,
+      "courseKmCalc": 53
     },
     {
       "id": "wando-sinjido-myeongsasipri",
@@ -2617,29 +2641,28 @@
       "region": "전남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "완도대교를 건너 신지도로 들어가 명사십리해변을 따라 달리는 섬 해안 코스. 모래밭과 솔숲, 남해 바다가 계속 이어진다",
       "entry": {
-        "name": "완도모래뜰",
-        "lat": 34.3278929860441,
-        "lon": 126.806415234902
+        "name": "신지대교휴게소",
+        "lat": 34.3344131368678,
+        "lon": 126.755563513871
       },
       "waypoints": [
         {
-          "name": "신지명사십리해수욕장",
-          "lat": 34.327318526275,
-          "lon": 126.808860237225
+          "name": "명사십리 오토캠핑장",
+          "lat": 34.330061093794,
+          "lon": 126.812352263664
         },
         {
-          "name": "신지대교휴게소",
-          "lat": 34.3344131368678,
-          "lon": 126.755563513871
+          "name": "동고해수욕장",
+          "lat": 34.3296164490122,
+          "lon": 126.876111919901
         }
       ],
       "exit": {
-        "name": "루트66",
-        "lat": 34.3386233129321,
-        "lon": 126.792706234608
+        "name": "신지면사무소",
+        "lat": 34.3348805769055,
+        "lon": 126.827293253949
       },
       "foodZone": {
         "lat": 34.3278678250711,
@@ -2647,8 +2670,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 34.3386233129321,
-        "lon": 126.792706234608,
+        "lat": 34.3348805769055,
+        "lon": 126.827293253949,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -2706,7 +2729,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=ZSZutmnfTjo",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-18",
+      "courseKm": 23,
+      "courseKmCalc": 23
     },
     {
       "id": "uiryeong-hanwoosan-saxophone",
@@ -2714,7 +2739,6 @@
       "region": "경남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "의령 한우산 자락의 색소폰도로 커브를 오르내리고 가례면 카페에서 마무리하는 내륙 라이딩",
       "entry": {
         "name": "초가산장",
@@ -2794,7 +2818,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=7qx5iJYcVWQ",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 53,
+      "courseKmCalc": 53
     },
     {
       "id": "tongyeong-mireukdo-dalla",
@@ -2802,24 +2828,28 @@
       "region": "경남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "통영대교를 건너 미륵도 산양일주로 23.9km를 돌아 달아공원 일몰을 보고 돌아오는 해안 코스",
       "entry": {
-        "name": "소반",
-        "lat": 34.7866213027582,
-        "lon": 128.392089744249
+        "name": "통영대교",
+        "lat": 34.8306027661037,
+        "lon": 128.404773526015
       },
       "waypoints": [
         {
           "name": "달아공원",
           "lat": 34.7698001783797,
           "lon": 128.401242404975
+        },
+        {
+          "name": "도남관광단지",
+          "lat": 34.8255865841725,
+          "lon": 128.43347511473
         }
       ],
       "exit": {
-        "name": "통영767카페",
-        "lat": 34.7704073531606,
-        "lon": 128.407332703792
+        "name": "통영대교",
+        "lat": 34.8306027661037,
+        "lon": 128.404773526015
       },
       "foodZone": {
         "lat": 34.7866200349534,
@@ -2827,8 +2857,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 34.7704073531606,
-        "lon": 128.407332703792,
+        "lat": 34.8306027661037,
+        "lon": 128.404773526015,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -2877,7 +2907,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=wOeI6mFyWQY",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-18",
+      "courseKm": 26,
+      "courseKmCalc": 26
     },
     {
       "id": "sunchang-gangcheonsan",
@@ -2885,29 +2917,28 @@
       "region": "전북",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "순창 메타세콰이어길을 지나 강천산군립공원 입구로 들어가 강천사까지 오르는 계곡 코스. 가을 단풍철 라이더가 몰리는 구간",
       "entry": {
-        "name": "강천산가든",
-        "lat": 35.4146165922291,
-        "lon": 127.074916340299
+        "name": "순창메타세콰이어길",
+        "lat": 35.3830063234915,
+        "lon": 127.103944631474
       },
       "waypoints": [
         {
-          "name": "강천산군립공원",
-          "lat": 35.4031966821937,
-          "lon": 127.060211394492
+          "name": "강천산군립공원 매표소",
+          "lat": 35.4119742215276,
+          "lon": 127.073689386438
         },
         {
-          "name": "강천사",
-          "lat": 35.398782202727,
-          "lon": 127.055653225104
+          "name": "강천제",
+          "lat": 35.406842456541,
+          "lon": 127.080464881847
         }
       ],
       "exit": {
-        "name": "다래",
-        "lat": 35.398782202727,
-        "lon": 127.055653225104
+        "name": "팔덕면행정복지센터",
+        "lat": 35.3915640217898,
+        "lon": 127.097150858406
       },
       "foodZone": {
         "lat": 35.4148396711253,
@@ -2915,8 +2946,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 35.398782202727,
-        "lon": 127.055653225104,
+        "lat": 35.3915640217898,
+        "lon": 127.097150858406,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -2975,7 +3006,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=3sX2XZvdAO8",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-18",
+      "courseKm": 9,
+      "courseKmCalc": 9
     },
     {
       "id": "seoul-namsan-hangang-night",
@@ -2983,18 +3016,17 @@
       "region": "서울",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "남산공원에서 N서울타워를 지나 소월길로 내려와 노들섬과 한강대교로 이어지는 서울 야경 코스",
       "entry": {
-        "name": "남산공원",
-        "lat": 37.5519463770035,
-        "lon": 126.988092003561
+        "name": "백범광장",
+        "lat": 37.5549251395326,
+        "lon": 126.979914019349
       },
       "waypoints": [
         {
-          "name": "N서울타워",
-          "lat": 37.5511225714939,
-          "lon": 126.987867837993
+          "name": "남산도서관 주차장",
+          "lat": 37.5525564160959,
+          "lon": 126.982158117042
         },
         {
           "name": "노들섬",
@@ -3003,9 +3035,9 @@
         }
       ],
       "exit": {
-        "name": "어반플랜트 한강대교점",
-        "lat": 37.5211806106503,
-        "lon": 126.961427012033
+        "name": "한강대교남단교차로",
+        "lat": 37.5130293559068,
+        "lon": 126.954204316851
       },
       "foodZone": {
         "lat": 37.5573810686541,
@@ -3013,8 +3045,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 37.5211806106503,
-        "lon": 126.961427012033,
+        "lat": 37.5130293559068,
+        "lon": 126.954204316851,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -3081,7 +3113,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=PGVK6NkXR3A",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-18",
+      "courseKm": 10,
+      "courseKmCalc": 10
     },
     {
       "id": "seoul-bugak-skyway-palgakjeong",
@@ -3089,24 +3123,28 @@
       "region": "서울",
       "tier": "ONE_HOUR",
       "type": "riding",
-      "courseKm": null,
       "intro": "와룡공원에서 북악스카이웨이를 타고 팔각정 전망대까지 올랐다가 성북동으로 내려오는 서울 도심 야경 코스",
       "entry": {
         "name": "와룡공원",
-        "lat": 37.5911688666848,
-        "lon": 126.990123964035
+        "lat": 37.5894344821269,
+        "lon": 126.989381438518
       },
       "waypoints": [
         {
-          "name": "북악팔각정",
+          "name": "하늘전망대",
+          "lat": 37.6050751664484,
+          "lon": 126.986077795286
+        },
+        {
+          "name": "북악팔각정 주차장",
           "lat": 37.601975429062,
           "lon": 126.980551282647
         }
       ],
       "exit": {
-        "name": "다원",
-        "lat": 37.5972785657466,
-        "lon": 126.983525307887
+        "name": "한성대학교",
+        "lat": 37.5832206246787,
+        "lon": 127.010389323396
       },
       "foodZone": {
         "lat": 37.6113420731628,
@@ -3114,8 +3152,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 37.5972785657466,
-        "lon": 126.983525307887,
+        "lat": 37.5832206246787,
+        "lon": 127.010389323396,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -3182,7 +3220,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=N-6mgxhsH90",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-18",
+      "courseKm": 11,
+      "courseKmCalc": 11
     },
     {
       "id": "sacheon-bito-samcheonpo",
@@ -3190,7 +3230,6 @@
       "region": "경남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "비토섬 굴구이로 점심을 먹고 삼천포대교를 건너 왕복하는 남해안 다리 코스",
       "entry": {
         "name": "원조굴구이한마당",
@@ -3270,7 +3309,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=D56fQJEYw6k",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 49,
+      "courseKmCalc": 49
     },
     {
       "id": "pocheon-gwangneung-sanjeong",
@@ -3278,7 +3319,6 @@
       "region": "경기",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "국립수목원 광릉숲에서 이동갈비로 점심을 먹고 산정호수를 돌아 내촌 라이더 카페까지 내려오는 포천 원정 코스",
       "entry": {
         "name": "국립수목원",
@@ -3371,7 +3411,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=GEEebybozC4",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 86,
+      "courseKmCalc": 86
     },
     {
       "id": "paju-heyri-imjingak",
@@ -3379,7 +3421,6 @@
       "region": "경기",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "헤이리 예술마을에서 임진각 평화누리공원을 지나 문산 온더레일까지, 자유로로 달려가는 서북부 코스",
       "entry": {
         "name": "헤이리예술마을",
@@ -3472,7 +3513,8 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=g-SbVpt1WXs",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": null
     },
     {
       "id": "namyangju-paldang-bukhangang",
@@ -3480,7 +3522,6 @@
       "region": "경기",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "팔당전망대에서 운길산역과 밝은광장 바이크카페를 지나 북한강로를 따라 대너리스까지 달리는 강변 코스",
       "entry": {
         "name": "팔당전망대",
@@ -3578,7 +3619,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=OLQf6gq1fF0",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 34,
+      "courseKmCalc": 34
     },
     {
       "id": "namhae-mulmi-daraengi",
@@ -3586,7 +3629,6 @@
       "region": "경남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "미조항에서 물미해안도로를 따라 물건리·다랭이마을로 이어지는 남해 동부 해안 코스",
       "entry": {
         "name": "미조식당",
@@ -3666,7 +3708,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=F1kh7ihaEhM",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 49,
+      "courseKmCalc": 49
     },
     {
       "id": "muju-deogyusan-gucheon",
@@ -3674,7 +3718,6 @@
       "region": "전북",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "구천동 계곡을 따라 라제통문을 지나 덕유산리조트까지 오르는 계곡 코스. 여름 계곡과 겨울 설경이 모두 좋다",
       "entry": {
         "name": "구천동맛집",
@@ -3763,7 +3806,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=TaWkhmacXaY",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 42,
+      "courseKmCalc": 42
     },
     {
       "id": "miryang-eoreumgol-unmunsan",
@@ -3771,7 +3816,6 @@
       "region": "경남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "밀양 얼음골 계곡을 따라 운문산 방면 고갯길을 오르내리는 영남알프스 입문 코스",
       "entry": {
         "name": "가마솥에누룽지",
@@ -3851,7 +3895,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=AjxIfvHi6Q8",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 123,
+      "courseKmCalc": 123
     },
     {
       "id": "jinhae-coastal-loop",
@@ -3859,29 +3905,28 @@
       "region": "경남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "진해 남부 해안을 소죽도에서 사도까지 잇는 해안도로. 행암철길마을과 제덕해수욕장을 지나 오션뷰 카페에서 마무리",
       "entry": {
-        "name": "대섬횟집",
-        "lat": 35.1150586536928,
-        "lon": 128.700450576328
+        "name": "소죽도공원",
+        "lat": 35.1419544586308,
+        "lon": 128.688170308622
       },
       "waypoints": [
         {
-          "name": "행암철길마을",
-          "lat": 35.1134739578125,
-          "lon": 128.701154901779
+          "name": "어은부락마을회관",
+          "lat": 35.1151780351623,
+          "lon": 128.728677773058
         },
         {
-          "name": "제덕해수욕장",
-          "lat": 35.1051068368644,
-          "lon": 128.73473204902
+          "name": "웅천동행정복지센터",
+          "lat": 35.1113018146504,
+          "lon": 128.749593658138
         }
       ],
       "exit": {
-        "name": "코피카페",
-        "lat": 35.1149393596035,
-        "lon": 128.700165889544
+        "name": "와성마을회관",
+        "lat": 35.10110797777,
+        "lon": 128.763405534699
       },
       "foodZone": {
         "lat": 35.11505742007636,
@@ -3889,8 +3934,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 35.1149393596035,
-        "lon": 128.700165889544,
+        "lat": 35.10110797777,
+        "lon": 128.763405534699,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -3938,7 +3983,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=ElQ6d-yuvfs",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-18",
+      "courseKm": 12,
+      "courseKmCalc": 12
     },
     {
       "id": "jinan-maisan-moraejae",
@@ -3946,7 +3993,6 @@
       "region": "전북",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "마이산 탑사에서 모래재 고갯길을 넘어 부귀 메타세쿼이아길로 내려오는 진안 내륙 와인딩. 오르내림과 가로수 터널이 번갈아 나온다",
       "entry": {
         "name": "초가정담",
@@ -4035,7 +4081,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=fKYksajMZuI",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 39,
+      "courseKmCalc": 39
     },
     {
       "id": "haenam-ttangkkeut-coastal",
@@ -4043,12 +4091,11 @@
       "region": "전남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "땅끝마을에서 전망대와 모노레일을 잇는 해안 코스. 육지의 끝에서 남해 바다를 정면으로 마주한다",
       "entry": {
-        "name": "보물섬회식당",
-        "lat": 34.2982959562559,
-        "lon": 126.52875967145
+        "name": "송호해수욕장",
+        "lat": 34.3143523150277,
+        "lon": 126.519733179238
       },
       "waypoints": [
         {
@@ -4057,15 +4104,15 @@
           "lon": 126.5249918738
         },
         {
-          "name": "땅끝모노레일",
-          "lat": 34.2968050736282,
-          "lon": 126.527700688924
+          "name": "사구미해수욕장",
+          "lat": 34.3214571036351,
+          "lon": 126.580685226719
         }
       ],
       "exit": {
-        "name": "카페시작",
-        "lat": 34.29705599258,
-        "lon": 126.528038073907
+        "name": "송호해수욕장",
+        "lat": 34.3143523150277,
+        "lon": 126.519733179238
       },
       "foodZone": {
         "lat": 34.2982954175298,
@@ -4073,8 +4120,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 34.29705599258,
-        "lon": 126.528038073907,
+        "lat": 34.3143523150277,
+        "lon": 126.519733179238,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -4123,7 +4170,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=4Z12G5Gch80",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-18",
+      "courseKm": 21,
+      "courseKmCalc": 21
     },
     {
       "id": "hadong-hwagae-ssanggyesa",
@@ -4131,29 +4180,28 @@
       "region": "경남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "화개장터에서 제첩국으로 점심을 먹고 쌍계사 십리벚꽃길을 따라 오르는 지리산 자락 코스",
       "entry": {
-        "name": "섬진강맛집",
-        "lat": 35.1898770242028,
-        "lon": 127.623228827651
+        "name": "화개면사무소",
+        "lat": 35.193927157093,
+        "lon": 127.627039866915
       },
       "waypoints": [
         {
-          "name": "화개장터",
-          "lat": 35.1898770242028,
-          "lon": 127.623228827651
+          "name": "쌍계사주차장",
+          "lat": 35.2306800145687,
+          "lon": 127.641916015012
         },
         {
           "name": "쌍계사",
-          "lat": 35.23284434960259,
-          "lon": 127.64984335713582
+          "lat": 35.2327847663659,
+          "lon": 127.651035224824
         }
       ],
       "exit": {
-        "name": "티카페하동",
-        "lat": 35.2264632094596,
-        "lon": 127.643464890854
+        "name": "남도교차로",
+        "lat": 35.186251249416,
+        "lon": 127.625110836701
       },
       "foodZone": {
         "lat": 35.1898157557993,
@@ -4161,8 +4209,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 35.2264632094596,
-        "lon": 127.643464890854,
+        "lat": 35.186251249416,
+        "lon": 127.625110836701,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -4211,7 +4259,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=-uJIoAjzea8",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-18",
+      "courseKm": 13,
+      "courseKmCalc": 13
     },
     {
       "id": "gurye-seongsamjae-nogodan",
@@ -4219,7 +4269,6 @@
       "region": "전남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "구례 산동면에서 노고단로를 타고 해발 1,102m 성삼재휴게소까지 오르는 지리산 와인딩. 차로 오를 수 있는 국내 최고 고도의 포장도로 중 하나",
       "entry": {
         "name": "양미한옥가든",
@@ -4294,7 +4343,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=wnsbpyi-FSc",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 48,
+      "courseKmCalc": 48
     },
     {
       "id": "goheung-space-launch-coastal",
@@ -4302,29 +4353,28 @@
       "region": "전남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "영남면 해맞이로를 따라 남열해돋이해수욕장에서 우주발사전망대까지, 다도해 섬 사이로 열린 바다를 달리는 코스",
       "entry": {
-        "name": "만나식당",
-        "lat": 34.6017883035602,
-        "lon": 127.45701185941
+        "name": "영남파출소",
+        "lat": 34.6026350408128,
+        "lon": 127.45245869049
       },
       "waypoints": [
         {
-          "name": "남열해돋이해수욕장",
-          "lat": 34.58102919668,
-          "lon": 127.486261327427
+          "name": "남열전망대",
+          "lat": 34.5802100124092,
+          "lon": 127.464969311273
         },
         {
-          "name": "고흥우주발사전망대",
+          "name": "고흥 우주발사전망대",
           "lat": 34.5850330331251,
           "lon": 127.492302665379
         }
       ],
       "exit": {
-        "name": "카페마레",
-        "lat": 34.6288085990346,
-        "lon": 127.494516944258
+        "name": "우두교회",
+        "lat": 34.6321100109809,
+        "lon": 127.490155322188
       },
       "foodZone": {
         "lat": 34.601789739343,
@@ -4332,8 +4382,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 34.6288085990346,
-        "lon": 127.494516944258,
+        "lat": 34.6321100109809,
+        "lon": 127.490155322188,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -4391,7 +4441,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=FqmlPLZgcsc",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-18",
+      "courseKm": 19,
+      "courseKmCalc": 19
     },
     {
       "id": "geoje-windyhill-hakdong",
@@ -4399,7 +4451,6 @@
       "region": "경남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "지세포에서 시작해 바람의언덕과 학동 몽돌해변을 잇는 거제 남부 해안도로. 업다운이 이어지지만 바다 조망이 계속 열림",
       "entry": {
         "name": "거제멸치쌈밥",
@@ -4479,7 +4530,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=-F1OuDmz1L4",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 38,
+      "courseKmCalc": 38
     },
     {
       "id": "gapyeong-homyeongsan-cheongpyeong",
@@ -4487,7 +4540,6 @@
       "region": "경기",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "청평호반에서 호명산 자락을 돌아 쁘띠프랑스와 아침고요수목원을 잇고, 설악면 라이더 카페에서 끝내는 호수 코스",
       "entry": {
         "name": "청평호반문화체육센터",
@@ -4585,7 +4637,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=U2970iLiVzU",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 73,
+      "courseKmCalc": 73
     },
     {
       "id": "ganghwa-coastal-dongmak",
@@ -4593,7 +4647,6 @@
       "region": "인천",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "강화 길상면에서 전등사를 지나 동막해변과 석모대교를 잇는 서해 해안 코스. 갯벌과 낙조를 옆에 두고 달린다",
       "entry": {
         "name": "강화순무김치찌개",
@@ -4691,7 +4744,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=UCAZkLBjGEY",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 59,
+      "courseKmCalc": 59
     },
     {
       "id": "damyang-metasequoia-chuwolsan",
@@ -4699,7 +4754,6 @@
       "region": "전남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "메타세쿼이아 가로수길에서 출발해 추월산로로 접어들어 라이더 카페 담만장까지, 가로수 터널과 산길을 함께 달리는 코스",
       "entry": {
         "name": "덕인관",
@@ -4779,7 +4833,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=g2CekzQ1dXw",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 23,
+      "courseKmCalc": 23
     },
     {
       "id": "changwon-machang-guisan",
@@ -4787,29 +4843,28 @@
       "region": "경남",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "마창대교를 옆에 두고 삼귀해안로~귀산 바다길을 달린 뒤 라이더 카페 브룸과 오션뷰 카페모조에서 쉬는 반나절 코스",
       "entry": {
-        "name": "삼귀해안로 입구",
-        "lat": 35.165896184923,
-        "lon": 128.615890796017
+        "name": "귀산동마을회관",
+        "lat": 35.167418156321,
+        "lon": 128.615853083596
       },
       "waypoints": [
         {
-          "name": "마창대교",
-          "lat": 35.165896184923,
-          "lon": 128.615890796017
+          "name": "마창대교 주차장",
+          "lat": 35.1637744391967,
+          "lon": 128.600562281879
         },
         {
-          "name": "카페모조",
-          "lat": 35.1548471139988,
-          "lon": 128.609608031738
+          "name": "삼귀포구",
+          "lat": 35.1607681042471,
+          "lon": 128.60466112423
         }
       ],
       "exit": {
-        "name": "브룸라이더카페",
-        "lat": 35.163950209968,
-        "lon": 128.607385796384
+        "name": "귀산동마을회관",
+        "lat": 35.167418156321,
+        "lon": 128.615853083596
       },
       "foodZone": {
         "lat": 35.1630896269773,
@@ -4817,8 +4872,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 35.163950209968,
-        "lon": 128.607385796384,
+        "lat": 35.167418156321,
+        "lon": 128.615853083596,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -4876,7 +4931,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=bZfEDWHdiUE",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-18",
+      "courseKm": 4,
+      "courseKmCalc": 4
     },
     {
       "id": "busan-gijang-songjeong",
@@ -4884,7 +4941,6 @@
       "region": "부산",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "송정해수욕장에서 기장 해맞이로를 따라 웨이브온까지, 부산 동부 해안을 달리는 코스",
       "entry": {
         "name": "수변최고돼지국밥 송정점",
@@ -4964,7 +5020,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=CyEqKTsfVrU",
       "addedAt": "2026-12-07",
-      "updatedAt": "2026-12-07"
+      "updatedAt": "2026-12-07",
+      "courseKm": 26,
+      "courseKmCalc": 26
     },
     {
       "id": "saemangeum-janjado-buan",
@@ -4972,7 +5030,6 @@
       "region": "전북",
       "tier": "OVERNIGHT",
       "type": "riding",
-      "courseKm": null,
       "intro": "33.9km 새만금방조제를 건너 고군산군도 장자도, 부안 채석강·곰소까지 도는 서해안 1박 코스",
       "entry": {
         "name": "새만금방조제",
@@ -5070,7 +5127,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=hxjj_Sv53Fc",
       "addedAt": "2026-12-05",
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-05",
+      "courseKm": 59,
+      "courseKmCalc": 59
     },
     {
       "id": "wonju-sogeumsan-grandvalley",
@@ -5078,7 +5137,6 @@
       "region": "강원",
       "tier": "THREE_HOURS",
       "type": "destination",
-      "courseKm": null,
       "intro": "출렁다리·울렁다리를 걸으며 섬강 절벽을 보는 목적지형 코스. 동절기 매표 15:30 마감, 월요일 휴장",
       "entry": {
         "name": "소금산 그랜드밸리 매표소",
@@ -5166,7 +5224,8 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=Hi_xyhC_028",
       "addedAt": "2026-12-04",
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-05",
+      "courseKm": null
     },
     {
       "id": "mungyeong-yeonggang-ssangryong",
@@ -5174,7 +5233,6 @@
       "region": "경북",
       "tier": "THREE_HOURS",
       "type": "riding",
-      "courseKm": null,
       "intro": "영강을 따라 달리다 주암정을 지나 무운고개를 넘어 쌍룡계곡에서 끝나는 약 31km 강변·계곡 코스",
       "entry": {
         "name": "문경약돌한우타운",
@@ -5273,7 +5331,9 @@
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=ILkInTIevAQ",
       "addedAt": "2026-12-04",
-      "updatedAt": "2026-12-05"
+      "updatedAt": "2026-12-05",
+      "courseKm": 73,
+      "courseKmCalc": 73
     }
   ]
 }
