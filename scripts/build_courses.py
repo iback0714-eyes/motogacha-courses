@@ -25,6 +25,8 @@ MARKER = "<!-- motogacha-courses -->"
 TIERS = {"ONE_HOUR", "THREE_HOURS", "OVERNIGHT"}
 MAX_WAYPOINTS = 2          # 카카오내비 경유지 3개 중 1개는 맛집 자리
 MAX_SPREAD_KM = 150        # 한 코스 안의 지점이 출발점에서 이보다 멀면 잘못 찾은 것으로 봄
+OVERLAP_KM = 0.3           # 코스 지점과 맛집·카페·숙소가 이보다 가까우면 경고
+MIN_SPREAD_KM = 10         # 라이딩 코스의 지점 사이 직선거리 합이 이보다 짧으면 경고
 KST = timezone(timedelta(hours=9))
 
 API_KEY = os.environ.get("KAKAO_REST_API_KEY", "").strip()
@@ -107,6 +109,111 @@ def dist_km(a: tuple[float, float], b: tuple[float, float]) -> float:
     return r * 2 * math.atan2(math.sqrt(h), math.sqrt(1 - h))
 
 
+def route_points(course: dict) -> list[dict]:
+    return [course["entry"]] + list(course.get("waypoints") or []) + [course["exit"]]
+
+
+def same_route(a: dict, b: dict) -> bool:
+    """entry·waypoints·exit 좌표가 모두 같으면 같은 경로로 본다."""
+    pa, pb = route_points(a), route_points(b)
+    if len(pa) != len(pb):
+        return False
+    for x, y in zip(pa, pb):
+        if abs(float(x["lat"]) - float(y["lat"])) > 1e-5 or abs(float(x["lon"]) - float(y["lon"])) > 1e-5:
+            return False
+    return True
+
+
+def number_km(v) -> int | None:
+    """0보다 큰 숫자만 정수 km로 바꾼다 (bool 제외)."""
+    if isinstance(v, bool) or not isinstance(v, (int, float)):
+        return None
+    if not math.isfinite(v) or v <= 0:
+        return None
+    return int(round(v))
+
+
+def direction_km(course: dict) -> int | None:
+    """카카오모빌리티 길찾기(이륜차 car_type=7)로 실제 주행 거리(km)를 구한다."""
+    pts = route_points(course)
+    params = {
+        "origin": f"{pts[0]['lon']},{pts[0]['lat']}",
+        "destination": f"{pts[-1]['lon']},{pts[-1]['lat']}",
+        "car_type": 7,
+        "priority": "RECOMMEND",
+        "summary": "true",
+    }
+    if len(pts) > 2:
+        params["waypoints"] = "|".join(f"{p['lon']},{p['lat']}" for p in pts[1:-1])
+    url = "https://apis-navi.kakaomobility.com/v1/directions?" + urllib.parse.urlencode(params)
+    req = urllib.request.Request(url, headers={"Authorization": f"KakaoAK {API_KEY}"})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            data = json.load(r)
+    except Exception as e:  # noqa: BLE001
+        log(f"  ! 카카오모빌리티 길찾기 오류 ({course.get('id')}): {e}")
+        return None
+    routes = data.get("routes") or []
+    if not routes:
+        log(f"  ! 카카오모빌리티 길찾기 응답에 경로 없음 ({course.get('id')})")
+        return None
+    route = routes[0]
+    if route.get("result_code") != 0:
+        log(f"  ! 카카오모빌리티 길찾기 실패 ({course.get('id')}, result_code {route.get('result_code')}: {route.get('result_msg')})")
+        return None
+    distance = (route.get("summary") or {}).get("distance")
+    if not isinstance(distance, (int, float)) or isinstance(distance, bool) or distance <= 0:
+        log(f"  ! 카카오모빌리티 길찾기 거리 값 없음 ({course.get('id')})")
+        return None
+    return int(round(distance / 1000))
+
+
+def apply_km(course: dict, raw: dict, prev: dict | None) -> None:
+    """리포트 courseKm 또는 카카오모빌리티 계산값으로 courseKm를 채운다."""
+    report_km = number_km(raw.get("courseKm"))
+
+    # 같은 id·같은 좌표로 이전에 계산해 둔 값이 있으면 API를 다시 부르지 않는다.
+    calc_km = None
+    if prev and same_route(course, prev):
+        calc_km = number_km(prev.get("courseKmCalc"))
+        if calc_km is None and report_km is None:
+            calc_km = number_km(prev.get("courseKm"))
+    if calc_km is None:
+        calc_km = direction_km(course)
+
+    course["courseKm"] = report_km if report_km is not None else calc_km
+    if calc_km is not None:
+        course["courseKmCalc"] = calc_km
+    course["courseKmReport"] = report_km
+
+
+def check_course(course: dict) -> None:
+    """최종 반영된 코스에 대해 겹침·직선거리·길이 불일치 경고를 로그에 남긴다."""
+    title = course["title"]
+    report_km = number_km(course.get("courseKmReport"))
+    calc_km = number_km(course.get("courseKmCalc"))
+
+    pts = route_points(course)
+    labels = ["출발"] + [f"경유{i + 1}" for i in range(len(course.get("waypoints") or []))] + ["도착"]
+    places = ([("맛집", p) for p in course.get("fixedFoods") or []]
+              + [("카페", p) for p in course.get("fixedCafes") or []]
+              + [("숙소", p) for p in course.get("fixedLodgings") or []])
+
+    for label, pt in zip(labels, pts):
+        for kind, place in places:
+            d = dist_km((pt["lat"], pt["lon"]), (place["lat"], place["lon"]))
+            if d <= OVERLAP_KM:
+                log(f"  ! 코스 지점이 가게와 겹침: '{title}' {label} '{pt.get('name')}' ↔ {kind} '{place.get('name')}' {d * 1000:.0f}m")
+
+    spread = sum(dist_km((pts[i]["lat"], pts[i]["lon"]), (pts[i + 1]["lat"], pts[i + 1]["lon"]))
+                 for i in range(len(pts) - 1))
+    if (course.get("type") or "riding") == "riding" and spread < MIN_SPREAD_KM:
+        log(f"  ! 코스 지점이 너무 가까움: '{title}' 직선거리 합 {spread:.1f}km")
+
+    if report_km is not None and calc_km is not None and (report_km > calc_km * 2 or calc_km > report_km * 2):
+        log(f"  ! 코스 길이 불일치 (리포트 {report_km} / 계산 {calc_km}): '{title}'")
+
+
 # ---------------- 리포트 읽기 ----------------
 
 def extract_blocks(md: str) -> list[dict]:
@@ -183,7 +290,6 @@ def convert(c: dict, report_date: str) -> dict | None:
         "region": region,
         "tier": tier,
         "type": c.get("type") or "riding",
-        "courseKm": None,
         "intro": c.get("intro") or "",
         "entry": start,
         "waypoints": waypoints,
@@ -219,6 +325,7 @@ def main() -> int:
             previous = {}
 
     merged: dict[str, dict] = {}
+    merged_raw: dict[str, dict] = {}
     for c in json.loads(BASE.read_text(encoding="utf-8")).get("courses", []):
         merged[c["id"]] = c
 
@@ -236,12 +343,21 @@ def main() -> int:
                     log(f"  = '{course['title']}': 더 최신 리포트 값이 있어 유지")
                     continue
                 merged[course["id"]] = course
+                merged_raw[course["id"]] = raw
                 log(f"  + '{course['title']}' 반영 (경유 {len(course['waypoints'])} · 맛집 {len(course['fixedFoods'])} · 카페 {len(course['fixedCafes'])})")
 
     # 처음 들어온 날짜는 유지
     for cid, c in merged.items():
         if cid in previous and previous[cid].get("addedAt"):
             c["addedAt"] = min(str(previous[cid]["addedAt"]), str(c.get("addedAt") or "9999"))
+
+    # 최종 반영된 코스만 길이를 채우고 검사해 경고를 남긴다 (예전 리포트 버전은 건너뜀).
+    log("## 코스 길이·검사")
+    for cid, c in merged.items():
+        apply_km(c, merged_raw.get(cid, {}), previous.get(cid))
+        log(f"  · '{c['title']}': courseKm {c.get('courseKm')}")
+        check_course(c)
+        c.pop("courseKmReport", None)
 
     courses = sorted(merged.values(), key=lambda c: (str(c.get("addedAt") or ""), c["id"]), reverse=True)
     version = max((str(c.get("updatedAt") or "") for c in courses), default="")
