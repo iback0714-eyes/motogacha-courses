@@ -1,0 +1,46 @@
+name: Build MotoGacha Weather JSON
+
+on:
+  schedule:
+    - cron: "20 2,8,14,20 * * *"
+  workflow_run:
+    workflows: ["Build MotoGacha Courses JSON"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-courses
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build data/weather.json
+        env:
+          KMA_SERVICE_KEY: ${{ secrets.KMA_SERVICE_KEY }}
+        run: python scripts/build_weather.py
+
+      - name: Commit if changed
+        run: |
+          if git status --porcelain data/weather.json | grep -q .; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/weather.json
+            BASE=$(python3 -c "import json; print(json.load(open('data/weather.json', encoding='utf-8'))['base'])")
+            git commit -m "weather: ${BASE}"
+            git pull --rebase origin main
+            git push
+          else
+            echo "weather.json 변경 없음"
+          fi
