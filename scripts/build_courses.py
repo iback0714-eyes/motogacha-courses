@@ -25,8 +25,8 @@ MARKER = "<!-- motogacha-courses -->"
 TIERS = {"ONE_HOUR", "THREE_HOURS", "OVERNIGHT"}
 MAX_WAYPOINTS = 2          # 카카오내비 경유지 3개 중 1개는 맛집 자리
 MAX_SPREAD_KM = 150        # 한 코스 안의 지점이 출발점에서 이보다 멀면 잘못 찾은 것으로 봄
-OVERLAP_KM = 0.3           # 코스 지점과 맛집·카페·숙소가 이보다 가까우면 경고
 MIN_SPREAD_KM = 10         # 라이딩 코스의 지점 사이 직선거리 합이 이보다 짧으면 경고
+CIRCULAR_KM = 0.05        # 출발과 도착이 이보다 가까우면 순환 코스로 봄 (50m)
 KST = timezone(timedelta(hours=9))
 
 API_KEY = os.environ.get("KAKAO_REST_API_KEY", "").strip()
@@ -133,9 +133,8 @@ def number_km(v) -> int | None:
     return int(round(v))
 
 
-def direction_km(course: dict) -> int | None:
-    """카카오모빌리티 길찾기(이륜차 car_type=7)로 실제 주행 거리(km)를 구한다."""
-    pts = route_points(course)
+def _directions(course_id, pts: list[dict]) -> float | None:
+    """카카오모빌리티 길찾기(이륜차 car_type=7) 1회 호출 → 주행 거리(m). 실패 시 None."""
     params = {
         "origin": f"{pts[0]['lon']},{pts[0]['lat']}",
         "destination": f"{pts[-1]['lon']},{pts[-1]['lat']}",
@@ -151,19 +150,46 @@ def direction_km(course: dict) -> int | None:
         with urllib.request.urlopen(req, timeout=20) as r:
             data = json.load(r)
     except Exception as e:  # noqa: BLE001
-        log(f"  ! 카카오모빌리티 길찾기 오류 ({course.get('id')}): {e}")
+        log(f"  ! 카카오모빌리티 길찾기 오류 ({course_id}): {e}")
         return None
     routes = data.get("routes") or []
     if not routes:
-        log(f"  ! 카카오모빌리티 길찾기 응답에 경로 없음 ({course.get('id')})")
+        log(f"  ! 카카오모빌리티 길찾기 응답에 경로 없음 ({course_id})")
         return None
     route = routes[0]
     if route.get("result_code") != 0:
-        log(f"  ! 카카오모빌리티 길찾기 실패 ({course.get('id')}, result_code {route.get('result_code')}: {route.get('result_msg')})")
+        log(f"  ! 카카오모빌리티 길찾기 실패 ({course_id}, result_code {route.get('result_code')}: {route.get('result_msg')})")
         return None
     distance = (route.get("summary") or {}).get("distance")
     if not isinstance(distance, (int, float)) or isinstance(distance, bool) or distance <= 0:
-        log(f"  ! 카카오모빌리티 길찾기 거리 값 없음 ({course.get('id')})")
+        log(f"  ! 카카오모빌리티 길찾기 거리 값 없음 ({course_id})")
+        return None
+    return float(distance)
+
+
+def direction_km(course: dict) -> int | None:
+    """카카오모빌리티 길찾기(이륜차 car_type=7)로 실제 주행 거리(km)를 구한다.
+
+    출발과 도착이 50m 안인 순환 코스는 마지막 경유지에서 끊어 두 번 호출해 합산한다.
+    경유지도 없는 순환 코스는 계산을 생략하고 None을 돌려준다(리포트 courseKm만 사용).
+    """
+    pts = route_points(course)
+    cid = course.get("id")
+    wps = course.get("waypoints") or []
+    if dist_km((pts[0]["lat"], pts[0]["lon"]), (pts[-1]["lat"], pts[-1]["lon"])) < CIRCULAR_KM:
+        if not wps:
+            return None
+        first = [pts[0]] + list(wps)
+        second = [wps[-1], pts[-1]]
+        d1 = _directions(cid, first)
+        if d1 is None:
+            return None
+        d2 = _directions(cid, second)
+        if d2 is None:
+            return None
+        return int(round((d1 + d2) / 1000))
+    distance = _directions(cid, pts)
+    if distance is None:
         return None
     return int(round(distance / 1000))
 
@@ -171,6 +197,14 @@ def direction_km(course: dict) -> int | None:
 def apply_km(course: dict, raw: dict, prev: dict | None) -> None:
     """리포트 courseKm 또는 카카오모빌리티 계산값으로 courseKm를 채운다."""
     report_km = number_km(raw.get("courseKm"))
+
+    # 경유지 없는 순환 코스는 길찾기 계산을 생략하고 리포트 값만 쓴다.
+    pts = route_points(course)
+    if (not (course.get("waypoints") or [])
+            and dist_km((pts[0]["lat"], pts[0]["lon"]), (pts[-1]["lat"], pts[-1]["lon"])) < CIRCULAR_KM):
+        course["courseKm"] = report_km
+        course["courseKmReport"] = report_km
+        return
 
     # 같은 id·같은 좌표로 이전에 계산해 둔 값이 있으면 API를 다시 부르지 않는다.
     calc_km = None
@@ -187,8 +221,13 @@ def apply_km(course: dict, raw: dict, prev: dict | None) -> None:
     course["courseKmReport"] = report_km
 
 
+def norm_name(name) -> str:
+    """가게 이름 비교용: 공백을 모두 지우고 소문자로."""
+    return re.sub(r"\s+", "", name or "").casefold()
+
+
 def check_course(course: dict) -> None:
-    """최종 반영된 코스에 대해 겹침·직선거리·길이 불일치 경고를 로그에 남긴다."""
+    """최종 반영된 코스에 대해 겹침·직선거리·길이 경고를 로그에 남긴다."""
     title = course["title"]
     report_km = number_km(course.get("courseKmReport"))
     calc_km = number_km(course.get("courseKmCalc"))
@@ -199,10 +238,14 @@ def check_course(course: dict) -> None:
               + [("카페", p) for p in course.get("fixedCafes") or []]
               + [("숙소", p) for p in course.get("fixedLodgings") or []])
 
+    # 지점 이름이 가게 이름과 같을 때만 겹침으로 본다 (300m 근접 기준은 오탐이 많아 제외).
     for label, pt in zip(labels, pts):
+        pt_name = norm_name(pt.get("name"))
+        if not pt_name:
+            continue
         for kind, place in places:
-            d = dist_km((pt["lat"], pt["lon"]), (place["lat"], place["lon"]))
-            if d <= OVERLAP_KM:
+            if pt_name == norm_name(place.get("name")):
+                d = dist_km((pt["lat"], pt["lon"]), (place["lat"], place["lon"]))
                 log(f"  ! 코스 지점이 가게와 겹침: '{title}' {label} '{pt.get('name')}' ↔ {kind} '{place.get('name')}' {d * 1000:.0f}m")
 
     spread = sum(dist_km((pts[i]["lat"], pts[i]["lon"]), (pts[i + 1]["lat"], pts[i + 1]["lon"]))
@@ -212,6 +255,9 @@ def check_course(course: dict) -> None:
 
     if report_km is not None and calc_km is not None and (report_km > calc_km * 2 or calc_km > report_km * 2):
         log(f"  ! 코스 길이 불일치 (리포트 {report_km} / 계산 {calc_km}): '{title}'")
+
+    if calc_km is not None and calc_km > spread * 3:
+        log(f"  ! 코스 길이 과다 (직선 {spread:.1f} / 계산 {calc_km}): '{title}'")
 
 
 # ---------------- 리포트 읽기 ----------------
