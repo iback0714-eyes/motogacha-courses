@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-19T11:57:23+09:00",
-  "base": "20261219 1100",
+  "generatedAt": "2026-12-19T17:54:44+09:00",
+  "base": "20261219 1700",
   "source": "기상청 단기예보",
   "courses": {
     "ulleungdo-coastal-loop": [
       {
         "date": "2026-12-19",
-        "tmin": 2,
-        "tmax": 7,
+        "tmin": 3,
+        "tmax": 5,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
-        "popMax": 30,
-        "windMax": 8.3,
+        "popMax": 20,
+        "windMax": 8.5,
         "flags": []
       },
       {
@@ -37,7 +37,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 13.5,
+        "windMax": 13.9,
         "flags": [
           "rain",
           "wind",
@@ -59,7 +59,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 6.9,
+        "windMax": 6.7,
         "flags": [
           "rain"
         ]
@@ -79,27 +79,27 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 1.0,
+        "windMax": 2.9,
         "flags": []
       }
     ],
     "sejong-geumgang-gobok": [
       {
         "date": "2026-12-19",
-        "tmin": -3,
-        "tmax": 3,
+        "tmin": -2,
+        "tmax": 0,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 3.7,
+        "windMax": 2.5,
         "flags": [
           "ice"
         ]
@@ -119,14 +119,14 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 2.4,
+        "windMax": 2.9,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-21",
-        "tmin": -3,
+        "tmin": -4,
         "tmax": 5,
         "am": {
           "sky": "맑음",
@@ -139,7 +139,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 3.2,
+        "windMax": 3.0,
         "flags": [
           "ice"
         ]
@@ -156,10 +156,10 @@
         "pm": {
           "sky": "구름많음",
           "rain": null,
-          "pop": 10
+          "pop": 20
         },
-        "popMax": 10,
-        "windMax": 1.0,
+        "popMax": 20,
+        "windMax": 1.3,
         "flags": [
           "ice"
         ]
@@ -169,25 +169,25 @@
       {
         "date": "2026-12-19",
         "tmin": 1,
-        "tmax": 7,
+        "tmax": 4,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "구름많음",
+          "sky": null,
           "rain": null,
-          "pop": 20
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 4.6,
+        "windMax": 5.1,
         "flags": []
       },
       {
         "date": "2026-12-20",
-        "tmin": -1,
-        "tmax": 4,
+        "tmin": 0,
+        "tmax": 5,
         "am": {
           "sky": "흐림",
           "rain": "비/눈",
@@ -199,7 +199,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.7,
+        "windMax": 8.2,
         "flags": [
           "rain",
           "ice",
@@ -208,7 +208,7 @@
       },
       {
         "date": "2026-12-21",
-        "tmin": -1,
+        "tmin": -2,
         "tmax": 7,
         "am": {
           "sky": "구름많음",
@@ -221,7 +221,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 5.0,
+        "windMax": 5.6,
         "flags": [
           "ice",
           "snow"
@@ -242,7 +242,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 2.0,
+        "windMax": 4.3,
         "flags": [
           "ice"
         ]
@@ -252,27 +252,27 @@
       {
         "date": "2026-12-19",
         "tmin": -10,
-        "tmax": -1,
+        "tmax": -5,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 3.6,
+        "windMax": 2.6,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-20",
-        "tmin": -12,
-        "tmax": 0,
+        "tmin": -11,
+        "tmax": 1,
         "am": {
           "sky": "흐림",
           "rain": "눈",
@@ -284,7 +284,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 3.0,
+        "windMax": 3.6,
         "flags": [
           "rain",
           "ice",
@@ -293,7 +293,7 @@
       },
       {
         "date": "2026-12-21",
-        "tmin": -7,
+        "tmin": -8,
         "tmax": -1,
         "am": {
           "sky": "흐림",
@@ -306,7 +306,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 3.3,
+        "windMax": 4.4,
         "flags": [
           "ice",
           "snow"
@@ -314,20 +314,20 @@
       },
       {
         "date": "2026-12-22",
-        "tmin": -11,
+        "tmin": -9,
         "tmax": 0,
         "am": {
-          "sky": "흐림",
+          "sky": "구름많음",
           "rain": null,
-          "pop": 30
+          "pop": 20
         },
         "pm": {
           "sky": "맑음",
           "rain": null,
           "pop": 0
         },
-        "popMax": 30,
-        "windMax": 1.0,
+        "popMax": 20,
+        "windMax": 4.0,
         "flags": [
           "ice"
         ]
@@ -337,24 +337,24 @@
       {
         "date": "2026-12-19",
         "tmin": 7,
-        "tmax": 9,
+        "tmax": 8,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 8.5,
+        "windMax": 8.3,
         "flags": []
       },
       {
         "date": "2026-12-20",
-        "tmin": 5,
+        "tmin": 6,
         "tmax": 8,
         "am": {
           "sky": "흐림",
@@ -367,7 +367,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 9.2,
+        "windMax": 10.1,
         "flags": [
           "rain",
           "wind"
@@ -375,7 +375,7 @@
       },
       {
         "date": "2026-12-21",
-        "tmin": 6,
+        "tmin": 5,
         "tmax": 9,
         "am": {
           "sky": "구름많음",
@@ -388,7 +388,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 11.0,
+        "windMax": 10.6,
         "flags": [
           "wind"
         ]
@@ -398,17 +398,17 @@
         "tmin": 6,
         "tmax": 10,
         "am": {
-          "sky": "맑음",
+          "sky": "구름많음",
           "rain": null,
-          "pop": 10
+          "pop": 20
         },
         "pm": {
           "sky": "맑음",
           "rain": null,
           "pop": 0
         },
-        "popMax": 10,
-        "windMax": 2.0,
+        "popMax": 20,
+        "windMax": 4.3,
         "flags": []
       }
     ],
@@ -416,26 +416,26 @@
       {
         "date": "2026-12-19",
         "tmin": -4,
-        "tmax": 2,
+        "tmax": -1,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 3.7,
+        "windMax": 2.1,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-20",
-        "tmin": -6,
+        "tmin": -5,
         "tmax": 4,
         "am": {
           "sky": "흐림",
@@ -444,11 +444,11 @@
         },
         "pm": {
           "sky": "흐림",
-          "rain": "비/눈",
-          "pop": 60
+          "rain": null,
+          "pop": 30
         },
         "popMax": 60,
-        "windMax": 2.1,
+        "windMax": 2.5,
         "flags": [
           "rain",
           "ice",
@@ -457,7 +457,7 @@
       },
       {
         "date": "2026-12-21",
-        "tmin": -4,
+        "tmin": -5,
         "tmax": 3,
         "am": {
           "sky": "맑음",
@@ -470,27 +470,27 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 2.8,
+        "windMax": 3.6,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-22",
-        "tmin": -3,
-        "tmax": 4,
+        "tmin": -2,
+        "tmax": 5,
         "am": {
           "sky": "구름많음",
           "rain": null,
-          "pop": 10
+          "pop": 20
         },
         "pm": {
           "sky": "맑음",
           "rain": null,
           "pop": 0
         },
-        "popMax": 10,
-        "windMax": 1.0,
+        "popMax": 20,
+        "windMax": 2.9,
         "flags": [
           "ice"
         ]
@@ -500,19 +500,19 @@
       {
         "date": "2026-12-19",
         "tmin": -1,
-        "tmax": 6,
+        "tmax": 2,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 4.3,
+        "windMax": 3.3,
         "flags": [
           "ice"
         ]
@@ -532,14 +532,14 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 3.5,
+        "windMax": 4.0,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-21",
-        "tmin": -2,
+        "tmin": -4,
         "tmax": 6,
         "am": {
           "sky": "맑음",
@@ -552,27 +552,27 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.6,
+        "windMax": 4.7,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-22",
-        "tmin": -3,
+        "tmin": -4,
         "tmax": 8,
         "am": {
-          "sky": "맑음",
+          "sky": "구름많음",
           "rain": null,
-          "pop": 10
+          "pop": 20
         },
         "pm": {
           "sky": "맑음",
           "rain": null,
           "pop": 0
         },
-        "popMax": 10,
-        "windMax": 1.0,
+        "popMax": 20,
+        "windMax": 2.3,
         "flags": [
           "ice"
         ]
@@ -582,19 +582,19 @@
       {
         "date": "2026-12-19",
         "tmin": -3,
-        "tmax": 3,
+        "tmax": 0,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 3.3,
+        "windMax": 2.5,
         "flags": [
           "ice"
         ]
@@ -614,7 +614,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 2.2,
+        "windMax": 2.9,
         "flags": [
           "ice",
           "snow"
@@ -622,7 +622,7 @@
       },
       {
         "date": "2026-12-21",
-        "tmin": -4,
+        "tmin": -6,
         "tmax": 4,
         "am": {
           "sky": "맑음",
@@ -635,14 +635,14 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 2.7,
+        "windMax": 3.3,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-22",
-        "tmin": -4,
+        "tmin": -5,
         "tmax": 6,
         "am": {
           "sky": "맑음",
@@ -655,7 +655,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 1.0,
+        "windMax": 2.1,
         "flags": [
           "ice"
         ]
@@ -665,40 +665,40 @@
       {
         "date": "2026-12-19",
         "tmin": -4,
-        "tmax": 2,
+        "tmax": -2,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 2.9,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -7,
+        "tmax": 2,
+        "am": {
           "sky": "흐림",
           "rain": null,
           "pop": 30
         },
-        "popMax": 30,
+        "pm": {
+          "sky": "흐림",
+          "rain": "눈",
+          "pop": 60
+        },
+        "popMax": 60,
         "windMax": 4.0,
         "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -7,
-        "tmax": 0,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "눈",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 3.0,
-        "flags": [
           "rain",
           "ice",
           "snow"
@@ -708,663 +708,6 @@
         "date": "2026-12-21",
         "tmin": -5,
         "tmax": 2,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 20,
-        "windMax": 3.4,
-        "flags": [
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -6,
-        "tmax": 3,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "busan-yeongdo-taejongdae": [
-      {
-        "date": "2026-12-19",
-        "tmin": 2,
-        "tmax": 9,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 4.7,
-        "flags": []
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": 2,
-        "tmax": 8,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "비",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 5.9,
-        "flags": [
-          "rain"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 3,
-        "tmax": 9,
-        "am": {
-          "sky": "흐림",
-          "rain": "비",
-          "pop": 60
-        },
-        "pm": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "popMax": 60,
-        "windMax": 11.6,
-        "flags": [
-          "rain",
-          "wind"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": 1,
-        "tmax": 9,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 1.0,
-        "flags": []
-      }
-    ],
-    "ulsan-daewangam-jujeon-gangdong": [
-      {
-        "date": "2026-12-19",
-        "tmin": 3,
-        "tmax": 9,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 5.9,
-        "flags": []
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": 3,
-        "tmax": 9,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "비",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 8.6,
-        "flags": [
-          "rain"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 5,
-        "tmax": 9,
-        "am": {
-          "sky": "흐림",
-          "rain": "비",
-          "pop": 60
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 60,
-        "windMax": 10.9,
-        "flags": [
-          "rain",
-          "wind"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": 2,
-        "tmax": 10,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 2.0,
-        "flags": []
-      }
-    ],
-    "taean-anmyeondo-coastal": [
-      {
-        "date": "2026-12-19",
-        "tmin": 0,
-        "tmax": 3,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 7.7,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -2,
-        "tmax": 3,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 7.5,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 0,
-        "tmax": 5,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 20,
-        "windMax": 5.9,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": 2,
-        "tmax": 7,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 10
-        },
-        "pm": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 10
-        },
-        "popMax": 10,
-        "windMax": 1.0,
-        "flags": []
-      }
-    ],
-    "pohang-homigot-yeongdeok-coast": [
-      {
-        "date": "2026-12-19",
-        "tmin": 2,
-        "tmax": 9,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 7.6,
-        "flags": []
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": 1,
-        "tmax": 9,
-        "am": {
-          "sky": "흐림",
-          "rain": "비",
-          "pop": 60
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "비",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 12.8,
-        "flags": [
-          "rain",
-          "wind"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 1,
-        "tmax": 9,
-        "am": {
-          "sky": "흐림",
-          "rain": "비",
-          "pop": 60
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 60,
-        "windMax": 9.1,
-        "flags": [
-          "rain",
-          "wind",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": 0,
-        "tmax": 9,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 2.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "jeongseon-donggang-yeongwol": [
-      {
-        "date": "2026-12-19",
-        "tmin": -7,
-        "tmax": 3,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 3.6,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -9,
-        "tmax": 4,
-        "am": {
-          "sky": "흐림",
-          "rain": "눈",
-          "pop": 60
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "눈",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 4.5,
-        "flags": [
-          "rain",
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -5,
-        "tmax": 4,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 30,
-        "windMax": 3.3,
-        "flags": [
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -9,
-        "tmax": 5,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 10
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 10,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "jeju-aewol-hallim-coast": [
-      {
-        "date": "2026-12-19",
-        "tmin": 6,
-        "tmax": 8,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 11.6,
-        "flags": [
-          "wind"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": 4,
-        "tmax": 7,
-        "am": {
-          "sky": "흐림",
-          "rain": "비",
-          "pop": 60
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 60,
-        "windMax": 11.8,
-        "flags": [
-          "rain",
-          "wind"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 6,
-        "tmax": 8,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 12.8,
-        "flags": [
-          "wind"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": 5,
-        "tmax": 9,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "pm": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "popMax": 20,
-        "windMax": 2.0,
-        "flags": []
-      }
-    ],
-    "inje-misiryeong-sokcho": [
-      {
-        "date": "2026-12-19",
-        "tmin": -8,
-        "tmax": 4,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "popMax": 20,
-        "windMax": 3.6,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -9,
-        "tmax": 3,
-        "am": {
-          "sky": "흐림",
-          "rain": "눈",
-          "pop": 60
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "눈",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 5.1,
-        "flags": [
-          "rain",
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -5,
-        "tmax": 5,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 20,
-        "windMax": 3.3,
-        "flags": [
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -6,
-        "tmax": 6,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 10
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 10,
-        "windMax": 2.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "gangneung-jumunjin-jeongdongjin-coast": [
-      {
-        "date": "2026-12-19",
-        "tmin": 0,
-        "tmax": 6,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 4.5,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": 0,
-        "tmax": 4,
-        "am": {
-          "sky": "흐림",
-          "rain": "눈",
-          "pop": 60
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "비/눈",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 4.6,
-        "flags": [
-          "rain",
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -3,
-        "tmax": 6,
         "am": {
           "sky": "구름많음",
           "rain": null,
@@ -1384,1618 +727,8 @@
       },
       {
         "date": "2026-12-22",
-        "tmin": -4,
-        "tmax": 7,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "danyang-dodamsambong-bobaljae": [
-      {
-        "date": "2026-12-19",
-        "tmin": -3,
-        "tmax": 3,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 4.0,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -5,
-        "tmax": 2,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "비/눈",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 2.0,
-        "flags": [
-          "rain",
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -3,
-        "tmax": 3,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 3.0,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -4,
-        "tmax": 4,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "boryeong-muchangpo-daecheon": [
-      {
-        "date": "2026-12-19",
-        "tmin": -5,
-        "tmax": 4,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 8.1,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -7,
-        "tmax": 4,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 8.1,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -5,
-        "tmax": 5,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "popMax": 20,
-        "windMax": 6.6,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -3,
-        "tmax": 8,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 10
-        },
-        "popMax": 20,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "andong-hahoe-bultangodo": [
-      {
-        "date": "2026-12-19",
-        "tmin": -2,
-        "tmax": 6,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 4.1,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -4,
-        "tmax": 5,
-        "am": {
-          "sky": "흐림",
-          "rain": "비/눈",
-          "pop": 60
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "비/눈",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 1.7,
-        "flags": [
-          "rain",
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -2,
-        "tmax": 6,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 20,
-        "windMax": 2.7,
-        "flags": [
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -5,
-        "tmax": 7,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "yeosu-dolsan-baekri-seomsum": [
-      {
-        "date": "2026-12-19",
-        "tmin": 3,
-        "tmax": 8,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 4.6,
-        "flags": []
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": 2,
-        "tmax": 7,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 3.8,
-        "flags": []
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 2,
-        "tmax": 8,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 5.4,
-        "flags": []
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": 0,
-        "tmax": 8,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "yeongjong-muuido-coastal": [
-      {
-        "date": "2026-12-19",
-        "tmin": -4,
-        "tmax": 1,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 7.3,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -6,
-        "tmax": 2,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 5.1,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -5,
-        "tmax": 3,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "popMax": 30,
-        "windMax": 4.8,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -2,
-        "tmax": 6,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 10
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 10
-        },
-        "popMax": 10,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "yeonggwang-baeksu-coastal": [
-      {
-        "date": "2026-12-19",
-        "tmin": 1,
-        "tmax": 5,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 7.6,
-        "flags": []
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -1,
-        "tmax": 4,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 6.4,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 0,
-        "tmax": 6,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 20,
-        "windMax": 7.4,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -2,
-        "tmax": 8,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 10
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 10,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "yeoju-namhangang-silleuksa": [
-      {
-        "date": "2026-12-19",
-        "tmin": -3,
-        "tmax": 4,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 4.0,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -6,
-        "tmax": 5,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 1.5,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -5,
-        "tmax": 4,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "popMax": 20,
-        "windMax": 2.7,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -3,
-        "tmax": 5,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 10
-        },
-        "popMax": 20,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "yangpyeong-dumulmeori-jungmisan": [
-      {
-        "date": "2026-12-19",
-        "tmin": -3,
-        "tmax": 4,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 3.8,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -5,
-        "tmax": 5,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 1.4,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -3,
-        "tmax": 4,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "pm": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "popMax": 20,
-        "windMax": 2.5,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -2,
-        "tmax": 6,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 10
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 10,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "wando-sinjido-myeongsasipri": [
-      {
-        "date": "2026-12-19",
-        "tmin": 2,
-        "tmax": 7,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 7.2,
-        "flags": []
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": 0,
-        "tmax": 6,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 6.4,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 0,
-        "tmax": 7,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 6.9,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -1,
-        "tmax": 8,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 10
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 10
-        },
-        "popMax": 10,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "uiryeong-hanwoosan-saxophone": [
-      {
-        "date": "2026-12-19",
-        "tmin": 1,
-        "tmax": 8,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 3.3,
-        "flags": []
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -2,
-        "tmax": 6,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "비",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 3.6,
-        "flags": [
-          "rain",
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 1,
-        "tmax": 8,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 5.4,
-        "flags": [
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -4,
-        "tmax": 8,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "tongyeong-mireukdo-dalla": [
-      {
-        "date": "2026-12-19",
-        "tmin": 3,
-        "tmax": 9,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 4.1,
-        "flags": []
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": 2,
-        "tmax": 7,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "비",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 4.9,
-        "flags": [
-          "rain"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 3,
-        "tmax": 8,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 30,
-        "windMax": 9.8,
-        "flags": [
-          "wind"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": 0,
-        "tmax": 9,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "sunchang-gangcheonsan": [
-      {
-        "date": "2026-12-19",
-        "tmin": -1,
-        "tmax": 5,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 4.5,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -2,
-        "tmax": 4,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 3.6,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -2,
-        "tmax": 5,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 4.9,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -4,
-        "tmax": 7,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "seoul-namsan-hangang-night": [
-      {
-        "date": "2026-12-19",
-        "tmin": -3,
-        "tmax": 2,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 3.3,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
         "tmin": -6,
         "tmax": 3,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 1.5,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -3,
-        "tmax": 3,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 1.6,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -2,
-        "tmax": 6,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 20,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "seoul-bugak-skyway-palgakjeong": [
-      {
-        "date": "2026-12-19",
-        "tmin": -4,
-        "tmax": 2,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 3.5,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -5,
-        "tmax": 4,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 1.6,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -3,
-        "tmax": 2,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 1.5,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -2,
-        "tmax": 5,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 10
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 10
-        },
-        "popMax": 10,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "sacheon-bito-samcheonpo": [
-      {
-        "date": "2026-12-19",
-        "tmin": 3,
-        "tmax": 10,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 2.4,
-        "flags": []
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": 1,
-        "tmax": 8,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "비",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 3.5,
-        "flags": [
-          "rain"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 2,
-        "tmax": 9,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 6.9,
-        "flags": []
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -3,
-        "tmax": 9,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "pocheon-gwangneung-sanjeong": [
-      {
-        "date": "2026-12-19",
-        "tmin": -5,
-        "tmax": 2,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 3.9,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -8,
-        "tmax": 4,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 1.7,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -6,
-        "tmax": 2,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 2.2,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -4,
-        "tmax": 5,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 10
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 10
-        },
-        "popMax": 10,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "paju-heyri-imjingak": [
-      {
-        "date": "2026-12-19",
-        "tmin": -5,
-        "tmax": 2,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 4.9,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -8,
-        "tmax": 4,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 2.3,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -7,
-        "tmax": 3,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 1.8,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -4,
-        "tmax": 6,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 10
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 10,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "namyangju-paldang-bukhangang": [
-      {
-        "date": "2026-12-19",
-        "tmin": -4,
-        "tmax": 3,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 3.7,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -6,
-        "tmax": 5,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 1.4,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -4,
-        "tmax": 3,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 2.4,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -3,
-        "tmax": 6,
-        "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 10
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 10,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "namhae-mulmi-daraengi": [
-      {
-        "date": "2026-12-19",
-        "tmin": 4,
-        "tmax": 9,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 3.6,
-        "flags": []
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": 2,
-        "tmax": 8,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "비",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 5.9,
-        "flags": [
-          "rain"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 3,
-        "tmax": 9,
-        "am": {
-          "sky": "흐림",
-          "rain": "비",
-          "pop": 60
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 60,
-        "windMax": 11.0,
-        "flags": [
-          "rain",
-          "wind"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": 0,
-        "tmax": 9,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 2.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "muju-deogyusan-gucheon": [
-      {
-        "date": "2026-12-19",
-        "tmin": -6,
-        "tmax": 0,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 4.0,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -7,
-        "tmax": 1,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "눈",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 2.3,
-        "flags": [
-          "rain",
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -5,
-        "tmax": 0,
         "am": {
           "sky": "맑음",
           "rain": null,
@@ -3011,137 +744,31 @@
         "flags": [
           "ice"
         ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -5,
-        "tmax": 3,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
       }
     ],
-    "miryang-eoreumgol-unmunsan": [
+    "busan-yeongdo-taejongdae": [
       {
         "date": "2026-12-19",
-        "tmin": -3,
-        "tmax": 7,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 3.8,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": -6,
-        "tmax": 5,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "비/눈",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 3.4,
-        "flags": [
-          "rain",
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -4,
+        "tmin": 3,
         "tmax": 6,
         "am": {
-          "sky": "흐림",
-          "rain": "눈",
-          "pop": 60
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 60,
-        "windMax": 5.0,
-        "flags": [
-          "rain",
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -8,
-        "tmax": 7,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "jinhae-coastal-loop": [
-      {
-        "date": "2026-12-19",
-        "tmin": 1,
-        "tmax": 8,
-        "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 4.5,
+        "windMax": 5.2,
         "flags": []
       },
       {
         "date": "2026-12-20",
-        "tmin": -1,
-        "tmax": 7,
+        "tmin": 2,
+        "tmax": 8,
         "am": {
           "sky": "흐림",
           "rain": null,
@@ -3153,36 +780,34 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 4.2,
+        "windMax": 8.0,
         "flags": [
-          "rain",
-          "ice"
+          "rain"
         ]
       },
       {
         "date": "2026-12-21",
-        "tmin": 1,
-        "tmax": 8,
+        "tmin": 3,
+        "tmax": 9,
         "am": {
           "sky": "흐림",
-          "rain": "비/눈",
+          "rain": "비",
           "pop": 60
         },
         "pm": {
-          "sky": "맑음",
+          "sky": "구름많음",
           "rain": null,
-          "pop": 0
+          "pop": 20
         },
         "popMax": 60,
-        "windMax": 6.4,
+        "windMax": 7.7,
         "flags": [
-          "rain",
-          "snow"
+          "rain"
         ]
       },
       {
         "date": "2026-12-22",
-        "tmin": -1,
+        "tmin": 0,
         "tmax": 9,
         "am": {
           "sky": "맑음",
@@ -3195,13 +820,675 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 1.0,
+        "windMax": 3.9,
         "flags": [
           "ice"
         ]
       }
     ],
-    "jinan-maisan-moraejae": [
+    "ulsan-daewangam-jujeon-gangdong": [
+      {
+        "date": "2026-12-19",
+        "tmin": 3,
+        "tmax": 6,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 6.2,
+        "flags": []
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": 3,
+        "tmax": 8,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": "비",
+          "pop": 60
+        },
+        "popMax": 60,
+        "windMax": 11.2,
+        "flags": [
+          "rain",
+          "wind"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": 4,
+        "tmax": 9,
+        "am": {
+          "sky": "흐림",
+          "rain": "비",
+          "pop": 60
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 60,
+        "windMax": 10.2,
+        "flags": [
+          "rain",
+          "wind"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": 2,
+        "tmax": 10,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 5.7,
+        "flags": []
+      }
+    ],
+    "taean-anmyeondo-coastal": [
+      {
+        "date": "2026-12-19",
+        "tmin": 0,
+        "tmax": 1,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 8.3,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -2,
+        "tmax": 3,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 6.4,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -1,
+        "tmax": 5,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 20,
+        "windMax": 5.3,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": 2,
+        "tmax": 7,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "popMax": 20,
+        "windMax": 3.8,
+        "flags": []
+      }
+    ],
+    "pohang-homigot-yeongdeok-coast": [
+      {
+        "date": "2026-12-19",
+        "tmin": 2,
+        "tmax": 7,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 7.5,
+        "flags": []
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": 1,
+        "tmax": 9,
+        "am": {
+          "sky": "흐림",
+          "rain": "비",
+          "pop": 60
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": "비",
+          "pop": 60
+        },
+        "popMax": 60,
+        "windMax": 13.9,
+        "flags": [
+          "rain",
+          "wind"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": 1,
+        "tmax": 9,
+        "am": {
+          "sky": "흐림",
+          "rain": "비",
+          "pop": 60
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 60,
+        "windMax": 8.6,
+        "flags": [
+          "rain",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": 0,
+        "tmax": 9,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 5.7,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "jeongseon-donggang-yeongwol": [
+      {
+        "date": "2026-12-19",
+        "tmin": -7,
+        "tmax": -1,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 2.1,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -8,
+        "tmax": 4,
+        "am": {
+          "sky": "흐림",
+          "rain": "눈",
+          "pop": 60
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": "눈",
+          "pop": 60
+        },
+        "popMax": 60,
+        "windMax": 4.1,
+        "flags": [
+          "rain",
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -4,
+        "tmax": 3,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 3.6,
+        "flags": [
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -8,
+        "tmax": 3,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 3.3,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "jeju-aewol-hallim-coast": [
+      {
+        "date": "2026-12-19",
+        "tmin": 6,
+        "tmax": 7,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 11.3,
+        "flags": [
+          "wind"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": 4,
+        "tmax": 7,
+        "am": {
+          "sky": "흐림",
+          "rain": "비",
+          "pop": 60
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 60,
+        "windMax": 12.3,
+        "flags": [
+          "rain",
+          "wind"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": 6,
+        "tmax": 8,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 12.3,
+        "flags": [
+          "wind"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": 5,
+        "tmax": 10,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "popMax": 20,
+        "windMax": 4.5,
+        "flags": []
+      }
+    ],
+    "inje-misiryeong-sokcho": [
+      {
+        "date": "2026-12-19",
+        "tmin": -7,
+        "tmax": 1,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 20,
+        "windMax": 3.2,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -9,
+        "tmax": 3,
+        "am": {
+          "sky": "흐림",
+          "rain": "눈",
+          "pop": 60
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": "눈",
+          "pop": 60
+        },
+        "popMax": 60,
+        "windMax": 5.4,
+        "flags": [
+          "rain",
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -6,
+        "tmax": 5,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 20,
+        "windMax": 4.1,
+        "flags": [
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -6,
+        "tmax": 6,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 5.2,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "gangneung-jumunjin-jeongdongjin-coast": [
+      {
+        "date": "2026-12-19",
+        "tmin": 0,
+        "tmax": 3,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 20,
+        "windMax": 4.1,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -1,
+        "tmax": 4,
+        "am": {
+          "sky": "흐림",
+          "rain": "눈",
+          "pop": 60
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": "비/눈",
+          "pop": 60
+        },
+        "popMax": 60,
+        "windMax": 5.2,
+        "flags": [
+          "rain",
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -3,
+        "tmax": 6,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 20,
+        "windMax": 5.1,
+        "flags": [
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -4,
+        "tmax": 8,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 4.9,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "danyang-dodamsambong-bobaljae": [
+      {
+        "date": "2026-12-19",
+        "tmin": -3,
+        "tmax": -1,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 2.5,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -5,
+        "tmax": 3,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": "눈",
+          "pop": 60
+        },
+        "popMax": 60,
+        "windMax": 2.1,
+        "flags": [
+          "rain",
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -3,
+        "tmax": 4,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 3.7,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -3,
+        "tmax": 5,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 3.1,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "boryeong-muchangpo-daecheon": [
       {
         "date": "2026-12-19",
         "tmin": -4,
@@ -3212,20 +1499,20 @@
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 4.2,
+        "windMax": 8.1,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-20",
-        "tmin": -6,
-        "tmax": 3,
+        "tmin": -7,
+        "tmax": 4,
         "am": {
           "sky": "흐림",
           "rain": null,
@@ -3237,35 +1524,14 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 3.0,
-        "flags": [
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -4,
-        "tmax": 3,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 4.0,
+        "windMax": 6.6,
         "flags": [
           "ice"
         ]
       },
       {
-        "date": "2026-12-22",
-        "tmin": -5,
+        "date": "2026-12-21",
+        "tmin": -6,
         "tmax": 5,
         "am": {
           "sky": "맑음",
@@ -3273,21 +1539,126 @@
           "pop": 0
         },
         "pm": {
-          "sky": "맑음",
+          "sky": "구름많음",
           "rain": null,
-          "pop": 0
+          "pop": 20
         },
-        "popMax": 0,
-        "windMax": 1.0,
+        "popMax": 20,
+        "windMax": 6.1,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -3,
+        "tmax": 8,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "popMax": 20,
+        "windMax": 4.0,
         "flags": [
           "ice"
         ]
       }
     ],
-    "haenam-ttangkkeut-coastal": [
+    "andong-hahoe-bultangodo": [
       {
         "date": "2026-12-19",
-        "tmin": 2,
+        "tmin": -2,
+        "tmax": 1,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 2.3,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -4,
+        "tmax": 6,
+        "am": {
+          "sky": "흐림",
+          "rain": "비/눈",
+          "pop": 60
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": "비/눈",
+          "pop": 60
+        },
+        "popMax": 60,
+        "windMax": 1.9,
+        "flags": [
+          "rain",
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -2,
+        "tmax": 6,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 20,
+        "windMax": 3.8,
+        "flags": [
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -5,
+        "tmax": 7,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 3.1,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "yeosu-dolsan-baekri-seomsum": [
+      {
+        "date": "2026-12-19",
+        "tmin": 3,
         "tmax": 5,
         "am": {
           "sky": null,
@@ -3295,18 +1666,176 @@
           "pop": 0
         },
         "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 3.5,
+        "flags": []
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": 2,
+        "tmax": 7,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
           "sky": "흐림",
           "rain": null,
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 7.8,
+        "windMax": 4.6,
+        "flags": []
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": 1,
+        "tmax": 8,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 5.1,
+        "flags": []
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": 0,
+        "tmax": 8,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 3.0,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "yeongjong-muuido-coastal": [
+      {
+        "date": "2026-12-19",
+        "tmin": -4,
+        "tmax": -1,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 6.9,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -7,
+        "tmax": 2,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 5.5,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -5,
+        "tmax": 3,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "popMax": 30,
+        "windMax": 4.4,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -1,
+        "tmax": 6,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "popMax": 20,
+        "windMax": 3.5,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "yeonggwang-baeksu-coastal": [
+      {
+        "date": "2026-12-19",
+        "tmin": 1,
+        "tmax": 3,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 7.3,
         "flags": []
       },
       {
         "date": "2026-12-20",
-        "tmin": 0,
-        "tmax": 5,
+        "tmin": -1,
+        "tmax": 4,
         "am": {
           "sky": "흐림",
           "rain": null,
@@ -3325,102 +1854,22 @@
       },
       {
         "date": "2026-12-21",
-        "tmin": 1,
+        "tmin": -2,
         "tmax": 6,
         "am": {
-          "sky": "맑음",
+          "sky": "구름많음",
           "rain": null,
-          "pop": 0
+          "pop": 20
         },
         "pm": {
           "sky": "맑음",
           "rain": null,
           "pop": 0
         },
-        "popMax": 0,
-        "windMax": 7.6,
-        "flags": []
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -2,
-        "tmax": 7,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 10
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 10,
-        "windMax": 1.0,
+        "popMax": 20,
+        "windMax": 5.4,
         "flags": [
           "ice"
-        ]
-      }
-    ],
-    "hadong-hwagae-ssanggyesa": [
-      {
-        "date": "2026-12-19",
-        "tmin": 1,
-        "tmax": 8,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 3.5,
-        "flags": []
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": 0,
-        "tmax": 8,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 2.6,
-        "flags": [
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 0,
-        "tmax": 7,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 3.8,
-        "flags": [
-          "ice",
-          "snow"
         ]
       },
       {
@@ -3428,265 +1877,26 @@
         "tmin": -2,
         "tmax": 8,
         "am": {
-          "sky": "맑음",
+          "sky": "구름많음",
           "rain": null,
-          "pop": 0
+          "pop": 20
         },
         "pm": {
           "sky": "맑음",
           "rain": null,
           "pop": 0
         },
-        "popMax": 0,
-        "windMax": 1.0,
+        "popMax": 20,
+        "windMax": 2.4,
         "flags": [
           "ice"
         ]
       }
     ],
-    "gurye-seongsamjae-nogodan": [
+    "yeoju-namhangang-silleuksa": [
       {
         "date": "2026-12-19",
-        "tmin": -1,
-        "tmax": 7,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 4.6,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-20",
         "tmin": -3,
-        "tmax": 7,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 3.2,
-        "flags": [
-          "ice",
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": -2,
-        "tmax": 7,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 4.6,
-        "flags": [
-          "ice"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": -4,
-        "tmax": 8,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "goheung-space-launch-coastal": [
-      {
-        "date": "2026-12-19",
-        "tmin": 1,
-        "tmax": 8,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 5.8,
-        "flags": []
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": 1,
-        "tmax": 7,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 4.6,
-        "flags": []
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 1,
-        "tmax": 8,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 5.7,
-        "flags": [
-          "snow"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": 0,
-        "tmax": 8,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 1.0,
-        "flags": [
-          "ice"
-        ]
-      }
-    ],
-    "geoje-windyhill-hakdong": [
-      {
-        "date": "2026-12-19",
-        "tmin": 1,
-        "tmax": 9,
-        "am": {
-          "sky": null,
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "popMax": 30,
-        "windMax": 5.5,
-        "flags": []
-      },
-      {
-        "date": "2026-12-20",
-        "tmin": 1,
-        "tmax": 7,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "흐림",
-          "rain": "비",
-          "pop": 60
-        },
-        "popMax": 60,
-        "windMax": 7.5,
-        "flags": [
-          "rain"
-        ]
-      },
-      {
-        "date": "2026-12-21",
-        "tmin": 3,
-        "tmax": 9,
-        "am": {
-          "sky": "흐림",
-          "rain": null,
-          "pop": 30
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 30,
-        "windMax": 12.5,
-        "flags": [
-          "wind"
-        ]
-      },
-      {
-        "date": "2026-12-22",
-        "tmin": 1,
-        "tmax": 9,
-        "am": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "pm": {
-          "sky": "맑음",
-          "rain": null,
-          "pop": 0
-        },
-        "popMax": 0,
-        "windMax": 2.0,
-        "flags": []
-      }
-    ],
-    "gapyeong-homyeongsan-cheongpyeong": [
-      {
-        "date": "2026-12-19",
-        "tmin": -9,
         "tmax": 0,
         "am": {
           "sky": null,
@@ -3694,20 +1904,20 @@
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 4.2,
+        "windMax": 2.6,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-20",
-        "tmin": -10,
-        "tmax": 3,
+        "tmin": -6,
+        "tmax": 4,
         "am": {
           "sky": "흐림",
           "rain": null,
@@ -3719,77 +1929,77 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 1.7,
+        "windMax": 2.3,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-21",
-        "tmin": -8,
-        "tmax": 1,
+        "tmin": -5,
+        "tmax": 4,
         "am": {
-          "sky": "흐림",
+          "sky": "맑음",
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": "구름많음",
           "rain": null,
-          "pop": 30
+          "pop": 20
         },
-        "popMax": 30,
-        "windMax": 2.5,
+        "popMax": 20,
+        "windMax": 3.2,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-22",
-        "tmin": -6,
-        "tmax": 4,
+        "tmin": -2,
+        "tmax": 6,
         "am": {
           "sky": "구름많음",
           "rain": null,
-          "pop": 10
+          "pop": 20
         },
         "pm": {
           "sky": "맑음",
           "rain": null,
-          "pop": 10
+          "pop": 0
         },
-        "popMax": 10,
-        "windMax": 1.0,
+        "popMax": 20,
+        "windMax": 1.8,
         "flags": [
           "ice"
         ]
       }
     ],
-    "ganghwa-coastal-dongmak": [
+    "yangpyeong-dumulmeori-jungmisan": [
       {
         "date": "2026-12-19",
-        "tmin": -5,
-        "tmax": 1,
+        "tmin": -3,
+        "tmax": 0,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 6.1,
+        "windMax": 2.6,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-20",
-        "tmin": -7,
-        "tmax": 3,
+        "tmin": -5,
+        "tmax": 5,
         "am": {
           "sky": "흐림",
           "rain": null,
@@ -3801,15 +2011,15 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 3.1,
+        "windMax": 2.1,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-21",
-        "tmin": -5,
-        "tmax": 3,
+        "tmin": -3,
+        "tmax": 4,
         "am": {
           "sky": "구름많음",
           "rain": null,
@@ -3831,31 +2041,49 @@
         "tmin": -2,
         "tmax": 6,
         "am": {
-          "sky": "구름많음",
+          "sky": "맑음",
           "rain": null,
-          "pop": 20
+          "pop": 0
         },
         "pm": {
           "sky": "맑음",
           "rain": null,
-          "pop": 10
+          "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.0,
+        "popMax": 0,
+        "windMax": 2.1,
         "flags": [
           "ice"
         ]
       }
     ],
-    "damyang-metasequoia-chuwolsan": [
+    "wando-sinjido-myeongsasipri": [
       {
         "date": "2026-12-19",
-        "tmin": -2,
-        "tmax": 6,
+        "tmin": 2,
+        "tmax": 4,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 5.7,
+        "flags": []
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": 0,
+        "tmax": 6,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
         },
         "pm": {
           "sky": "흐림",
@@ -3863,14 +2091,1220 @@
           "pop": 30
         },
         "popMax": 30,
+        "windMax": 6.8,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": 0,
+        "tmax": 7,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 6.9,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -1,
+        "tmax": 9,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 20,
+        "windMax": 2.6,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "uiryeong-hanwoosan-saxophone": [
+      {
+        "date": "2026-12-19",
+        "tmin": 2,
+        "tmax": 4,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 3.6,
+        "flags": []
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -2,
+        "tmax": 7,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": "비",
+          "pop": 60
+        },
+        "popMax": 60,
+        "windMax": 4.0,
+        "flags": [
+          "rain",
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": 0,
+        "tmax": 8,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 4.1,
+        "flags": [
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -5,
+        "tmax": 8,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 2.1,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "tongyeong-mireukdo-dalla": [
+      {
+        "date": "2026-12-19",
+        "tmin": 3,
+        "tmax": 6,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 4.3,
+        "flags": []
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": 2,
+        "tmax": 7,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": "비",
+          "pop": 60
+        },
+        "popMax": 60,
         "windMax": 4.8,
+        "flags": [
+          "rain"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": 3,
+        "tmax": 8,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 6.1,
+        "flags": []
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": 0,
+        "tmax": 8,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 3.3,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "sunchang-gangcheonsan": [
+      {
+        "date": "2026-12-19",
+        "tmin": -1,
+        "tmax": 1,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 3.8,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-20",
+        "tmin": -3,
+        "tmax": 4,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 4.2,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-21",
         "tmin": -4,
+        "tmax": 5,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 4.9,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -4,
+        "tmax": 8,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 2.0,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "seoul-namsan-hangang-night": [
+      {
+        "date": "2026-12-19",
+        "tmin": -3,
+        "tmax": -1,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 2.6,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -5,
+        "tmax": 3,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 2.0,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -4,
+        "tmax": 3,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 1.7,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -1,
+        "tmax": 6,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 20,
+        "windMax": 1.3,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "seoul-bugak-skyway-palgakjeong": [
+      {
+        "date": "2026-12-19",
+        "tmin": -3,
+        "tmax": -1,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 2.6,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -6,
+        "tmax": 3,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 2.0,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -4,
+        "tmax": 3,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 1.8,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -2,
+        "tmax": 6,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "popMax": 20,
+        "windMax": 1.3,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "sacheon-bito-samcheonpo": [
+      {
+        "date": "2026-12-19",
+        "tmin": 3,
+        "tmax": 6,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 2.9,
+        "flags": []
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": 1,
+        "tmax": 9,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": "비",
+          "pop": 60
+        },
+        "popMax": 60,
+        "windMax": 3.9,
+        "flags": [
+          "rain"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": 1,
+        "tmax": 10,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 4.0,
+        "flags": []
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -4,
+        "tmax": 9,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 1.5,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "pocheon-gwangneung-sanjeong": [
+      {
+        "date": "2026-12-19",
+        "tmin": -5,
+        "tmax": -2,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 3.0,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -8,
+        "tmax": 4,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 2.2,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -7,
+        "tmax": 3,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 2.7,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -3,
+        "tmax": 5,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 20,
+        "windMax": 2.1,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "paju-heyri-imjingak": [
+      {
+        "date": "2026-12-19",
+        "tmin": -5,
+        "tmax": -2,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 2.7,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -9,
+        "tmax": 3,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 2.8,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -7,
+        "tmax": 3,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 1.6,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -3,
+        "tmax": 6,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "popMax": 20,
+        "windMax": 1.6,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "namyangju-paldang-bukhangang": [
+      {
+        "date": "2026-12-19",
+        "tmin": -4,
+        "tmax": -1,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 2.6,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -6,
+        "tmax": 4,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 2.2,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -5,
+        "tmax": 3,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 2.9,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -2,
+        "tmax": 6,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "popMax": 20,
+        "windMax": 2.1,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "namhae-mulmi-daraengi": [
+      {
+        "date": "2026-12-19",
+        "tmin": 4,
+        "tmax": 7,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 4.8,
+        "flags": []
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": 2,
+        "tmax": 8,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": "비",
+          "pop": 60
+        },
+        "popMax": 60,
+        "windMax": 6.1,
+        "flags": [
+          "rain"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": 1,
+        "tmax": 9,
+        "am": {
+          "sky": "흐림",
+          "rain": "비",
+          "pop": 60
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 60,
+        "windMax": 6.2,
+        "flags": [
+          "rain"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -1,
+        "tmax": 8,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 2.8,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "muju-deogyusan-gucheon": [
+      {
+        "date": "2026-12-19",
+        "tmin": -5,
+        "tmax": -4,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 3.0,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -7,
+        "tmax": 1,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 60,
+        "windMax": 2.9,
+        "flags": [
+          "rain",
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -7,
+        "tmax": 0,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 4.4,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -5,
+        "tmax": 3,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 2.9,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "miryang-eoreumgol-unmunsan": [
+      {
+        "date": "2026-12-19",
+        "tmin": -3,
+        "tmax": 3,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 3.9,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -6,
+        "tmax": 5,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": "비/눈",
+          "pop": 60
+        },
+        "popMax": 60,
+        "windMax": 4.5,
+        "flags": [
+          "rain",
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -6,
+        "tmax": 6,
+        "am": {
+          "sky": "흐림",
+          "rain": "눈",
+          "pop": 60
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 60,
+        "windMax": 4.3,
+        "flags": [
+          "rain",
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -7,
+        "tmax": 7,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 3.3,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "jinhae-coastal-loop": [
+      {
+        "date": "2026-12-19",
+        "tmin": 1,
+        "tmax": 5,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 3.8,
+        "flags": []
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -1,
+        "tmax": 7,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": "비",
+          "pop": 60
+        },
+        "popMax": 60,
+        "windMax": 5.3,
+        "flags": [
+          "rain",
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": 1,
+        "tmax": 7,
+        "am": {
+          "sky": "흐림",
+          "rain": "비/눈",
+          "pop": 60
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 60,
+        "windMax": 6.0,
+        "flags": [
+          "rain",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -3,
+        "tmax": 8,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 3.8,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "jinan-maisan-moraejae": [
+      {
+        "date": "2026-12-19",
+        "tmin": -4,
+        "tmax": -1,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 3.5,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -7,
+        "tmax": 3,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 3.3,
+        "flags": [
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -6,
+        "tmax": 3,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 4.3,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -4,
+        "tmax": 5,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 2.7,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "haenam-ttangkkeut-coastal": [
+      {
+        "date": "2026-12-19",
+        "tmin": 2,
+        "tmax": 3,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 6.6,
+        "flags": []
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": 0,
         "tmax": 5,
         "am": {
           "sky": "흐림",
@@ -3883,15 +3317,180 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 3.7,
+        "windMax": 7.4,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-21",
-        "tmin": -3,
+        "tmin": -1,
         "tmax": 6,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 6.3,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -2,
+        "tmax": 8,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 20,
+        "windMax": 2.2,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "hadong-hwagae-ssanggyesa": [
+      {
+        "date": "2026-12-19",
+        "tmin": 1,
+        "tmax": 3,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 2.9,
+        "flags": []
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -1,
+        "tmax": 8,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 3.2,
+        "flags": [
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -1,
+        "tmax": 7,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 4.0,
+        "flags": [
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -3,
+        "tmax": 8,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 2.7,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "gurye-seongsamjae-nogodan": [
+      {
+        "date": "2026-12-19",
+        "tmin": -1,
+        "tmax": 3,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 4.0,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -3,
+        "tmax": 7,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 4.0,
+        "flags": [
+          "ice",
+          "snow"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -4,
+        "tmax": 7,
         "am": {
           "sky": "맑음",
           "rain": null,
@@ -3923,7 +3522,411 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 1.0,
+        "windMax": 3.0,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "goheung-space-launch-coastal": [
+      {
+        "date": "2026-12-19",
+        "tmin": 2,
+        "tmax": 5,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 5.2,
+        "flags": []
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": 1,
+        "tmax": 8,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 5.3,
+        "flags": []
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": 0,
+        "tmax": 8,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 6.6,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -1,
+        "tmax": 9,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 3.1,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "geoje-windyhill-hakdong": [
+      {
+        "date": "2026-12-19",
+        "tmin": 2,
+        "tmax": 7,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 6.0,
+        "flags": []
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": 1,
+        "tmax": 8,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": "비",
+          "pop": 60
+        },
+        "popMax": 60,
+        "windMax": 7.6,
+        "flags": [
+          "rain"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": 2,
+        "tmax": 8,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 9.6,
+        "flags": [
+          "wind"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": 0,
+        "tmax": 8,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 5.3,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "gapyeong-homyeongsan-cheongpyeong": [
+      {
+        "date": "2026-12-19",
+        "tmin": -8,
+        "tmax": -3,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 2.9,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -9,
+        "tmax": 3,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 2.1,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -8,
+        "tmax": 1,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 3.2,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -5,
+        "tmax": 3,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 20,
+        "windMax": 2.5,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "ganghwa-coastal-dongmak": [
+      {
+        "date": "2026-12-19",
+        "tmin": -4,
+        "tmax": -2,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 4.0,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -8,
+        "tmax": 3,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 4.3,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -6,
+        "tmax": 3,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "popMax": 20,
+        "windMax": 2.5,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -1,
+        "tmax": 6,
+        "am": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "pm": {
+          "sky": "구름많음",
+          "rain": null,
+          "pop": 20
+        },
+        "popMax": 20,
+        "windMax": 2.3,
+        "flags": [
+          "ice"
+        ]
+      }
+    ],
+    "damyang-metasequoia-chuwolsan": [
+      {
+        "date": "2026-12-19",
+        "tmin": -2,
+        "tmax": 2,
+        "am": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": null,
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 30,
+        "windMax": 4.1,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "tmin": -5,
+        "tmax": 5,
+        "am": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "pm": {
+          "sky": "흐림",
+          "rain": null,
+          "pop": 30
+        },
+        "popMax": 30,
+        "windMax": 4.3,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "tmin": -4,
+        "tmax": 6,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 4.9,
+        "flags": [
+          "ice"
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "tmin": -4,
+        "tmax": 8,
+        "am": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "pm": {
+          "sky": "맑음",
+          "rain": null,
+          "pop": 0
+        },
+        "popMax": 0,
+        "windMax": 2.5,
         "flags": [
           "ice"
         ]
@@ -3932,20 +3935,20 @@
     "changwon-machang-guisan": [
       {
         "date": "2026-12-19",
-        "tmin": 1,
-        "tmax": 7,
+        "tmin": 2,
+        "tmax": 4,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 4.1,
+        "windMax": 3.6,
         "flags": []
       },
       {
@@ -3963,7 +3966,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 3.7,
+        "windMax": 4.8,
         "flags": [
           "rain",
           "ice"
@@ -3971,7 +3974,7 @@
       },
       {
         "date": "2026-12-21",
-        "tmin": 2,
+        "tmin": 1,
         "tmax": 7,
         "am": {
           "sky": "흐림",
@@ -3984,15 +3987,15 @@
           "pop": 0
         },
         "popMax": 30,
-        "windMax": 5.9,
+        "windMax": 5.4,
         "flags": [
           "snow"
         ]
       },
       {
         "date": "2026-12-22",
-        "tmin": -1,
-        "tmax": 8,
+        "tmin": -2,
+        "tmax": 7,
         "am": {
           "sky": "맑음",
           "rain": null,
@@ -4004,7 +4007,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 1.0,
+        "windMax": 3.3,
         "flags": [
           "ice"
         ]
@@ -4013,25 +4016,25 @@
     "busan-gijang-songjeong": [
       {
         "date": "2026-12-19",
-        "tmin": 3,
-        "tmax": 10,
+        "tmin": 4,
+        "tmax": 7,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 3.9,
+        "windMax": 4.3,
         "flags": []
       },
       {
         "date": "2026-12-20",
-        "tmin": 2,
+        "tmin": 3,
         "tmax": 8,
         "am": {
           "sky": "흐림",
@@ -4044,7 +4047,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 5.9,
+        "windMax": 8.0,
         "flags": [
           "rain"
         ]
@@ -4064,15 +4067,14 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 10.2,
+        "windMax": 8.6,
         "flags": [
-          "rain",
-          "wind"
+          "rain"
         ]
       },
       {
         "date": "2026-12-22",
-        "tmin": 0,
+        "tmin": -1,
         "tmax": 10,
         "am": {
           "sky": "맑음",
@@ -4085,7 +4087,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 1.0,
+        "windMax": 3.7,
         "flags": [
           "ice"
         ]
@@ -4095,19 +4097,19 @@
       {
         "date": "2026-12-19",
         "tmin": 1,
-        "tmax": 4,
+        "tmax": 3,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 9.9,
+        "windMax": 9.5,
         "flags": [
           "wind"
         ]
@@ -4127,15 +4129,14 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 9.5,
+        "windMax": 8.4,
         "flags": [
-          "wind",
           "ice"
         ]
       },
       {
         "date": "2026-12-21",
-        "tmin": 1,
+        "tmin": -1,
         "tmax": 6,
         "am": {
           "sky": "구름많음",
@@ -4148,8 +4149,10 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 7.9,
-        "flags": []
+        "windMax": 7.7,
+        "flags": [
+          "ice"
+        ]
       },
       {
         "date": "2026-12-22",
@@ -4166,7 +4169,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 2.0,
+        "windMax": 4.4,
         "flags": [
           "ice"
         ]
@@ -4176,19 +4179,19 @@
       {
         "date": "2026-12-19",
         "tmin": -4,
-        "tmax": 3,
+        "tmax": -1,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 3.4,
+        "windMax": 1.8,
         "flags": [
           "ice"
         ]
@@ -4196,7 +4199,7 @@
       {
         "date": "2026-12-20",
         "tmin": -6,
-        "tmax": 5,
+        "tmax": 4,
         "am": {
           "sky": "흐림",
           "rain": null,
@@ -4208,15 +4211,15 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 1.7,
+        "windMax": 2.6,
         "flags": [
           "ice"
         ]
       },
       {
         "date": "2026-12-21",
-        "tmin": -4,
-        "tmax": 3,
+        "tmin": -5,
+        "tmax": 4,
         "am": {
           "sky": "맑음",
           "rain": null,
@@ -4228,7 +4231,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 1.9,
+        "windMax": 2.8,
         "flags": [
           "ice"
         ]
@@ -4245,10 +4248,10 @@
         "pm": {
           "sky": "맑음",
           "rain": null,
-          "pop": 10
+          "pop": 0
         },
         "popMax": 20,
-        "windMax": 1.0,
+        "windMax": 2.1,
         "flags": [
           "ice"
         ]
@@ -4257,20 +4260,20 @@
     "mungyeong-yeonggang-ssangryong": [
       {
         "date": "2026-12-19",
-        "tmin": -5,
-        "tmax": 1,
+        "tmin": -4,
+        "tmax": -1,
         "am": {
           "sky": null,
           "rain": null,
           "pop": 0
         },
         "pm": {
-          "sky": "흐림",
+          "sky": null,
           "rain": null,
-          "pop": 30
+          "pop": 0
         },
         "popMax": 30,
-        "windMax": 4.7,
+        "windMax": 4.1,
         "flags": [
           "ice"
         ]
@@ -4278,7 +4281,7 @@
       {
         "date": "2026-12-20",
         "tmin": -6,
-        "tmax": 2,
+        "tmax": 3,
         "am": {
           "sky": "흐림",
           "rain": null,
@@ -4286,11 +4289,11 @@
         },
         "pm": {
           "sky": "흐림",
-          "rain": "비/눈",
-          "pop": 60
+          "rain": null,
+          "pop": 30
         },
         "popMax": 60,
-        "windMax": 2.6,
+        "windMax": 3.2,
         "flags": [
           "rain",
           "ice",
@@ -4312,7 +4315,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 3.5,
+        "windMax": 4.6,
         "flags": [
           "ice"
         ]
@@ -4332,7 +4335,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 1.0,
+        "windMax": 3.5,
         "flags": [
           "ice"
         ]
