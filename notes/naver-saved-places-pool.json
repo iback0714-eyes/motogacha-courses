@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "source": "네이버 지도 저장 리스트 12개 폴더 공개 링크 (naver.me)",
-  "description": "2026-12-21 네이버 지도 저장 리스트 12개 폴더에서 추출한 음식점·카페·숙박 후보 전체 428곳. 이 가운데 101곳은 10km 이내로 data/courses.json의 27개 코스 foods·cafes·lodgings에 반영되어 attachedCourses에 해당 코스 id가 들어 있고, 나머지 327곳은 미부착(attachedCourses: [])이다. 매주 화요일 신규 코스 10곳에 10km 이내 장소를 자동 매칭·추가할 때 쓰는 풀.",
+  "description": "2026-12-21 네이버 지도 저장 리스트 12개 폴더에서 추출한 음식점·카페·숙박 후보 전체 428곳. 이 가운데 109곳은 10km 이내로 data/courses.json의 30개 코스 foods·cafes·lodgings에 반영되어 attachedCourses에 해당 코스 id가 들어 있고, 나머지 319곳은 미부착(attachedCourses: [])이다. 매주 화요일 신규 코스 10곳에 10km 이내 장소를 자동 매칭·추가할 때 쓰는 풀. 2026-12-22 신규 코스 10곳에 8곳(경주 4·순천 3·임실 1)을 추가 부착했다.",
   "criteria": {
-    "distanceBasis": "Haversine 직선거리 — 장소 좌표에서 53개 코스의 entry·waypoints·exit까지 최단 거리",
-    "attached": "10.0km 이하 101곳 — reports/2026-12-21.md 최종 반영분, data/courses.json 27개 코스에 부착(attachedCourses에 코스 id)",
-    "unattached": "10.0km 초과 84곳 + 코스별 상한(맛집 5·카페 3·숙소 2) 초과 228곳 + 30km 초과 14곳 + 폐업 언급 제외 1곳 = 327곳 (attachedCourses: [])",
-    "note": "lookedUp=false 인 항목은 카카오맵 상세 조회 전이라 kakaoPlaceId·hours가 비어 있고 좌표는 네이버 북마크 좌표입니다. lat/lng는 카카오맵 매칭이 있으면 그 좌표, 없으면 네이버 좌표입니다."
+    "distanceBasis": "Haversine 직선거리 — 장소 좌표에서 코스의 start·waypoints·end까지 최단 거리",
+    "attached": "10.0km 이하 109곳 — 2026-12-21 101곳 + 2026-12-22에 신규 코스 10곳 기준 10km 이내 8곳(경주 4·순천 3·임실 1) 추가 부착, 30개 코스에 부착(attachedCourses에 코스 id)",
+    "unattached": "10.0km 초과 80곳 + 코스별 상한(맛집 5·카페 3·숙소 2) 초과 226곳 + 30km 초과 12곳 + 폐업 언급 제외 1곳 = 319곳 (attachedCourses: [])",
+    "note": "lookedUp=false 인 항목은 카카오맵 상세 조회 전이라 kakaoPlaceId·hours가 비어 있고 좌표는 네이버 북마크 좌표입니다. lat/lng는 카카오맵 매칭이 있으면 그 좌표, 없으면 네이버 좌표입니다. 2026-12-22에 부착한 미조회 4곳(황오실비·이쁜여우핫도그·나루·육사 순희집밥)은 카카오맵에서 검증해 채웠고, 오르페우 순천은 카카오맵에서 확인되지 않아 부착하지 않았습니다."
   },
   "count": 428,
   "counts": {
     "total": 428,
-    "attached": 101,
-    "unattached": 327,
+    "attached": 109,
+    "unattached": 319,
     "byAttachment": {
-      "attached": 101,
-      "unattached": 327
+      "attached": 109,
+      "unattached": 319
     },
     "byReason": {
-      "attached_within_10km": 101,
-      "over_10km": 84,
-      "cap_exceeded": 228,
-      "over_30km": 14,
+      "attached_within_10km": 109,
+      "over_10km": 80,
+      "cap_exceeded": 226,
+      "over_30km": 12,
       "closed_excluded": 1
     },
     "byBucket": {
@@ -44,9 +44,9 @@
       "부산": 65
     },
     "attachedByBucket": {
-      "foods": 67,
-      "cafes": 27,
-      "lodgings": 7
+      "foods": 73,
+      "cafes": 28,
+      "lodgings": 8
     },
     "attachedByCourse": {
       "gwangju-mudeungsan-jeungsimsa": 3,
@@ -75,9 +75,12 @@
       "geoje-windyhill-hakdong": 6,
       "damyang-metasequoia-chuwolsan": 4,
       "changwon-machang-guisan": 7,
-      "busan-gijang-songjeong": 8
+      "busan-gijang-songjeong": 8,
+      "gyeongju-bomun-gampo": 4,
+      "suncheon-nagan-suncheonman": 3,
+      "imsil-okjeongho-bungeoseom": 1
     },
-    "lookedUp": 183
+    "lookedUp": 187
   },
   "coursesReference": "iback0714-eyes/motogacha-courses data/courses.json (53개 코스)",
   "places": [
@@ -4715,12 +4718,14 @@
       "naverSid": "2055627551",
       "bookmarkId": 3878539754,
       "nearestCourse": {
-        "id": "ulsan-daewangam-jujeon-gangdong",
-        "title": "울산 대왕암·주전·강동 해안 코스",
-        "distanceKm": 22.38
+        "id": "gyeongju-bomun-gampo",
+        "title": "경주 보문호·감포 해안 코스",
+        "distanceKm": 5.07
       },
-      "attachedCourses": [],
-      "reason": "over_10km",
+      "attachedCourses": [
+        "gyeongju-bomun-gampo"
+      ],
+      "reason": "attached_within_10km",
       "lookedUp": true,
       "phone": "0503-7153-3458"
     },
@@ -4849,12 +4854,14 @@
       "naverSid": "1108796343",
       "bookmarkId": 1413345529,
       "nearestCourse": {
-        "id": "damyang-metasequoia-chuwolsan",
-        "title": "담양 메타세쿼이아길·추월산",
-        "distanceKm": 24.19
+        "id": "imsil-okjeongho-bungeoseom",
+        "title": "임실 옥정호·붕어섬 코스",
+        "distanceKm": 3.02
       },
-      "attachedCourses": [],
-      "reason": "over_10km",
+      "attachedCourses": [
+        "imsil-okjeongho-bungeoseom"
+      ],
+      "reason": "attached_within_10km",
       "lookedUp": true,
       "rating": 3.2,
       "reviewCount": 43,
@@ -5126,12 +5133,14 @@
       "naverSid": "34984348",
       "bookmarkId": 4422663598,
       "nearestCourse": {
-        "id": "miryang-eoreumgol-unmunsan",
-        "title": "밀양 얼음골·운문산",
-        "distanceKm": 27.35
+        "id": "gyeongju-bomun-gampo",
+        "title": "경주 보문호·감포 해안 코스",
+        "distanceKm": 6.82
       },
-      "attachedCourses": [],
-      "reason": "over_10km",
+      "attachedCourses": [
+        "gyeongju-bomun-gampo"
+      ],
+      "reason": "attached_within_10km",
       "lookedUp": true,
       "rating": 3.9,
       "reviewCount": 25,
@@ -5347,12 +5356,14 @@
       "naverSid": "1673953654",
       "bookmarkId": 1638742611,
       "nearestCourse": {
-        "id": "gurye-seongsamjae-nogodan",
-        "title": "구례 지리산 성삼재·노고단로",
-        "distanceKm": 29.54
+        "id": "suncheon-nagan-suncheonman",
+        "title": "순천 낙안읍성·순천만 코스",
+        "distanceKm": 1.57
       },
-      "attachedCourses": [],
-      "reason": "over_10km",
+      "attachedCourses": [
+        "suncheon-nagan-suncheonman"
+      ],
+      "reason": "attached_within_10km",
       "lookedUp": true,
       "rating": 5.0,
       "reviewCount": 6,
@@ -10990,26 +11001,32 @@
       "name": "황오실비식당",
       "naverName": "황오실비식당",
       "bucket": "foods",
-      "category": "음식점",
-      "address": "경북 경주시 원효로 132",
+      "category": "한식",
+      "address": "경북 경주시 원효로 132 1층",
       "lat": 35.8418175,
       "lng": 129.2153279,
-      "kakaoPlaceId": null,
-      "hours": null,
+      "kakaoPlaceId": "10978423",
+      "hours": "매일 14:00~24:00(라스트오더 22:00)",
       "folder": "경북",
-      "note": "네이버 저장(경북) · 음식점 · 코스별 상한 초과",
-      "url": "https://m.place.naver.com/restaurant/15217433",
-      "source": "naver",
+      "note": "네이버 저장(경북) · 한식 · 4.0점(4)",
+      "url": "http://place.map.kakao.com/10978423",
+      "source": "kakaomap",
       "naverSid": "15217433",
       "bookmarkId": 1874062456,
       "nearestCourse": {
-        "id": "miryang-eoreumgol-unmunsan",
-        "title": "밀양 얼음골·운문산",
-        "distanceKm": 27.46
+        "id": "gyeongju-bomun-gampo",
+        "title": "경주 보문호·감포 해안 코스",
+        "distanceKm": 6.25
       },
-      "attachedCourses": [],
-      "reason": "cap_exceeded",
-      "lookedUp": false
+      "attachedCourses": [
+        "gyeongju-bomun-gampo"
+      ],
+      "reason": "attached_within_10km",
+      "lookedUp": true,
+      "rating": 4.0,
+      "reviewCount": 4,
+      "phone": "054-749-1067",
+      "kakaoName": "황오실비"
     },
     {
       "name": "길목식당",
@@ -11065,76 +11082,92 @@
       "name": "육사 순희집밥",
       "naverName": "육사 순희집밥",
       "bucket": "foods",
-      "category": "음식점",
-      "address": "전남 순천시 남산로 145",
+      "category": "육류·고기",
+      "address": "전남광주통합특별시 순천시 남산로 145 1층",
       "lat": 34.940684,
       "lng": 127.504084,
-      "kakaoPlaceId": null,
-      "hours": null,
+      "kakaoPlaceId": "2018943678",
+      "hours": "월 휴무 · 화~금 10:00~14:00 · 토~일 08:00~14:00",
       "folder": "전남",
-      "note": "네이버 저장(전남) · 음식점 · 코스별 상한 초과",
-      "url": "https://m.place.naver.com/restaurant/1724262093",
-      "source": "naver",
+      "note": "네이버 저장(전남) · 육류·고기 · 2.9점(15)",
+      "url": "http://place.map.kakao.com/2018943678",
+      "source": "kakaomap",
       "naverSid": "1724262093",
       "bookmarkId": 1745489190,
       "nearestCourse": {
-        "id": "hadong-hwagae-ssanggyesa",
-        "title": "하동 화개장터·쌍계사 십리벚꽃길",
-        "distanceKm": 29.44
+        "id": "suncheon-nagan-suncheonman",
+        "title": "순천 낙안읍성·순천만 코스",
+        "distanceKm": 1.35
       },
-      "attachedCourses": [],
-      "reason": "cap_exceeded",
-      "lookedUp": false
+      "attachedCourses": [
+        "suncheon-nagan-suncheonman"
+      ],
+      "reason": "attached_within_10km",
+      "lookedUp": true,
+      "rating": 2.9,
+      "reviewCount": 15,
+      "phone": "061-746-0991",
+      "kakaoName": "육회를사랑하는사람들 육사"
     },
     {
       "name": "이쁜여우핫도그",
       "naverName": "이쁜여우핫도그",
       "bucket": "foods",
-      "category": "음식점",
-      "address": "경북 경주시 갓뒤동녘길 27",
+      "category": "양식",
+      "address": "경북 경주시 갓뒤동녘길 27 1층",
       "lat": 35.8711093,
       "lng": 129.2192868,
-      "kakaoPlaceId": null,
-      "hours": null,
+      "kakaoPlaceId": "1401564959",
+      "hours": "매일 10:00~01:00",
       "folder": "경북",
-      "note": "네이버 저장(경북) · 음식점 · 30km 초과",
-      "url": "https://m.place.naver.com/restaurant/1296818605",
-      "source": "naver",
+      "note": "네이버 저장(경북) · 양식 · 4.6점(71)",
+      "url": "http://place.map.kakao.com/1401564959",
+      "source": "kakaomap",
       "naverSid": "1296818605",
       "bookmarkId": 1387897365,
       "nearestCourse": {
-        "id": "miryang-eoreumgol-unmunsan",
-        "title": "밀양 얼음골·운문산",
-        "distanceKm": 30.28
+        "id": "gyeongju-bomun-gampo",
+        "title": "경주 보문호·감포 해안 코스",
+        "distanceKm": 6.69
       },
-      "attachedCourses": [],
-      "reason": "over_30km",
-      "lookedUp": false
+      "attachedCourses": [
+        "gyeongju-bomun-gampo"
+      ],
+      "reason": "attached_within_10km",
+      "lookedUp": true,
+      "rating": 4.6,
+      "reviewCount": 71,
+      "phone": "010-7753-0797"
     },
     {
       "name": "나루",
       "naverName": "나루",
       "bucket": "foods",
-      "category": "음식점",
-      "address": "전남 순천시 오천6길 27-9",
+      "category": "해물,생선",
+      "address": "전남광주통합특별시 순천시 오천6길 27-9 1층",
       "lat": 34.9342074,
       "lng": 127.4950375,
-      "kakaoPlaceId": null,
-      "hours": null,
+      "kakaoPlaceId": "1533228868",
+      "hours": "화 휴무 · 수~월 11:00~22:30(라스트오더 21:00)",
       "folder": "전남",
-      "note": "네이버 저장(전남) · 음식점 · 30km 초과",
-      "url": "https://m.place.naver.com/restaurant/1655113398",
-      "source": "naver",
+      "note": "네이버 저장(전남) · 해물,생선 · 3.4점(25)",
+      "url": "http://place.map.kakao.com/1533228868",
+      "source": "kakaomap",
       "naverSid": "1655113398",
       "bookmarkId": 3610849508,
       "nearestCourse": {
-        "id": "gurye-seongsamjae-nogodan",
-        "title": "구례 지리산 성삼재·노고단로",
-        "distanceKm": 30.39
+        "id": "suncheon-nagan-suncheonman",
+        "title": "순천 낙안읍성·순천만 코스",
+        "distanceKm": 0.79
       },
-      "attachedCourses": [],
-      "reason": "over_30km",
-      "lookedUp": false
+      "attachedCourses": [
+        "suncheon-nagan-suncheonman"
+      ],
+      "reason": "attached_within_10km",
+      "lookedUp": true,
+      "rating": 3.4,
+      "reviewCount": 25,
+      "phone": "061-746-8889"
     },
     {
       "name": "스매쉬드 매스 본점",
