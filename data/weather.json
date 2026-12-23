@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T00:07:47+09:00",
-  "base": "20261223 2300",
+  "generatedAt": "2026-12-24T05:57:34+09:00",
+  "base": "20261224 0500",
   "source": "기상청 단기예보",
   "courses": {
     "yesan-yedangho-deoksan": [
@@ -19,7 +19,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 3.7,
+        "windMax": 3.4,
         "flags": [
           "ice"
         ]
@@ -39,7 +39,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.9,
+        "windMax": 7.7,
         "flags": [
           "rain",
           "ice",
@@ -61,7 +61,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.2,
+        "windMax": 5.9,
         "flags": [
           "ice",
           "snow"
@@ -93,7 +93,7 @@
     "yangyang-hajodae-namae": [
       {
         "date": "2026-12-24",
-        "tmin": 1,
+        "tmin": 2,
         "tmax": 8,
         "am": {
           "sky": "구름많음",
@@ -106,7 +106,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 5.2,
+        "windMax": 5.0,
         "flags": []
       },
       {
@@ -124,7 +124,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 11.2,
+        "windMax": 11.0,
         "flags": [
           "wind",
           "ice"
@@ -145,7 +145,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 12.3,
+        "windMax": 12.1,
         "flags": [
           "wind",
           "ice"
@@ -188,7 +188,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 5.6,
+        "windMax": 5.4,
         "flags": []
       },
       {
@@ -206,7 +206,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 8.7,
+        "windMax": 8.4,
         "flags": [
           "rain"
         ]
@@ -226,7 +226,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 11.9,
+        "windMax": 11.7,
         "flags": [
           "wind",
           "ice"
@@ -269,7 +269,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 1.7,
+        "windMax": 1.5,
         "flags": [
           "rain",
           "ice"
@@ -290,7 +290,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 8.2,
+        "windMax": 7.9,
         "flags": [
           "rain"
         ]
@@ -310,7 +310,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.5,
+        "windMax": 6.2,
         "flags": [
           "ice"
         ]
@@ -352,7 +352,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 6.7,
+        "windMax": 6.5,
         "flags": [
           "rain"
         ]
@@ -372,7 +372,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 11.3,
+        "windMax": 11.1,
         "flags": [
           "rain",
           "wind",
@@ -394,7 +394,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 9.7,
+        "windMax": 9.5,
         "flags": [
           "rain",
           "wind",
@@ -459,7 +459,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.1,
+        "windMax": 6.9,
         "flags": [
           "rain",
           "ice",
@@ -481,7 +481,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.7,
+        "windMax": 5.4,
         "flags": [
           "ice"
         ]
@@ -543,7 +543,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 10.9,
+        "windMax": 10.7,
         "flags": [
           "wind",
           "ice"
@@ -564,7 +564,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 8.0,
+        "windMax": 7.8,
         "flags": [
           "ice"
         ]
@@ -595,7 +595,7 @@
     "hamyang-jianjae-odoje": [
       {
         "date": "2026-12-24",
-        "tmin": 0,
+        "tmin": 1,
         "tmax": 10,
         "am": {
           "sky": "흐림",
@@ -608,10 +608,8 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 2.5,
-        "flags": [
-          "ice"
-        ]
+        "windMax": 2.3,
+        "flags": []
       },
       {
         "date": "2026-12-25",
@@ -628,7 +626,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 8.3,
+        "windMax": 7.9,
         "flags": [
           "rain",
           "ice",
@@ -650,7 +648,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.7,
+        "windMax": 7.5,
         "flags": [
           "ice"
         ]
@@ -694,7 +692,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 4.8,
+        "windMax": 4.5,
         "flags": [
           "ice"
         ]
@@ -705,23 +703,24 @@
         "tmax": 9,
         "am": {
           "sky": "흐림",
-          "rain": null,
-          "pop": 30
+          "rain": "비",
+          "pop": 60
         },
         "pm": {
           "sky": "구름많음",
           "rain": null,
           "pop": 20
         },
-        "popMax": 30,
-        "windMax": 9.4,
+        "popMax": 60,
+        "windMax": 9.2,
         "flags": [
+          "rain",
           "wind"
         ]
       },
       {
         "date": "2026-12-26",
-        "tmin": -9,
+        "tmin": -10,
         "tmax": -1,
         "am": {
           "sky": "맑음",
@@ -734,7 +733,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 12.2,
+        "windMax": 11.9,
         "flags": [
           "wind",
           "ice"
@@ -764,7 +763,7 @@
     "chungju-hobanro-suanbo": [
       {
         "date": "2026-12-24",
-        "tmin": 0,
+        "tmin": 1,
         "tmax": 7,
         "am": {
           "sky": "흐림",
@@ -777,10 +776,8 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 2.4,
-        "flags": [
-          "ice"
-        ]
+        "windMax": 2.2,
+        "flags": []
       },
       {
         "date": "2026-12-25",
@@ -797,7 +794,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 7.0,
+        "windMax": 6.7,
         "flags": [
           "ice"
         ]
@@ -817,7 +814,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.5,
+        "windMax": 5.3,
         "flags": [
           "ice"
         ]
@@ -846,7 +843,7 @@
     "ulleungdo-coastal-loop": [
       {
         "date": "2026-12-24",
-        "tmin": 7,
+        "tmin": 5,
         "tmax": 9,
         "am": {
           "sky": "구름많음",
@@ -859,7 +856,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 8.0,
+        "windMax": 7.8,
         "flags": []
       },
       {
@@ -877,7 +874,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 21.8,
+        "windMax": 21.5,
         "flags": [
           "rain",
           "wind",
@@ -899,7 +896,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 12.7,
+        "windMax": 12.5,
         "flags": [
           "rain",
           "wind",
@@ -933,7 +930,7 @@
     "sejong-geumgang-gobok": [
       {
         "date": "2026-12-24",
-        "tmin": 1,
+        "tmin": 2,
         "tmax": 8,
         "am": {
           "sky": "흐림",
@@ -946,7 +943,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 2.8,
+        "windMax": 2.5,
         "flags": []
       },
       {
@@ -964,7 +961,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 6.9,
+        "windMax": 6.7,
         "flags": [
           "ice"
         ]
@@ -984,7 +981,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 5.0,
+        "windMax": 4.8,
         "flags": [
           "ice"
         ]
@@ -1026,7 +1023,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 4.5,
+        "windMax": 4.2,
         "flags": [
           "ice"
         ]
@@ -1046,7 +1043,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 9.5,
+        "windMax": 9.3,
         "flags": [
           "wind"
         ]
@@ -1066,7 +1063,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 9.4,
+        "windMax": 9.2,
         "flags": [
           "wind",
           "ice"
@@ -1096,7 +1093,7 @@
     "pyeongchang-daegwallyeong-woljeongsa": [
       {
         "date": "2026-12-24",
-        "tmin": -5,
+        "tmin": -4,
         "tmax": 4,
         "am": {
           "sky": "흐림",
@@ -1109,7 +1106,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 5.0,
+        "windMax": 4.8,
         "flags": [
           "ice"
         ]
@@ -1129,7 +1126,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 7.2,
+        "windMax": 7.0,
         "flags": [
           "ice"
         ]
@@ -1149,7 +1146,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.4,
+        "windMax": 6.2,
         "flags": [
           "ice"
         ]
@@ -1193,7 +1190,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.0,
+        "windMax": 6.7,
         "flags": [
           "rain"
         ]
@@ -1213,7 +1210,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 12.6,
+        "windMax": 12.4,
         "flags": [
           "rain",
           "wind"
@@ -1234,7 +1231,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 10.7,
+        "windMax": 10.5,
         "flags": [
           "rain",
           "wind",
@@ -1267,7 +1264,7 @@
     "jecheon-cheongpungho-oksunbong": [
       {
         "date": "2026-12-24",
-        "tmin": 0,
+        "tmin": 1,
         "tmax": 7,
         "am": {
           "sky": "흐림",
@@ -1280,10 +1277,8 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 2.1,
-        "flags": [
-          "ice"
-        ]
+        "windMax": 1.9,
+        "flags": []
       },
       {
         "date": "2026-12-25",
@@ -1300,7 +1295,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 6.8,
+        "windMax": 6.6,
         "flags": [
           "ice"
         ]
@@ -1320,7 +1315,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.2,
+        "windMax": 5.0,
         "flags": [
           "ice"
         ]
@@ -1363,7 +1358,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 2.0,
+        "windMax": 1.8,
         "flags": []
       },
       {
@@ -1381,7 +1376,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 6.9,
+        "windMax": 6.7,
         "flags": [
           "rain",
           "snow"
@@ -1402,9 +1397,10 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 5.0,
+        "windMax": 4.8,
         "flags": [
-          "ice"
+          "ice",
+          "snow"
         ]
       },
       {
@@ -1433,7 +1429,7 @@
     "daejeon-daecheongho-dam": [
       {
         "date": "2026-12-24",
-        "tmin": 0,
+        "tmin": 1,
         "tmax": 8,
         "am": {
           "sky": "흐림",
@@ -1446,10 +1442,8 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 2.5,
-        "flags": [
-          "ice"
-        ]
+        "windMax": 2.3,
+        "flags": []
       },
       {
         "date": "2026-12-25",
@@ -1466,7 +1460,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 6.6,
+        "windMax": 6.3,
         "flags": [
           "rain",
           "ice",
@@ -1478,18 +1472,19 @@
         "tmin": -11,
         "tmax": -5,
         "am": {
-          "sky": "구름많음",
-          "rain": null,
-          "pop": 20
+          "sky": "흐림",
+          "rain": "눈",
+          "pop": 60
         },
         "pm": {
           "sky": "맑음",
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 5.1,
+        "popMax": 60,
+        "windMax": 4.9,
         "flags": [
+          "rain",
           "ice",
           "snow"
         ]
@@ -1518,7 +1513,7 @@
     "daegu-palgongsan-donghwasa": [
       {
         "date": "2026-12-24",
-        "tmin": -2,
+        "tmin": -1,
         "tmax": 6,
         "am": {
           "sky": "흐림",
@@ -1531,7 +1526,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 2.8,
+        "windMax": 2.5,
         "flags": [
           "ice"
         ]
@@ -1551,7 +1546,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 7.0,
+        "windMax": 6.8,
         "flags": [
           "ice"
         ]
@@ -1571,7 +1566,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.9,
+        "windMax": 6.7,
         "flags": [
           "ice"
         ]
@@ -1613,7 +1608,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 5.1,
+        "windMax": 4.8,
         "flags": []
       },
       {
@@ -1631,7 +1626,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 8.6,
+        "windMax": 8.4,
         "flags": [
           "rain"
         ]
@@ -1651,7 +1646,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 9.6,
+        "windMax": 9.4,
         "flags": [
           "wind",
           "ice"
@@ -1694,7 +1689,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 5.1,
+        "windMax": 5.0,
         "flags": []
       },
       {
@@ -1712,7 +1707,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 9.3,
+        "windMax": 9.1,
         "flags": [
           "rain",
           "wind"
@@ -1733,7 +1728,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 12.4,
+        "windMax": 12.2,
         "flags": [
           "wind",
           "ice"
@@ -1776,7 +1771,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 5.9,
+        "windMax": 5.6,
         "flags": []
       },
       {
@@ -1794,7 +1789,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 12.8,
+        "windMax": 12.5,
         "flags": [
           "rain",
           "wind",
@@ -1816,7 +1811,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 10.5,
+        "windMax": 10.3,
         "flags": [
           "rain",
           "wind",
@@ -1850,7 +1845,7 @@
     "pohang-homigot-yeongdeok-coast": [
       {
         "date": "2026-12-24",
-        "tmin": 3,
+        "tmin": 4,
         "tmax": 11,
         "am": {
           "sky": "맑음",
@@ -1863,7 +1858,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 5.7,
+        "windMax": 5.5,
         "flags": []
       },
       {
@@ -1881,7 +1876,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 13.5,
+        "windMax": 13.3,
         "flags": [
           "wind"
         ]
@@ -1901,7 +1896,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 14.1,
+        "windMax": 13.8,
         "flags": [
           "wind",
           "ice"
@@ -1931,7 +1926,7 @@
     "jeongseon-donggang-yeongwol": [
       {
         "date": "2026-12-24",
-        "tmin": -4,
+        "tmin": -2,
         "tmax": 6,
         "am": {
           "sky": "구름많음",
@@ -1944,7 +1939,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 2.5,
+        "windMax": 2.3,
         "flags": [
           "ice"
         ]
@@ -1964,7 +1959,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 6.6,
+        "windMax": 6.4,
         "flags": [
           "ice"
         ]
@@ -1984,7 +1979,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.8,
+        "windMax": 5.6,
         "flags": [
           "ice"
         ]
@@ -2028,7 +2023,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 8.3,
+        "windMax": 8.1,
         "flags": [
           "rain"
         ]
@@ -2048,7 +2043,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 15.6,
+        "windMax": 15.4,
         "flags": [
           "rain",
           "wind"
@@ -2069,7 +2064,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 14.7,
+        "windMax": 14.5,
         "flags": [
           "rain",
           "wind",
@@ -2102,7 +2097,7 @@
     "inje-misiryeong-sokcho": [
       {
         "date": "2026-12-24",
-        "tmin": -3,
+        "tmin": -2,
         "tmax": 7,
         "am": {
           "sky": "흐림",
@@ -2115,7 +2110,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 5.1,
+        "windMax": 4.9,
         "flags": [
           "ice"
         ]
@@ -2135,7 +2130,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 8.6,
+        "windMax": 8.4,
         "flags": [
           "ice"
         ]
@@ -2155,7 +2150,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 9.2,
+        "windMax": 9.0,
         "flags": [
           "wind",
           "ice"
@@ -2187,7 +2182,7 @@
     "gangneung-jumunjin-jeongdongjin-coast": [
       {
         "date": "2026-12-24",
-        "tmin": -1,
+        "tmin": 0,
         "tmax": 8,
         "am": {
           "sky": "맑음",
@@ -2200,7 +2195,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 4.1,
+        "windMax": 3.8,
         "flags": [
           "ice"
         ]
@@ -2220,7 +2215,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 10.3,
+        "windMax": 10.1,
         "flags": [
           "wind",
           "ice"
@@ -2241,7 +2236,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 10.5,
+        "windMax": 10.3,
         "flags": [
           "wind",
           "ice"
@@ -2284,7 +2279,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 2.2,
+        "windMax": 1.9,
         "flags": []
       },
       {
@@ -2302,7 +2297,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 7.3,
+        "windMax": 7.1,
         "flags": [
           "ice"
         ]
@@ -2322,7 +2317,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.7,
+        "windMax": 5.4,
         "flags": [
           "ice"
         ]
@@ -2352,7 +2347,7 @@
     "boryeong-muchangpo-daecheon": [
       {
         "date": "2026-12-24",
-        "tmin": -1,
+        "tmin": 0,
         "tmax": 8,
         "am": {
           "sky": "흐림",
@@ -2365,7 +2360,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 4.8,
+        "windMax": 4.6,
         "flags": [
           "ice"
         ]
@@ -2385,7 +2380,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 12.5,
+        "windMax": 12.3,
         "flags": [
           "rain",
           "wind",
@@ -2408,7 +2403,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 10.4,
+        "windMax": 10.2,
         "flags": [
           "rain",
           "wind",
@@ -2442,7 +2437,7 @@
     "andong-hahoe-bultangodo": [
       {
         "date": "2026-12-24",
-        "tmin": -2,
+        "tmin": -1,
         "tmax": 9,
         "am": {
           "sky": "구름많음",
@@ -2475,7 +2470,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 7.8,
+        "windMax": 7.6,
         "flags": [
           "ice"
         ]
@@ -2495,7 +2490,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.1,
+        "windMax": 5.9,
         "flags": [
           "ice"
         ]
@@ -2537,7 +2532,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 2.6,
+        "windMax": 2.4,
         "flags": [
           "rain"
         ]
@@ -2557,7 +2552,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 7.3,
+        "windMax": 7.1,
         "flags": [
           "rain"
         ]
@@ -2577,7 +2572,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.9,
+        "windMax": 7.7,
         "flags": [
           "ice"
         ]
@@ -2585,7 +2580,7 @@
       {
         "date": "2026-12-27",
         "tmin": -6,
-        "tmax": 2,
+        "tmax": 3,
         "am": {
           "sky": "맑음",
           "rain": null,
@@ -2619,7 +2614,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 4.4,
+        "windMax": 4.2,
         "flags": [
           "ice"
         ]
@@ -2639,7 +2634,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 10.9,
+        "windMax": 10.6,
         "flags": [
           "wind",
           "ice"
@@ -2660,7 +2655,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 8.6,
+        "windMax": 8.4,
         "flags": [
           "ice"
         ]
@@ -2691,7 +2686,7 @@
     "yeonggwang-baeksu-coastal": [
       {
         "date": "2026-12-24",
-        "tmin": 3,
+        "tmin": 4,
         "tmax": 9,
         "am": {
           "sky": "흐림",
@@ -2704,7 +2699,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 4.6,
+        "windMax": 4.4,
         "flags": []
       },
       {
@@ -2722,7 +2717,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 11.6,
+        "windMax": 11.4,
         "flags": [
           "rain",
           "wind",
@@ -2744,7 +2739,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 10.0,
+        "windMax": 9.8,
         "flags": [
           "rain",
           "wind",
@@ -2791,7 +2786,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 1.5,
+        "windMax": 1.2,
         "flags": [
           "ice"
         ]
@@ -2811,7 +2806,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 7.1,
+        "windMax": 6.9,
         "flags": [
           "ice"
         ]
@@ -2831,7 +2826,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.4,
+        "windMax": 4.2,
         "flags": [
           "ice"
         ]
@@ -2873,7 +2868,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 1.6,
+        "windMax": 1.4,
         "flags": []
       },
       {
@@ -2891,7 +2886,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 6.1,
+        "windMax": 5.9,
         "flags": [
           "ice"
         ]
@@ -2911,7 +2906,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.3,
+        "windMax": 4.1,
         "flags": [
           "ice"
         ]
@@ -2942,7 +2937,7 @@
     "wando-sinjido-myeongsasipri": [
       {
         "date": "2026-12-24",
-        "tmin": 5,
+        "tmin": 6,
         "tmax": 10,
         "am": {
           "sky": "흐림",
@@ -2955,7 +2950,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 5.9,
+        "windMax": 5.7,
         "flags": [
           "rain"
         ]
@@ -2975,10 +2970,9 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 9.0,
+        "windMax": 8.8,
         "flags": [
-          "rain",
-          "wind"
+          "rain"
         ]
       },
       {
@@ -2996,10 +2990,9 @@
           "pop": 0
         },
         "popMax": 60,
-        "windMax": 9.0,
+        "windMax": 8.8,
         "flags": [
           "rain",
-          "wind",
           "ice",
           "snow"
         ]
@@ -3042,7 +3035,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 2.5,
+        "windMax": 2.3,
         "flags": [
           "ice"
         ]
@@ -3062,7 +3055,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 6.8,
+        "windMax": 6.6,
         "flags": []
       },
       {
@@ -3080,7 +3073,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.0,
+        "windMax": 5.7,
         "flags": [
           "ice"
         ]
@@ -3122,7 +3115,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 3.3,
+        "windMax": 3.1,
         "flags": []
       },
       {
@@ -3140,7 +3133,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 7.2,
+        "windMax": 6.9,
         "flags": [
           "rain"
         ]
@@ -3160,7 +3153,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.7,
+        "windMax": 6.5,
         "flags": [
           "ice"
         ]
@@ -3222,7 +3215,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.0,
+        "windMax": 6.8,
         "flags": [
           "rain",
           "snow"
@@ -3230,7 +3223,7 @@
       },
       {
         "date": "2026-12-26",
-        "tmin": -8,
+        "tmin": -9,
         "tmax": -3,
         "am": {
           "sky": "맑음",
@@ -3243,7 +3236,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.1,
+        "windMax": 4.8,
         "flags": [
           "ice"
         ]
@@ -3305,7 +3298,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 5.8,
+        "windMax": 5.6,
         "flags": [
           "ice"
         ]
@@ -3325,7 +3318,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.2,
+        "windMax": 4.0,
         "flags": [
           "ice"
         ]
@@ -3387,7 +3380,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 5.6,
+        "windMax": 5.4,
         "flags": [
           "ice"
         ]
@@ -3407,7 +3400,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.1,
+        "windMax": 3.9,
         "flags": [
           "ice"
         ]
@@ -3451,7 +3444,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 2.2,
+        "windMax": 1.9,
         "flags": [
           "ice"
         ]
@@ -3471,7 +3464,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 6.3,
+        "windMax": 6.1,
         "flags": [
           "rain"
         ]
@@ -3491,7 +3484,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.3,
+        "windMax": 6.1,
         "flags": [
           "ice"
         ]
@@ -3520,7 +3513,7 @@
     "pocheon-gwangneung-sanjeong": [
       {
         "date": "2026-12-24",
-        "tmin": -3,
+        "tmin": -2,
         "tmax": 6,
         "am": {
           "sky": "흐림",
@@ -3533,7 +3526,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 2.2,
+        "windMax": 1.9,
         "flags": [
           "ice"
         ]
@@ -3553,7 +3546,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 6.1,
+        "windMax": 5.9,
         "flags": [
           "ice"
         ]
@@ -3573,7 +3566,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.5,
+        "windMax": 4.2,
         "flags": [
           "ice"
         ]
@@ -3604,7 +3597,7 @@
     "paju-heyri-imjingak": [
       {
         "date": "2026-12-24",
-        "tmin": -4,
+        "tmin": -3,
         "tmax": 5,
         "am": {
           "sky": "흐림",
@@ -3617,7 +3610,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 2.9,
+        "windMax": 2.7,
         "flags": [
           "ice"
         ]
@@ -3637,7 +3630,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 7.1,
+        "windMax": 6.9,
         "flags": [
           "ice"
         ]
@@ -3657,7 +3650,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.3,
+        "windMax": 5.1,
         "flags": [
           "ice"
         ]
@@ -3701,7 +3694,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 1.9,
+        "windMax": 1.7,
         "flags": [
           "ice"
         ]
@@ -3721,7 +3714,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 5.9,
+        "windMax": 5.6,
         "flags": [
           "ice"
         ]
@@ -3741,7 +3734,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.3,
+        "windMax": 4.1,
         "flags": [
           "ice"
         ]
@@ -3785,7 +3778,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 4.1,
+        "windMax": 3.9,
         "flags": [
           "rain"
         ]
@@ -3805,7 +3798,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 10.2,
+        "windMax": 9.9,
         "flags": [
           "rain",
           "wind"
@@ -3826,9 +3819,8 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 9.1,
+        "windMax": 8.9,
         "flags": [
-          "wind",
           "ice"
         ]
       },
@@ -3856,7 +3848,7 @@
     "muju-deogyusan-gucheon": [
       {
         "date": "2026-12-24",
-        "tmin": 0,
+        "tmin": 1,
         "tmax": 7,
         "am": {
           "sky": "흐림",
@@ -3869,10 +3861,8 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 2.1,
-        "flags": [
-          "ice"
-        ]
+        "windMax": 1.9,
+        "flags": []
       },
       {
         "date": "2026-12-25",
@@ -3889,9 +3879,10 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 7.5,
+        "windMax": 7.2,
         "flags": [
-          "ice"
+          "ice",
+          "snow"
         ]
       },
       {
@@ -3909,7 +3900,7 @@
           "pop": 0
         },
         "popMax": 30,
-        "windMax": 6.7,
+        "windMax": 6.5,
         "flags": [
           "ice"
         ]
@@ -3953,7 +3944,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 3.8,
+        "windMax": 3.5,
         "flags": [
           "ice"
         ]
@@ -3973,7 +3964,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 7.6,
+        "windMax": 7.3,
         "flags": [
           "ice"
         ]
@@ -3993,7 +3984,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 8.0,
+        "windMax": 7.8,
         "flags": [
           "ice"
         ]
@@ -4035,7 +4026,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 2.8,
+        "windMax": 2.7,
         "flags": []
       },
       {
@@ -4053,7 +4044,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 6.7,
+        "windMax": 6.5,
         "flags": [
           "rain"
         ]
@@ -4073,7 +4064,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.1,
+        "windMax": 6.9,
         "flags": [
           "ice"
         ]
@@ -4115,7 +4106,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 2.4,
+        "windMax": 2.2,
         "flags": []
       },
       {
@@ -4133,7 +4124,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 6.7,
+        "windMax": 6.5,
         "flags": [
           "rain",
           "ice",
@@ -4155,7 +4146,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.8,
+        "windMax": 5.6,
         "flags": [
           "ice"
         ]
@@ -4175,7 +4166,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 2.0,
+        "windMax": 1.0,
         "flags": [
           "rain",
           "ice",
@@ -4199,7 +4190,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 5.4,
+        "windMax": 5.1,
         "flags": [
           "rain"
         ]
@@ -4219,7 +4210,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 10.2,
+        "windMax": 9.9,
         "flags": [
           "rain",
           "wind",
@@ -4241,7 +4232,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 9.2,
+        "windMax": 9.0,
         "flags": [
           "rain",
           "wind",
@@ -4288,7 +4279,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 1.4,
+        "windMax": 1.3,
         "flags": []
       },
       {
@@ -4306,7 +4297,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 7.7,
+        "windMax": 7.4,
         "flags": []
       },
       {
@@ -4324,7 +4315,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.4,
+        "windMax": 7.2,
         "flags": [
           "ice"
         ]
@@ -4368,7 +4359,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 1.8,
+        "windMax": 1.6,
         "flags": [
           "ice"
         ]
@@ -4388,7 +4379,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.1,
+        "windMax": 6.9,
         "flags": [
           "rain",
           "snow"
@@ -4409,7 +4400,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.1,
+        "windMax": 5.9,
         "flags": [
           "ice"
         ]
@@ -4453,7 +4444,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 2.9,
+        "windMax": 2.7,
         "flags": [
           "rain"
         ]
@@ -4473,14 +4464,14 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 8.3,
+        "windMax": 8.0,
         "flags": [
           "rain"
         ]
       },
       {
         "date": "2026-12-26",
-        "tmin": -6,
+        "tmin": -5,
         "tmax": 0,
         "am": {
           "sky": "맑음",
@@ -4493,7 +4484,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.3,
+        "windMax": 7.1,
         "flags": [
           "ice"
         ]
@@ -4535,7 +4526,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 4.8,
+        "windMax": 4.7,
         "flags": []
       },
       {
@@ -4553,7 +4544,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 8.4,
+        "windMax": 8.2,
         "flags": [
           "rain"
         ]
@@ -4573,7 +4564,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 8.3,
+        "windMax": 8.0,
         "flags": [
           "ice"
         ]
@@ -4615,7 +4606,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 1.9,
+        "windMax": 1.7,
         "flags": [
           "ice"
         ]
@@ -4635,7 +4626,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 6.2,
+        "windMax": 5.9,
         "flags": [
           "ice"
         ]
@@ -4655,7 +4646,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.7,
+        "windMax": 4.4,
         "flags": [
           "ice"
         ]
@@ -4686,7 +4677,7 @@
     "ganghwa-coastal-dongmak": [
       {
         "date": "2026-12-24",
-        "tmin": -2,
+        "tmin": -1,
         "tmax": 5,
         "am": {
           "sky": "흐림",
@@ -4719,9 +4710,8 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 9.0,
+        "windMax": 8.8,
         "flags": [
-          "wind",
           "ice"
         ]
       },
@@ -4740,7 +4730,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.8,
+        "windMax": 6.6,
         "flags": [
           "ice"
         ]
@@ -4760,7 +4750,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 2.0,
+        "windMax": 1.0,
         "flags": [
           "rain",
           "ice",
@@ -4802,7 +4792,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.2,
+        "windMax": 7.0,
         "flags": [
           "rain",
           "snow"
@@ -4823,7 +4813,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 5.0,
+        "windMax": 4.7,
         "flags": [
           "rain",
           "ice",
@@ -4887,7 +4877,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 6.2,
+        "windMax": 6.0,
         "flags": [
           "rain"
         ]
@@ -4907,7 +4897,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.5,
+        "windMax": 6.2,
         "flags": [
           "ice"
         ]
@@ -4949,7 +4939,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 4.1,
+        "windMax": 4.0,
         "flags": []
       },
       {
@@ -4967,7 +4957,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 7.5,
+        "windMax": 7.3,
         "flags": [
           "rain"
         ]
@@ -4987,7 +4977,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 8.4,
+        "windMax": 8.2,
         "flags": [
           "ice"
         ]
@@ -5016,7 +5006,7 @@
     "saemangeum-janjado-buan": [
       {
         "date": "2026-12-24",
-        "tmin": 4,
+        "tmin": 5,
         "tmax": 8,
         "am": {
           "sky": "흐림",
@@ -5029,7 +5019,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 5.0,
+        "windMax": 4.8,
         "flags": []
       },
       {
@@ -5047,7 +5037,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 14.7,
+        "windMax": 14.5,
         "flags": [
           "rain",
           "wind",
@@ -5069,7 +5059,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 12.0,
+        "windMax": 11.7,
         "flags": [
           "rain",
           "wind",
@@ -5116,7 +5106,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 1.6,
+        "windMax": 1.4,
         "flags": [
           "ice"
         ]
@@ -5136,7 +5126,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 6.1,
+        "windMax": 5.9,
         "flags": [
           "ice"
         ]
@@ -5156,7 +5146,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 3.9,
+        "windMax": 3.7,
         "flags": [
           "ice"
         ]
@@ -5200,7 +5190,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 3.0,
+        "windMax": 2.7,
         "flags": [
           "ice"
         ]
@@ -5220,7 +5210,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 7.5,
+        "windMax": 7.3,
         "flags": [
           "ice"
         ]
@@ -5240,7 +5230,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.8,
+        "windMax": 6.6,
         "flags": [
           "ice"
         ]
@@ -5260,7 +5250,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 2.0,
+        "windMax": 1.0,
         "flags": [
           "ice"
         ]
