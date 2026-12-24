@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T18:07:53+09:00",
-  "base": "20261224 1700",
+  "generatedAt": "2026-12-24T20:43:54+09:00",
+  "base": "20261224 2000",
   "source": "기상청 단기예보",
   "courses": {
     "yesan-yedangho-deoksan": [
       {
         "date": "2026-12-24",
         "tmin": -1,
-        "tmax": 4,
+        "tmax": 3,
         "am": {
           "sky": null,
           "rain": null,
@@ -18,8 +18,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 30,
-        "windMax": 1.4,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": [
           "ice"
         ]
@@ -39,7 +39,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.7,
+        "windMax": 7.6,
         "flags": [
           "rain",
           "ice",
@@ -61,7 +61,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.7,
+        "windMax": 6.6,
         "flags": [
           "ice",
           "snow"
@@ -82,7 +82,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 6.3,
+        "windMax": 6.2,
         "flags": [
           "rain",
           "ice",
@@ -105,8 +105,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.6,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -124,7 +124,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 10.9,
+        "windMax": 10.8,
         "flags": [
           "wind"
         ]
@@ -144,7 +144,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 12.5,
+        "windMax": 12.4,
         "flags": [
           "wind",
           "ice"
@@ -165,7 +165,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 10.1,
+        "windMax": 10.0,
         "flags": [
           "wind",
           "ice"
@@ -187,8 +187,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 3.3,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -206,7 +206,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 8.5,
+        "windMax": 8.4,
         "flags": [
           "rain"
         ]
@@ -226,7 +226,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 12.9,
+        "windMax": 12.8,
         "flags": [
           "wind",
           "ice"
@@ -247,7 +247,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.7,
+        "windMax": 6.6,
         "flags": [
           "ice"
         ]
@@ -257,7 +257,7 @@
       {
         "date": "2026-12-24",
         "tmin": 6,
-        "tmax": 10,
+        "tmax": 8,
         "am": {
           "sky": null,
           "rain": null,
@@ -268,11 +268,9 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 60,
-        "windMax": 1.8,
-        "flags": [
-          "rain"
-        ]
+        "popMax": 0,
+        "windMax": 0.0,
+        "flags": []
       },
       {
         "date": "2026-12-25",
@@ -289,7 +287,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 7.5,
+        "windMax": 7.4,
         "flags": [
           "rain"
         ]
@@ -309,7 +307,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.8,
+        "windMax": 6.7,
         "flags": [
           "ice"
         ]
@@ -329,7 +327,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 5.0,
+        "windMax": 4.9,
         "flags": [
           "ice"
         ]
@@ -338,7 +336,7 @@
     "jeju-1100-road-yeongsil": [
       {
         "date": "2026-12-24",
-        "tmin": 9,
+        "tmin": 10,
         "tmax": 12,
         "am": {
           "sky": null,
@@ -350,11 +348,9 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 60,
-        "windMax": 4.1,
-        "flags": [
-          "rain"
-        ]
+        "popMax": 0,
+        "windMax": 0.0,
+        "flags": []
       },
       {
         "date": "2026-12-25",
@@ -371,7 +367,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 10.8,
+        "windMax": 10.7,
         "flags": [
           "rain",
           "wind",
@@ -393,7 +389,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 10.1,
+        "windMax": 10.0,
         "flags": [
           "rain",
           "wind",
@@ -416,7 +412,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 6.1,
+        "windMax": 6.0,
         "flags": [
           "rain",
           "ice",
@@ -439,8 +435,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.0,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -458,7 +454,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.7,
+        "windMax": 7.6,
         "flags": [
           "rain",
           "ice",
@@ -480,7 +476,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.7,
+        "windMax": 5.5,
         "flags": [
           "ice"
         ]
@@ -500,7 +496,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 5.6,
+        "windMax": 5.5,
         "flags": [
           "rain",
           "ice",
@@ -512,7 +508,7 @@
       {
         "date": "2026-12-24",
         "tmin": 3,
-        "tmax": 4,
+        "tmax": 3,
         "am": {
           "sky": null,
           "rain": null,
@@ -523,8 +519,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.6,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -542,7 +538,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 10.8,
+        "windMax": 10.7,
         "flags": [
           "wind"
         ]
@@ -562,7 +558,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 8.9,
+        "windMax": 8.8,
         "flags": [
           "ice"
         ]
@@ -582,7 +578,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 8.8,
+        "windMax": 8.7,
         "flags": [
           "rain",
           "ice",
@@ -594,7 +590,7 @@
       {
         "date": "2026-12-24",
         "tmin": 3,
-        "tmax": 5,
+        "tmax": 4,
         "am": {
           "sky": null,
           "rain": null,
@@ -605,8 +601,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.9,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -624,7 +620,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.9,
+        "windMax": 7.8,
         "flags": [
           "rain",
           "ice",
@@ -646,7 +642,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.9,
+        "windMax": 7.8,
         "flags": [
           "ice"
         ]
@@ -666,7 +662,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 5.6,
+        "windMax": 5.5,
         "flags": [
           "rain",
           "ice",
@@ -689,8 +685,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 2.2,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -708,7 +704,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 9.1,
+        "windMax": 9.0,
         "flags": [
           "rain",
           "wind"
@@ -729,7 +725,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 12.2,
+        "windMax": 12.1,
         "flags": [
           "wind",
           "ice"
@@ -750,7 +746,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.5,
+        "windMax": 7.4,
         "flags": [
           "ice"
         ]
@@ -760,7 +756,7 @@
       {
         "date": "2026-12-24",
         "tmin": 1,
-        "tmax": 4,
+        "tmax": 3,
         "am": {
           "sky": null,
           "rain": null,
@@ -771,8 +767,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.9,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -790,7 +786,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 6.8,
+        "windMax": 6.7,
         "flags": [
           "ice"
         ]
@@ -810,7 +806,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.9,
+        "windMax": 5.8,
         "flags": [
           "ice"
         ]
@@ -830,7 +826,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 4.3,
+        "windMax": 4.2,
         "flags": [
           "ice",
           "snow"
@@ -840,7 +836,7 @@
     "ulleungdo-coastal-loop": [
       {
         "date": "2026-12-24",
-        "tmin": 5,
+        "tmin": 7,
         "tmax": 8,
         "am": {
           "sky": null,
@@ -852,8 +848,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 5.8,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -871,7 +867,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 15.7,
+        "windMax": 15.6,
         "flags": [
           "rain",
           "wind",
@@ -893,7 +889,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 12.2,
+        "windMax": 12.1,
         "flags": [
           "rain",
           "wind",
@@ -916,7 +912,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 9.9,
+        "windMax": 9.8,
         "flags": [
           "rain",
           "wind",
@@ -929,7 +925,7 @@
       {
         "date": "2026-12-24",
         "tmin": 3,
-        "tmax": 5,
+        "tmax": 4,
         "am": {
           "sky": null,
           "rain": null,
@@ -940,8 +936,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 0.9,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -959,7 +955,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 6.8,
+        "windMax": 6.7,
         "flags": []
       },
       {
@@ -977,7 +973,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 5.8,
+        "windMax": 5.7,
         "flags": [
           "ice"
         ]
@@ -997,7 +993,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 4.8,
+        "windMax": 4.7,
         "flags": [
           "ice"
         ]
@@ -1018,8 +1014,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.8,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -1037,7 +1033,7 @@
           "pop": 0
         },
         "popMax": 30,
-        "windMax": 11.1,
+        "windMax": 11.0,
         "flags": [
           "wind"
         ]
@@ -1057,7 +1053,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 9.8,
+        "windMax": 9.7,
         "flags": [
           "wind",
           "ice"
@@ -1078,7 +1074,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.7,
+        "windMax": 7.6,
         "flags": [
           "ice"
         ]
@@ -1088,7 +1084,7 @@
       {
         "date": "2026-12-24",
         "tmin": -3,
-        "tmax": 0,
+        "tmax": -1,
         "am": {
           "sky": null,
           "rain": null,
@@ -1099,8 +1095,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.6,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": [
           "ice"
         ]
@@ -1120,7 +1116,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 7.3,
+        "windMax": 7.2,
         "flags": [
           "ice"
         ]
@@ -1140,7 +1136,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.0,
+        "windMax": 6.9,
         "flags": [
           "ice"
         ]
@@ -1160,7 +1156,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.6,
+        "windMax": 7.5,
         "flags": [
           "rain",
           "ice",
@@ -1171,7 +1167,7 @@
     "jeju-seongsan-seopjikoji": [
       {
         "date": "2026-12-24",
-        "tmin": 12,
+        "tmin": 13,
         "tmax": 14,
         "am": {
           "sky": null,
@@ -1183,11 +1179,9 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 60,
-        "windMax": 4.4,
-        "flags": [
-          "rain"
-        ]
+        "popMax": 0,
+        "windMax": 0.0,
+        "flags": []
       },
       {
         "date": "2026-12-25",
@@ -1204,7 +1198,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 12.5,
+        "windMax": 12.4,
         "flags": [
           "rain",
           "wind"
@@ -1225,7 +1219,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 10.9,
+        "windMax": 10.8,
         "flags": [
           "rain",
           "wind",
@@ -1247,7 +1241,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.2,
+        "windMax": 7.1,
         "flags": [
           "rain",
           "snow"
@@ -1258,7 +1252,7 @@
       {
         "date": "2026-12-24",
         "tmin": 1,
-        "tmax": 3,
+        "tmax": 2,
         "am": {
           "sky": null,
           "rain": null,
@@ -1269,8 +1263,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 2.1,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -1288,7 +1282,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 6.9,
+        "windMax": 6.8,
         "flags": [
           "ice"
         ]
@@ -1308,7 +1302,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.8,
+        "windMax": 5.7,
         "flags": [
           "ice"
         ]
@@ -1328,7 +1322,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 4.6,
+        "windMax": 4.5,
         "flags": [
           "ice",
           "snow"
@@ -1339,7 +1333,7 @@
       {
         "date": "2026-12-24",
         "tmin": 6,
-        "tmax": 9,
+        "tmax": 7,
         "am": {
           "sky": null,
           "rain": null,
@@ -1350,8 +1344,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.0,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -1369,7 +1363,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 6.8,
+        "windMax": 6.7,
         "flags": [
           "rain",
           "snow"
@@ -1390,7 +1384,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 5.2,
+        "windMax": 5.1,
         "flags": [
           "ice",
           "snow"
@@ -1411,7 +1405,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 4.8,
+        "windMax": 4.7,
         "flags": [
           "rain",
           "ice",
@@ -1423,7 +1417,7 @@
       {
         "date": "2026-12-24",
         "tmin": 3,
-        "tmax": 5,
+        "tmax": 4,
         "am": {
           "sky": null,
           "rain": null,
@@ -1434,8 +1428,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.1,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -1453,7 +1447,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 7.0,
+        "windMax": 6.9,
         "flags": [
           "rain",
           "ice",
@@ -1475,7 +1469,7 @@
           "pop": 0
         },
         "popMax": 60,
-        "windMax": 5.8,
+        "windMax": 5.7,
         "flags": [
           "rain",
           "ice",
@@ -1497,7 +1491,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 5.2,
+        "windMax": 5.1,
         "flags": [
           "ice"
         ]
@@ -1507,7 +1501,7 @@
       {
         "date": "2026-12-24",
         "tmin": 2,
-        "tmax": 3,
+        "tmax": 2,
         "am": {
           "sky": null,
           "rain": null,
@@ -1518,8 +1512,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.5,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -1537,7 +1531,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 6.5,
+        "windMax": 6.4,
         "flags": [
           "rain",
           "ice",
@@ -1559,7 +1553,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.1,
+        "windMax": 7.0,
         "flags": [
           "ice"
         ]
@@ -1579,7 +1573,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 3.9,
+        "windMax": 3.8,
         "flags": [
           "ice"
         ]
@@ -1601,7 +1595,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.2,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -1619,7 +1613,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 8.0,
+        "windMax": 7.9,
         "flags": [
           "rain"
         ]
@@ -1639,7 +1633,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 10.4,
+        "windMax": 10.3,
         "flags": [
           "wind",
           "ice"
@@ -1660,7 +1654,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 6.5,
+        "windMax": 6.4,
         "flags": [
           "ice"
         ]
@@ -1682,7 +1676,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 2.5,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -1700,10 +1694,9 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 9.0,
+        "windMax": 8.9,
         "flags": [
-          "rain",
-          "wind"
+          "rain"
         ]
       },
       {
@@ -1721,7 +1714,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 12.7,
+        "windMax": 12.6,
         "flags": [
           "wind",
           "ice"
@@ -1742,7 +1735,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.3,
+        "windMax": 7.2,
         "flags": [
           "ice"
         ]
@@ -1752,7 +1745,7 @@
       {
         "date": "2026-12-24",
         "tmin": 4,
-        "tmax": 6,
+        "tmax": 4,
         "am": {
           "sky": null,
           "rain": null,
@@ -1763,8 +1756,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 30,
-        "windMax": 3.4,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -1782,7 +1775,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 13.4,
+        "windMax": 13.2,
         "flags": [
           "rain",
           "wind",
@@ -1804,7 +1797,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 9.9,
+        "windMax": 9.8,
         "flags": [
           "rain",
           "wind",
@@ -1827,7 +1820,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 10.1,
+        "windMax": 10.0,
         "flags": [
           "rain",
           "wind",
@@ -1851,8 +1844,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 3.7,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -1870,7 +1863,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 13.1,
+        "windMax": 13.0,
         "flags": [
           "rain",
           "wind"
@@ -1891,7 +1884,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 13.2,
+        "windMax": 13.1,
         "flags": [
           "wind",
           "ice"
@@ -1912,7 +1905,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 11.2,
+        "windMax": 11.1,
         "flags": [
           "wind",
           "ice"
@@ -1923,7 +1916,7 @@
       {
         "date": "2026-12-24",
         "tmin": 0,
-        "tmax": 3,
+        "tmax": 1,
         "am": {
           "sky": null,
           "rain": null,
@@ -1934,8 +1927,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.5,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": [
           "ice"
         ]
@@ -1955,7 +1948,7 @@
           "pop": 0
         },
         "popMax": 30,
-        "windMax": 6.6,
+        "windMax": 6.5,
         "flags": [
           "ice",
           "snow"
@@ -1976,7 +1969,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.1,
+        "windMax": 6.0,
         "flags": [
           "ice"
         ]
@@ -1996,7 +1989,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 6.8,
+        "windMax": 6.7,
         "flags": [
           "rain",
           "ice",
@@ -2019,11 +2012,9 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 60,
-        "windMax": 6.2,
-        "flags": [
-          "rain"
-        ]
+        "popMax": 0,
+        "windMax": 0.0,
+        "flags": []
       },
       {
         "date": "2026-12-25",
@@ -2040,7 +2031,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 15.9,
+        "windMax": 15.8,
         "flags": [
           "rain",
           "wind"
@@ -2061,7 +2052,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 13.9,
+        "windMax": 13.8,
         "flags": [
           "rain",
           "wind",
@@ -2083,7 +2074,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 10.3,
+        "windMax": 10.2,
         "flags": [
           "rain",
           "wind",
@@ -2095,7 +2086,7 @@
       {
         "date": "2026-12-24",
         "tmin": -1,
-        "tmax": 4,
+        "tmax": 3,
         "am": {
           "sky": null,
           "rain": null,
@@ -2107,7 +2098,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 2.0,
+        "windMax": 0.0,
         "flags": [
           "ice"
         ]
@@ -2127,7 +2118,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 9.3,
+        "windMax": 9.2,
         "flags": [
           "wind",
           "ice"
@@ -2148,7 +2139,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 9.6,
+        "windMax": 9.5,
         "flags": [
           "wind",
           "ice"
@@ -2169,7 +2160,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 8.6,
+        "windMax": 8.5,
         "flags": [
           "rain",
           "ice",
@@ -2181,7 +2172,7 @@
       {
         "date": "2026-12-24",
         "tmin": 3,
-        "tmax": 6,
+        "tmax": 4,
         "am": {
           "sky": null,
           "rain": null,
@@ -2192,8 +2183,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.8,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -2211,27 +2202,27 @@
           "pop": 0
         },
         "popMax": 30,
-        "windMax": 10.1,
+        "windMax": 9.0,
         "flags": [
           "wind"
         ]
       },
       {
         "date": "2026-12-26",
-        "tmin": -9,
+        "tmin": -10,
         "tmax": -3,
         "am": {
-          "sky": "구름많음",
+          "sky": "맑음",
           "rain": null,
-          "pop": 20
+          "pop": 0
         },
         "pm": {
           "sky": "맑음",
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 11.1,
+        "popMax": 0,
+        "windMax": 9.5,
         "flags": [
           "wind",
           "ice"
@@ -2240,7 +2231,7 @@
       {
         "date": "2026-12-27",
         "tmin": -9,
-        "tmax": 2,
+        "tmax": 1,
         "am": {
           "sky": "맑음",
           "rain": null,
@@ -2252,9 +2243,8 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 9.5,
+        "windMax": 8.7,
         "flags": [
-          "wind",
           "ice"
         ]
       }
@@ -2274,8 +2264,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 2.2,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -2293,7 +2283,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 7.1,
+        "windMax": 6.9,
         "flags": [
           "ice"
         ]
@@ -2313,7 +2303,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.0,
+        "windMax": 5.9,
         "flags": [
           "ice"
         ]
@@ -2333,7 +2323,7 @@
           "pop": 0
         },
         "popMax": 20,
-        "windMax": 5.0,
+        "windMax": 4.9,
         "flags": [
           "ice",
           "snow"
@@ -2344,7 +2334,7 @@
       {
         "date": "2026-12-24",
         "tmin": 2,
-        "tmax": 6,
+        "tmax": 5,
         "am": {
           "sky": null,
           "rain": null,
@@ -2355,8 +2345,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 30,
-        "windMax": 2.1,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -2374,7 +2364,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 13.2,
+        "windMax": 13.1,
         "flags": [
           "rain",
           "wind",
@@ -2397,7 +2387,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 9.8,
+        "windMax": 9.7,
         "flags": [
           "rain",
           "wind",
@@ -2433,7 +2423,7 @@
       {
         "date": "2026-12-24",
         "tmin": 1,
-        "tmax": 4,
+        "tmax": 2,
         "am": {
           "sky": null,
           "rain": null,
@@ -2444,8 +2434,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.8,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -2463,7 +2453,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 7.4,
+        "windMax": 7.3,
         "flags": [
           "rain"
         ]
@@ -2483,7 +2473,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.7,
+        "windMax": 6.5,
         "flags": [
           "ice"
         ]
@@ -2503,7 +2493,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.9,
+        "windMax": 4.8,
         "flags": [
           "ice",
           "snow"
@@ -2525,11 +2515,9 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 60,
-        "windMax": 2.3,
-        "flags": [
-          "rain"
-        ]
+        "popMax": 0,
+        "windMax": 0.0,
+        "flags": []
       },
       {
         "date": "2026-12-25",
@@ -2546,7 +2534,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 7.0,
+        "windMax": 6.9,
         "flags": [
           "rain"
         ]
@@ -2566,7 +2554,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 8.4,
+        "windMax": 8.3,
         "flags": [
           "ice"
         ]
@@ -2586,7 +2574,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.0,
+        "windMax": 4.9,
         "flags": [
           "ice"
         ]
@@ -2607,8 +2595,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 30,
-        "windMax": 1.2,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -2626,7 +2614,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 11.2,
+        "windMax": 11.1,
         "flags": [
           "wind",
           "ice"
@@ -2647,9 +2635,8 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 9.0,
+        "windMax": 8.9,
         "flags": [
-          "wind",
           "ice"
         ]
       },
@@ -2668,7 +2655,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 9.3,
+        "windMax": 9.1,
         "flags": [
           "rain",
           "wind",
@@ -2681,7 +2668,7 @@
       {
         "date": "2026-12-24",
         "tmin": 6,
-        "tmax": 7,
+        "tmax": 6,
         "am": {
           "sky": null,
           "rain": null,
@@ -2692,8 +2679,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 2.5,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -2711,7 +2698,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 11.9,
+        "windMax": 11.7,
         "flags": [
           "rain",
           "wind",
@@ -2733,7 +2720,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 10.1,
+        "windMax": 10.0,
         "flags": [
           "rain",
           "wind",
@@ -2756,7 +2743,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 7.6,
+        "windMax": 7.5,
         "flags": [
           "ice",
           "snow"
@@ -2767,7 +2754,7 @@
       {
         "date": "2026-12-24",
         "tmin": 1,
-        "tmax": 3,
+        "tmax": 1,
         "am": {
           "sky": null,
           "rain": null,
@@ -2778,8 +2765,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 0.6,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -2797,7 +2784,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 6.8,
+        "windMax": 6.7,
         "flags": [
           "ice"
         ]
@@ -2817,7 +2804,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.0,
+        "windMax": 4.9,
         "flags": [
           "ice"
         ]
@@ -2837,7 +2824,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 4.1,
+        "windMax": 4.0,
         "flags": [
           "ice"
         ]
@@ -2847,7 +2834,7 @@
       {
         "date": "2026-12-24",
         "tmin": 2,
-        "tmax": 3,
+        "tmax": 2,
         "am": {
           "sky": null,
           "rain": null,
@@ -2858,8 +2845,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 30,
-        "windMax": 1.0,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -2877,7 +2864,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 5.9,
+        "windMax": 5.8,
         "flags": [
           "ice"
         ]
@@ -2897,7 +2884,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.6,
+        "windMax": 4.5,
         "flags": [
           "ice"
         ]
@@ -2917,7 +2904,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 3.9,
+        "windMax": 3.8,
         "flags": [
           "rain",
           "ice",
@@ -2929,7 +2916,7 @@
       {
         "date": "2026-12-24",
         "tmin": 8,
-        "tmax": 9,
+        "tmax": 8,
         "am": {
           "sky": null,
           "rain": null,
@@ -2940,11 +2927,9 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 60,
-        "windMax": 2.8,
-        "flags": [
-          "rain"
-        ]
+        "popMax": 0,
+        "windMax": 0.0,
+        "flags": []
       },
       {
         "date": "2026-12-25",
@@ -2961,7 +2946,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 9.1,
+        "windMax": 9.0,
         "flags": [
           "rain",
           "wind"
@@ -2982,7 +2967,7 @@
           "pop": 0
         },
         "popMax": 60,
-        "windMax": 9.6,
+        "windMax": 9.5,
         "flags": [
           "rain",
           "wind",
@@ -3005,7 +2990,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 5.5,
+        "windMax": 5.4,
         "flags": [
           "ice",
           "snow"
@@ -3016,7 +3001,7 @@
       {
         "date": "2026-12-24",
         "tmin": 6,
-        "tmax": 7,
+        "tmax": 6,
         "am": {
           "sky": null,
           "rain": null,
@@ -3027,8 +3012,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.4,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -3046,7 +3031,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 6.0,
+        "windMax": 5.9,
         "flags": [
           "rain"
         ]
@@ -3066,7 +3051,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.4,
+        "windMax": 6.3,
         "flags": [
           "ice"
         ]
@@ -3086,7 +3071,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 3.7,
+        "windMax": 3.6,
         "flags": [
           "ice"
         ]
@@ -3096,7 +3081,7 @@
       {
         "date": "2026-12-24",
         "tmin": 8,
-        "tmax": 10,
+        "tmax": 9,
         "am": {
           "sky": null,
           "rain": null,
@@ -3107,8 +3092,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 2.2,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -3126,7 +3111,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 7.3,
+        "windMax": 7.2,
         "flags": [
           "rain"
         ]
@@ -3146,7 +3131,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.0,
+        "windMax": 6.9,
         "flags": [
           "ice"
         ]
@@ -3166,7 +3151,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.8,
+        "windMax": 5.7,
         "flags": [
           "ice"
         ]
@@ -3176,7 +3161,7 @@
       {
         "date": "2026-12-24",
         "tmin": 5,
-        "tmax": 7,
+        "tmax": 6,
         "am": {
           "sky": null,
           "rain": null,
@@ -3187,8 +3172,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.0,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -3206,7 +3191,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.1,
+        "windMax": 7.0,
         "flags": [
           "rain",
           "snow"
@@ -3227,7 +3212,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.9,
+        "windMax": 4.8,
         "flags": [
           "ice"
         ]
@@ -3247,7 +3232,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 5.1,
+        "windMax": 5.0,
         "flags": [
           "rain",
           "ice",
@@ -3259,7 +3244,7 @@
       {
         "date": "2026-12-24",
         "tmin": 3,
-        "tmax": 4,
+        "tmax": 3,
         "am": {
           "sky": null,
           "rain": null,
@@ -3270,8 +3255,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 0.7,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -3289,7 +3274,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 5.5,
+        "windMax": 5.4,
         "flags": [
           "ice"
         ]
@@ -3309,7 +3294,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.6,
+        "windMax": 4.5,
         "flags": [
           "ice"
         ]
@@ -3329,7 +3314,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 4.2,
+        "windMax": 4.0,
         "flags": [
           "rain",
           "ice",
@@ -3352,8 +3337,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 0.7,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -3371,7 +3356,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 5.5,
+        "windMax": 5.4,
         "flags": [
           "ice"
         ]
@@ -3391,7 +3376,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.6,
+        "windMax": 4.5,
         "flags": [
           "ice"
         ]
@@ -3411,7 +3396,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 4.0,
+        "windMax": 3.9,
         "flags": [
           "rain",
           "ice",
@@ -3423,7 +3408,7 @@
       {
         "date": "2026-12-24",
         "tmin": 7,
-        "tmax": 10,
+        "tmax": 8,
         "am": {
           "sky": null,
           "rain": null,
@@ -3434,8 +3419,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.8,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -3453,7 +3438,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 7.3,
+        "windMax": 7.2,
         "flags": [
           "rain"
         ]
@@ -3473,7 +3458,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.6,
+        "windMax": 6.5,
         "flags": [
           "ice"
         ]
@@ -3493,7 +3478,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 5.8,
+        "windMax": 5.7,
         "flags": [
           "ice"
         ]
@@ -3503,7 +3488,7 @@
       {
         "date": "2026-12-24",
         "tmin": -1,
-        "tmax": 2,
+        "tmax": 0,
         "am": {
           "sky": null,
           "rain": null,
@@ -3514,8 +3499,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 30,
-        "windMax": 1.1,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": [
           "ice"
         ]
@@ -3535,7 +3520,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 5.8,
+        "windMax": 5.7,
         "flags": [
           "ice"
         ]
@@ -3555,7 +3540,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.7,
+        "windMax": 4.6,
         "flags": [
           "ice"
         ]
@@ -3575,7 +3560,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 4.5,
+        "windMax": 4.4,
         "flags": [
           "rain",
           "ice",
@@ -3587,7 +3572,7 @@
       {
         "date": "2026-12-24",
         "tmin": -1,
-        "tmax": 2,
+        "tmax": 1,
         "am": {
           "sky": null,
           "rain": null,
@@ -3598,8 +3583,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 30,
-        "windMax": 0.5,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": [
           "ice"
         ]
@@ -3619,7 +3604,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 7.2,
+        "windMax": 7.1,
         "flags": [
           "ice"
         ]
@@ -3639,7 +3624,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.6,
+        "windMax": 5.5,
         "flags": [
           "ice"
         ]
@@ -3659,7 +3644,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 5.8,
+        "windMax": 5.7,
         "flags": [
           "rain",
           "ice",
@@ -3671,7 +3656,7 @@
       {
         "date": "2026-12-24",
         "tmin": 1,
-        "tmax": 3,
+        "tmax": 2,
         "am": {
           "sky": null,
           "rain": null,
@@ -3682,8 +3667,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 30,
-        "windMax": 1.0,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -3701,7 +3686,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 5.7,
+        "windMax": 5.6,
         "flags": [
           "ice"
         ]
@@ -3721,7 +3706,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.7,
+        "windMax": 4.6,
         "flags": [
           "ice"
         ]
@@ -3741,7 +3726,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 4.3,
+        "windMax": 4.2,
         "flags": [
           "rain",
           "ice",
@@ -3764,11 +3749,9 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 60,
-        "windMax": 3.6,
-        "flags": [
-          "rain"
-        ]
+        "popMax": 0,
+        "windMax": 0.0,
+        "flags": []
       },
       {
         "date": "2026-12-25",
@@ -3785,7 +3768,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 10.0,
+        "windMax": 9.9,
         "flags": [
           "rain",
           "wind"
@@ -3806,7 +3789,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 9.7,
+        "windMax": 9.6,
         "flags": [
           "wind",
           "ice"
@@ -3827,7 +3810,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.1,
+        "windMax": 7.0,
         "flags": [
           "ice"
         ]
@@ -3848,8 +3831,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 2.5,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -3867,7 +3850,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 7.4,
+        "windMax": 7.3,
         "flags": [
           "rain",
           "ice",
@@ -3889,7 +3872,7 @@
           "pop": 0
         },
         "popMax": 30,
-        "windMax": 7.1,
+        "windMax": 7.0,
         "flags": [
           "ice"
         ]
@@ -3909,7 +3892,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 5.6,
+        "windMax": 5.5,
         "flags": [
           "rain",
           "ice",
@@ -3920,7 +3903,7 @@
     "miryang-eoreumgol-unmunsan": [
       {
         "date": "2026-12-24",
-        "tmin": 2,
+        "tmin": 3,
         "tmax": 4,
         "am": {
           "sky": null,
@@ -3932,8 +3915,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 2.5,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -3951,7 +3934,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 6.9,
+        "windMax": 6.8,
         "flags": [
           "rain",
           "ice",
@@ -3973,7 +3956,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 8.4,
+        "windMax": 8.3,
         "flags": [
           "ice"
         ]
@@ -3993,7 +3976,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.0,
+        "windMax": 4.9,
         "flags": [
           "ice"
         ]
@@ -4003,7 +3986,7 @@
       {
         "date": "2026-12-24",
         "tmin": 7,
-        "tmax": 9,
+        "tmax": 8,
         "am": {
           "sky": null,
           "rain": null,
@@ -4014,8 +3997,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.5,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -4033,7 +4016,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 6.2,
+        "windMax": 6.1,
         "flags": [
           "rain"
         ]
@@ -4053,7 +4036,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.7,
+        "windMax": 7.6,
         "flags": [
           "ice"
         ]
@@ -4073,7 +4056,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 3.6,
+        "windMax": 3.5,
         "flags": [
           "ice"
         ]
@@ -4094,8 +4077,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.6,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -4113,7 +4096,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.2,
+        "windMax": 7.1,
         "flags": [
           "rain",
           "ice",
@@ -4135,7 +4118,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.1,
+        "windMax": 6.0,
         "flags": [
           "ice"
         ]
@@ -4155,7 +4138,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 5.4,
+        "windMax": 5.3,
         "flags": [
           "rain",
           "ice",
@@ -4167,7 +4150,7 @@
       {
         "date": "2026-12-24",
         "tmin": 8,
-        "tmax": 9,
+        "tmax": 8,
         "am": {
           "sky": null,
           "rain": null,
@@ -4178,11 +4161,9 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 60,
-        "windMax": 2.0,
-        "flags": [
-          "rain"
-        ]
+        "popMax": 0,
+        "windMax": 0.0,
+        "flags": []
       },
       {
         "date": "2026-12-25",
@@ -4199,7 +4180,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 10.4,
+        "windMax": 10.3,
         "flags": [
           "wind",
           "snow"
@@ -4220,7 +4201,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 9.7,
+        "windMax": 9.6,
         "flags": [
           "rain",
           "wind",
@@ -4243,7 +4224,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 6.3,
+        "windMax": 6.2,
         "flags": [
           "rain",
           "ice",
@@ -4255,7 +4236,7 @@
       {
         "date": "2026-12-24",
         "tmin": 6,
-        "tmax": 8,
+        "tmax": 7,
         "am": {
           "sky": null,
           "rain": null,
@@ -4266,8 +4247,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.8,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -4285,7 +4266,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 8.1,
+        "windMax": 7.9,
         "flags": [
           "rain"
         ]
@@ -4305,7 +4286,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.6,
+        "windMax": 7.5,
         "flags": [
           "ice"
         ]
@@ -4325,7 +4306,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 5.6,
+        "windMax": 5.5,
         "flags": [
           "rain",
           "ice",
@@ -4337,7 +4318,7 @@
       {
         "date": "2026-12-24",
         "tmin": 6,
-        "tmax": 9,
+        "tmax": 8,
         "am": {
           "sky": null,
           "rain": null,
@@ -4348,8 +4329,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.5,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -4367,7 +4348,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.6,
+        "windMax": 7.4,
         "flags": [
           "rain",
           "snow"
@@ -4388,7 +4369,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 6.3,
+        "windMax": 6.2,
         "flags": [
           "ice"
         ]
@@ -4408,7 +4389,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 4.6,
+        "windMax": 4.5,
         "flags": [
           "rain",
           "ice",
@@ -4420,7 +4401,7 @@
       {
         "date": "2026-12-24",
         "tmin": 7,
-        "tmax": 10,
+        "tmax": 9,
         "am": {
           "sky": null,
           "rain": null,
@@ -4431,11 +4412,9 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 60,
-        "windMax": 2.1,
-        "flags": [
-          "rain"
-        ]
+        "popMax": 0,
+        "windMax": 0.0,
+        "flags": []
       },
       {
         "date": "2026-12-25",
@@ -4452,7 +4431,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 7.8,
+        "windMax": 7.7,
         "flags": [
           "rain"
         ]
@@ -4472,7 +4451,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 8.0,
+        "windMax": 7.9,
         "flags": [
           "ice"
         ]
@@ -4492,7 +4471,7 @@
           "pop": 20
         },
         "popMax": 20,
-        "windMax": 5.1,
+        "windMax": 5.0,
         "flags": [
           "ice"
         ]
@@ -4513,8 +4492,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 4.1,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -4532,7 +4511,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 8.1,
+        "windMax": 8.0,
         "flags": [
           "rain"
         ]
@@ -4552,7 +4531,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 8.7,
+        "windMax": 8.6,
         "flags": [
           "ice"
         ]
@@ -4572,7 +4551,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.1,
+        "windMax": 7.0,
         "flags": [
           "ice"
         ]
@@ -4582,7 +4561,7 @@
       {
         "date": "2026-12-24",
         "tmin": -1,
-        "tmax": 2,
+        "tmax": 1,
         "am": {
           "sky": null,
           "rain": null,
@@ -4593,8 +4572,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 30,
-        "windMax": 0.8,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": [
           "ice"
         ]
@@ -4614,7 +4593,7 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 6.1,
+        "windMax": 6.0,
         "flags": [
           "ice"
         ]
@@ -4634,7 +4613,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.0,
+        "windMax": 4.9,
         "flags": [
           "ice"
         ]
@@ -4654,7 +4633,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 4.5,
+        "windMax": 4.4,
         "flags": [
           "rain",
           "ice",
@@ -4666,7 +4645,7 @@
       {
         "date": "2026-12-24",
         "tmin": 1,
-        "tmax": 3,
+        "tmax": 2,
         "am": {
           "sky": null,
           "rain": null,
@@ -4677,8 +4656,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 30,
-        "windMax": 0.8,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -4696,9 +4675,8 @@
           "pop": 20
         },
         "popMax": 30,
-        "windMax": 9.1,
+        "windMax": 8.9,
         "flags": [
-          "wind",
           "ice"
         ]
       },
@@ -4717,7 +4695,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.4,
+        "windMax": 7.2,
         "flags": [
           "ice"
         ]
@@ -4737,7 +4715,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.3,
+        "windMax": 7.2,
         "flags": [
           "rain",
           "ice",
@@ -4749,7 +4727,7 @@
       {
         "date": "2026-12-24",
         "tmin": 5,
-        "tmax": 8,
+        "tmax": 7,
         "am": {
           "sky": null,
           "rain": null,
@@ -4760,8 +4738,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.1,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -4779,7 +4757,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 7.3,
+        "windMax": 7.2,
         "flags": [
           "rain",
           "snow"
@@ -4800,7 +4778,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 5.1,
+        "windMax": 4.9,
         "flags": [
           "rain",
           "ice",
@@ -4822,7 +4800,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 5.1,
+        "windMax": 5.0,
         "flags": [
           "rain",
           "ice",
@@ -4834,7 +4812,7 @@
       {
         "date": "2026-12-24",
         "tmin": 7,
-        "tmax": 8,
+        "tmax": 7,
         "am": {
           "sky": null,
           "rain": null,
@@ -4845,8 +4823,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.2,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -4864,7 +4842,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 5.7,
+        "windMax": 5.6,
         "flags": [
           "rain"
         ]
@@ -4884,7 +4862,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.1,
+        "windMax": 7.0,
         "flags": [
           "ice"
         ]
@@ -4904,7 +4882,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 3.5,
+        "windMax": 3.4,
         "flags": [
           "ice"
         ]
@@ -4925,8 +4903,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 3.3,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -4944,7 +4922,7 @@
           "pop": 30
         },
         "popMax": 60,
-        "windMax": 6.8,
+        "windMax": 6.7,
         "flags": [
           "rain"
         ]
@@ -4964,7 +4942,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 9.3,
+        "windMax": 9.1,
         "flags": [
           "wind",
           "ice"
@@ -4985,7 +4963,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 5.2,
+        "windMax": 5.1,
         "flags": [
           "ice"
         ]
@@ -4995,7 +4973,7 @@
       {
         "date": "2026-12-24",
         "tmin": 6,
-        "tmax": 7,
+        "tmax": 6,
         "am": {
           "sky": null,
           "rain": null,
@@ -5006,8 +4984,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 30,
-        "windMax": 2.5,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -5025,7 +5003,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 15.3,
+        "windMax": 15.2,
         "flags": [
           "rain",
           "wind",
@@ -5047,7 +5025,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 11.4,
+        "windMax": 11.3,
         "flags": [
           "rain",
           "wind",
@@ -5070,7 +5048,7 @@
           "pop": 60
         },
         "popMax": 60,
-        "windMax": 10.1,
+        "windMax": 10.0,
         "flags": [
           "rain",
           "wind",
@@ -5083,7 +5061,7 @@
       {
         "date": "2026-12-24",
         "tmin": 1,
-        "tmax": 3,
+        "tmax": 1,
         "am": {
           "sky": null,
           "rain": null,
@@ -5094,8 +5072,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 0.5,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -5113,7 +5091,7 @@
           "pop": 0
         },
         "popMax": 30,
-        "windMax": 5.9,
+        "windMax": 5.8,
         "flags": [
           "ice"
         ]
@@ -5133,7 +5111,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.3,
+        "windMax": 4.2,
         "flags": [
           "ice"
         ]
@@ -5153,7 +5131,7 @@
           "pop": 20
         },
         "popMax": 60,
-        "windMax": 4.3,
+        "windMax": 4.2,
         "flags": [
           "rain",
           "ice",
@@ -5176,8 +5154,8 @@
           "rain": null,
           "pop": 0
         },
-        "popMax": 20,
-        "windMax": 1.8,
+        "popMax": 0,
+        "windMax": 0.0,
         "flags": []
       },
       {
@@ -5195,7 +5173,7 @@
           "pop": 30
         },
         "popMax": 30,
-        "windMax": 7.5,
+        "windMax": 7.4,
         "flags": [
           "ice"
         ]
@@ -5215,7 +5193,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 7.2,
+        "windMax": 7.1,
         "flags": [
           "ice"
         ]
@@ -5235,7 +5213,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.9,
+        "windMax": 4.8,
         "flags": [
           "ice",
           "snow"
