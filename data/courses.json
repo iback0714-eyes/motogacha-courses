@@ -1,7 +1,7 @@
 {
   "attribution": "© OpenStreetMap contributors",
   "version": "2026-12-22",
-  "generatedAt": "2026-12-24T22:02:56+09:00",
+  "generatedAt": "2026-12-24T22:35:02+09:00",
   "courses": [
     {
       "id": "yesan-yedangho-deoksan",
@@ -5748,10 +5748,10 @@
         }
       ],
       "exit": {
-        "name": "내촌IC",
-        "lat": 37.7735059448749,
-        "lon": 127.232269493072,
-        "coordSource": "unmatched"
+        "name": "내촌면사무소",
+        "lat": 37.7862115,
+        "lon": 127.2286302,
+        "coordSource": "osm-manual"
       },
       "foodZone": {
         "lat": 38.02384953981934,
@@ -5759,8 +5759,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 37.7735059448749,
-        "lon": 127.232269493072,
+        "lat": 37.7862115,
+        "lon": 127.2286302,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -8397,9 +8397,9 @@
       "intro": "출렁다리·울렁다리를 걸으며 섬강 절벽을 보는 목적지형 코스. 동절기 매표 15:30 마감, 월요일 휴장",
       "entry": {
         "name": "소금산 그랜드밸리 매표소",
-        "lat": 37.3628110518622,
-        "lon": 127.835024566207,
-        "coordSource": "unmatched"
+        "lat": 37.3627468,
+        "lon": 127.8348827,
+        "coordSource": "osm-manual"
       },
       "waypoints": [],
       "exit": {
