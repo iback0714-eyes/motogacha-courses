@@ -1,7 +1,7 @@
 {
   "attribution": "© OpenStreetMap contributors",
   "version": "2026-12-22",
-  "generatedAt": "2026-12-24T21:07:40+09:00",
+  "generatedAt": "2026-12-24T22:02:56+09:00",
   "courses": [
     {
       "id": "yesan-yedangho-deoksan",
@@ -127,9 +127,9 @@
       "intro": "물치항에서 동해안을 따라 하조대·죽도해변을 거쳐 남애항까지 내려가는 양양 해안도로 코스",
       "entry": {
         "name": "물치항",
-        "lat": 38.155694421343,
-        "lon": 128.609994414636,
-        "coordSource": "unmatched"
+        "lat": 38.15635,
+        "lon": 128.60937,
+        "coordSource": "osm-manual"
       },
       "waypoints": [
         {
@@ -404,9 +404,9 @@
         },
         {
           "name": "순천 낙안읍성",
-          "lat": 34.9064012562992,
-          "lon": 127.341822215838,
-          "coordSource": "unmatched"
+          "lat": 34.9067905,
+          "lon": 127.3397515,
+          "coordSource": "osm-manual"
         }
       ],
       "exit": {
@@ -554,9 +554,9 @@
       ],
       "exit": {
         "name": "산방산 공영주차장",
-        "lat": 33.2359325711987,
-        "lon": 126.311908616308,
-        "coordSource": "unmatched"
+        "lat": 33.2359619,
+        "lon": 126.3119036,
+        "coordSource": "osm-manual"
       },
       "foodZone": {
         "lat": 33.26927517571342,
@@ -564,8 +564,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 33.2359325711987,
-        "lon": 126.311908616308,
+        "lat": 33.2359619,
+        "lon": 126.3119036,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -950,9 +950,9 @@
       ],
       "exit": {
         "name": "수승대관광지",
-        "lat": 35.7567014253089,
-        "lon": 127.832920178243,
-        "coordSource": "unmatched"
+        "lat": 35.7597812,
+        "lon": 127.8344671,
+        "coordSource": "osm-manual"
       },
       "foodZone": {
         "lat": 35.396503619794615,
@@ -960,8 +960,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 35.7567014253089,
-        "lon": 127.832920178243,
+        "lat": 35.7597812,
+        "lon": 127.8344671,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -1047,9 +1047,9 @@
       "waypoints": [
         {
           "name": "경주문무대왕릉",
-          "lat": 35.7382127818317,
-          "lon": 129.486757629648,
-          "coordSource": "unmatched"
+          "lat": 35.7381286,
+          "lon": 129.4868756,
+          "coordSource": "osm-manual"
         },
         {
           "name": "감포항",
@@ -1494,9 +1494,9 @@
       ],
       "exit": {
         "name": "새롬동행정복지센터",
-        "lat": 36.4852295279661,
-        "lon": 127.251875612654,
-        "coordSource": "unmatched"
+        "lat": 36.4852007,
+        "lon": 127.2518549,
+        "coordSource": "osm-manual"
       },
       "foodZone": {
         "lat": 36.5365739589906,
@@ -1504,8 +1504,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 36.4852295279661,
-        "lon": 127.251875612654,
+        "lat": 36.4852007,
+        "lon": 127.2518549,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -1947,9 +1947,9 @@
       "intro": "청풍문화유산단지에서 청풍호반로를 따라 호수를 돌고 옥순봉 출렁다리까지 이어지는, 라이더들이 '환상 코스'라 부르는 호반 와인딩",
       "entry": {
         "name": "청풍문화유산단지",
-        "lat": 37.0040483199984,
-        "lon": 128.173382821203,
-        "coordSource": "unmatched"
+        "lat": 37.0030997,
+        "lon": 128.1725002,
+        "coordSource": "osm-manual"
       },
       "waypoints": [
         {
@@ -1960,9 +1960,9 @@
         },
         {
           "name": "수산면행정복지센터",
-          "lat": 36.9338293053569,
-          "lon": 128.180761391014,
-          "coordSource": "unmatched"
+          "lat": 36.9338245,
+          "lon": 128.1810338,
+          "coordSource": "osm-manual"
         }
       ],
       "exit": {
@@ -3675,9 +3675,9 @@
       "intro": "도담삼봉에서 남한강을 따라 보발재 고개를 넘고 사인암을 지나 단양 구경시장으로 돌아오는 코스",
       "entry": {
         "name": "도담삼봉관광지",
-        "lat": 37.0007754907222,
-        "lon": 128.341834415837,
-        "coordSource": "unmatched"
+        "lat": 37.0001167,
+        "lon": 128.3438889,
+        "coordSource": "osm-manual"
       },
       "waypoints": [
         {
@@ -4900,9 +4900,9 @@
         },
         {
           "name": "도남관광단지",
-          "lat": 34.8255865841725,
-          "lon": 128.43347511473,
-          "coordSource": "unmatched"
+          "lat": 34.8280983,
+          "lon": 128.4342487,
+          "coordSource": "osm-manual"
         }
       ],
       "exit": {
@@ -5039,9 +5039,9 @@
       ],
       "exit": {
         "name": "팔덕면행정복지센터",
-        "lat": 35.3915640217898,
-        "lon": 127.097150858406,
-        "coordSource": "unmatched"
+        "lat": 35.391596,
+        "lon": 127.0971204,
+        "coordSource": "osm-manual"
       },
       "foodZone": {
         "lat": 35.4148396711253,
@@ -5049,8 +5049,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 35.3915640217898,
-        "lon": 127.097150858406,
+        "lat": 35.391596,
+        "lon": 127.0971204,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -5548,16 +5548,16 @@
       "intro": "비토섬 굴구이로 점심을 먹고 삼천포대교를 건너 왕복하는 남해안 다리 코스",
       "entry": {
         "name": "서포면행정복지센터",
-        "lat": 35.006055289564,
-        "lon": 127.978049106876,
-        "coordSource": "unmatched"
+        "lat": 35.0060703,
+        "lon": 127.9780575,
+        "coordSource": "osm-manual"
       },
       "waypoints": [
         {
           "name": "삼천포항 공영주차장",
-          "lat": 34.9267071591131,
-          "lon": 128.073350881331,
-          "coordSource": "unmatched"
+          "lat": 34.9266463,
+          "lon": 128.0733166,
+          "coordSource": "osm-manual"
         },
         {
           "name": "비토섬",
@@ -5879,9 +5879,9 @@
       "waypoints": [
         {
           "name": "임진각 평화누리 야외공연장",
-          "lat": 37.8919695522211,
-          "lon": 126.74345377566,
-          "coordSource": "unmatched"
+          "lat": 37.8915571,
+          "lon": 126.7415521,
+          "coordSource": "osm-manual"
         }
       ],
       "exit": {
@@ -6348,9 +6348,9 @@
       ],
       "exit": {
         "name": "덕유산국립공원 탐방안내소",
-        "lat": 35.8896885866717,
-        "lon": 127.778148387599,
-        "coordSource": "unmatched"
+        "lat": 35.8897973,
+        "lon": 127.7781284,
+        "coordSource": "osm-manual"
       },
       "foodZone": {
         "lat": 35.898653682300825,
@@ -6358,8 +6358,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 35.8896885866717,
-        "lon": 127.778148387599,
+        "lat": 35.8897973,
+        "lon": 127.7781284,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -6449,9 +6449,9 @@
       "intro": "밀양 얼음골 계곡을 따라 운문산 방면 고갯길을 오르내리는 영남알프스 입문 코스",
       "entry": {
         "name": "산내면행정복지센터",
-        "lat": 35.5842359342542,
-        "lon": 128.880847336367,
-        "coordSource": "unmatched"
+        "lat": 35.5842407,
+        "lon": 128.8808553,
+        "coordSource": "osm-manual"
       },
       "waypoints": [
         {
@@ -6605,9 +6605,9 @@
         },
         {
           "name": "웅천동행정복지센터",
-          "lat": 35.1113018146504,
-          "lon": 128.749593658138,
-          "coordSource": "unmatched"
+          "lat": 35.1113198,
+          "lon": 128.7496407,
+          "coordSource": "osm-manual"
         }
       ],
       "exit": {
@@ -7232,9 +7232,9 @@
         },
         {
           "name": "고흥 우주발사전망대",
-          "lat": 34.5850330331251,
-          "lon": 127.492302665379,
-          "coordSource": "unmatched"
+          "lat": 34.5850117,
+          "lon": 127.4922891,
+          "coordSource": "osm-manual"
         }
       ],
       "exit": {
@@ -7790,9 +7790,9 @@
       ],
       "exit": {
         "name": "용치삼거리",
-        "lat": 35.4321935510977,
-        "lon": 126.997334965415,
-        "coordSource": "unmatched"
+        "lat": 35.42975,
+        "lon": 127.00196,
+        "coordSource": "osm-manual"
       },
       "foodZone": {
         "lat": 35.3059808041748,
@@ -7800,8 +7800,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 35.4321935510977,
-        "lon": 126.997334965415,
+        "lat": 35.42975,
+        "lon": 127.00196,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -8100,9 +8100,9 @@
       "intro": "송정해수욕장에서 기장 해맞이로를 따라 웨이브온까지, 부산 동부 해안을 달리는 코스",
       "entry": {
         "name": "송정역 동해선",
-        "lat": 35.1875941499362,
-        "lon": 129.202458012372,
-        "coordSource": "unmatched"
+        "lat": 35.1877161,
+        "lon": 129.2020607,
+        "coordSource": "osm-manual"
       },
       "waypoints": [
         {
@@ -8516,9 +8516,9 @@
       "intro": "영강을 따라 달리다 주암정을 지나 무운고개를 넘어 쌍룡계곡에서 끝나는 약 31km 강변·계곡 코스",
       "entry": {
         "name": "문경읍행정복지센터",
-        "lat": 36.7373008218607,
-        "lon": 128.106802247207,
-        "coordSource": "unmatched"
+        "lat": 36.7373158,
+        "lon": 128.1070695,
+        "coordSource": "osm-manual"
       },
       "waypoints": [
         {
