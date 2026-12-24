@@ -4,6 +4,8 @@ reports/*.md 의 앱용 JSON 블록 + data/base-courses.json 을 합쳐 data/cou
 - 코스 지점(start·waypoints·end) 좌표는 data/osm-geocode-cache.json(OpenStreetMap Nominatim 결과 캐시)을 먼저 조회한다.
   캐시에 없는 새 지점만 리포트 주소의 시·군·구·시·도 이름과 지점 이름으로 Nominatim에 묻는다(카카오 좌표는 입력으로 쓰지 않음).
   찾으면 coordSource "osm", 못 찾거나 보류(hold)된 지점은 기존 data/courses.json 좌표를 유지하고 coordSource "unmatched".
+- 리포트 start·waypoints·end 에 lat·lon(OSM 지도에서 확인한 값)이 직접 적혀 있으면 Nominatim 호출·캐시 조회를 건너뛰고
+  그 좌표를 쓰며 coordSource "osm-manual"로 기록한다(카카오 좌표는 적지 않는다).
 - 장소(foods·cafes·lodgings)는 카카오 로컬 키워드 검색 결과의 ID·좌표를 쓴다.
   url·placeUrl은 https://place.map.kakao.com/{id}, kakaoPlaceId(문자열)를 함께 넣는다(ID가 없는 곳은 모두 null).
 - 출발·도착 좌표를 못 찾은 코스는 넣지 않고 로그에 남김.
@@ -547,6 +549,12 @@ def convert(c: dict, report_date: str, cache: dict, holds: set, prev: dict | Non
 
     def point(p: dict, label: str, kind: str, idx: int) -> dict | None:
         name = p.get("name") or ""
+        m_lat, m_lon = p.get("lat"), p.get("lon")
+        if (isinstance(m_lat, (int, float)) and not isinstance(m_lat, bool)
+                and isinstance(m_lon, (int, float)) and not isinstance(m_lon, bool)
+                and -90 <= m_lat <= 90 and -180 <= m_lon <= 180):
+            log(f"  · '{title}' {label} '{name}': 리포트 수동 좌표(OSM 확인) 사용 (coordSource osm-manual)")
+            return {"name": name, "lat": float(m_lat), "lon": float(m_lon), "coordSource": "osm-manual"}
         if (cid, kind, name) in holds:
             fb = prev_point(p, kind, idx)
             if fb:

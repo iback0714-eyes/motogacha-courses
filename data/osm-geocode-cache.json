@@ -1,10 +1,10 @@
 {
  "meta": {
   "createdAt": "2026-12-24T19:55:38+09:00",
-  "lastRequestAt": 1798111447.1456547,
-  "requests": 560,
-  "heldOver1Km": 7,
-  "heldOther": 1
+  "lastRequestAt": 1798113413.510653,
+  "requests": 586,
+  "heldOver1Km": 0,
+  "heldOther": 0
  },
  "queries": {
   "예당호 출렁다리, 예산군": {
@@ -995,9 +995,7 @@
      "127.2684098",
      "127.2814093"
     ]
-   },
-   "hold_over_1km": true,
-   "holdReason": "distance_over_1km"
+   }
   },
   "금강보행교, 세종특별자치시": {
    "ts": "2026-12-24T19:57:53+09:00",
@@ -1272,9 +1270,7 @@
      "126.9220329",
      "126.9221329"
     ]
-   },
-   "hold_over_1km": true,
-   "holdReason": "distance_over_1km"
+   }
   },
   "섭지코지 올인휴게소, 서귀포시": {
    "ts": "2026-12-24T19:58:33+09:00",
@@ -1859,9 +1855,7 @@
      "126.3320616",
      "126.3363588"
     ]
-   },
-   "hold_over_1km": true,
-   "holdReason": "distance_over_1km"
+   }
   },
   "안면암, 태안군": {
    "ts": "2026-12-24T19:59:53+09:00",
@@ -2126,8 +2120,7 @@
      "128.4954250",
      "128.4955250"
     ]
-   },
-   "hold": "osm_off_road_parking_not_found"
+   }
   },
   "한담해변, 제주시": {
    "ts": "2026-12-24T20:01:44+09:00",
@@ -4057,9 +4050,7 @@
      "127.3700597",
      "127.3701597"
     ]
-   },
-   "hold_over_1km": true,
-   "holdReason": "distance_over_1km"
+   }
   },
   "서종면사무소, 양평군": {
    "ts": "2026-12-24T20:06:06+09:00",
@@ -4324,9 +4315,7 @@
      "129.0402452",
      "129.0403452"
     ]
-   },
-   "hold_over_1km": true,
-   "holdReason": "distance_over_1km"
+   }
   },
   "국립운문산자연휴양림 주차장1, 청도군": {
    "ts": "2026-12-24T20:06:57+09:00",
@@ -5136,9 +5125,7 @@
      "126.3491843",
      "126.3560446"
     ]
-   },
-   "hold_over_1km": true,
-   "holdReason": "distance_over_1km"
+   }
   },
   "분오리돈대, 강화군": {
    "ts": "2026-12-24T20:09:08+09:00",
@@ -5568,9 +5555,7 @@
      "127.9653670",
      "127.9654670"
     ]
-   },
-   "hold_over_1km": true,
-   "holdReason": "distance_over_1km"
+   }
   },
   "별마로천문대 주차장, 영월군": {
    "ts": "2026-12-24T20:23:07+09:00",
@@ -5701,174 +5686,337 @@
    "ts": "2026-12-24T20:24:07+09:00",
    "ok": true,
    "result": null
+  },
+  "영월스포츠파크, 영월군": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월스포츠파크 실내체육관, 영월군": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월스포츠파크 실내체육관 주차장, 영월군": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월 실내체육관, 영월군": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월스포츠파크 주차장, 영월군": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월 스포츠파크, 영월군": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270366163,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 435230360,
+    "lat": "37.1759893",
+    "lon": "128.4619579",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.08003780193789575,
+    "addresstype": "park",
+    "name": "영월 스포츠파크",
+    "display_name": "영월 스포츠파크, 하송리, 영월읍, 영월군, 강원특별자치도, 26237, 대한민국",
+    "boundingbox": [
+     "37.1732125",
+     "37.1788701",
+     "128.4561884",
+     "128.4678896"
+    ]
+   }
+  },
+  "제방안길 100, 영월군": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270620319,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 252711061,
+    "lat": "37.1744749",
+    "lon": "128.4634799",
+    "category": "highway",
+    "type": "residential",
+    "place_rank": 26,
+    "importance": 0.05337113527122908,
+    "addresstype": "residential",
+    "name": "제방안길",
+    "display_name": "제방안길, 하송리, 영월읍, 영월군, 강원특별자치도, 26237, 대한민국",
+    "boundingbox": [
+     "37.1729274",
+     "37.1810930",
+     "128.4548495",
+     "128.4695300"
+    ]
+   }
+  },
+  "영월스포츠파크 실내체육관 주차장, 영월군 영월읍": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월스포츠파크 실내체육관 주차장, 강원특별자치도": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월스포츠파크 실내체육관 주차장": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월스포츠파크, 영월군 영월읍": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월스포츠파크, 강원특별자치도": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월스포츠파크": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월스포츠파크 실내체육관": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월스포츠파크 주차장": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월스포츠파크 실내체육관 주차장, 영월": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월 스포츠파크, 영월군 영월읍": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 271528803,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 435230360,
+    "lat": "37.1759893",
+    "lon": "128.4619579",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.08003780193789575,
+    "addresstype": "park",
+    "name": "영월 스포츠파크",
+    "display_name": "영월 스포츠파크, 하송리, 영월읍, 영월군, 강원특별자치도, 26237, 대한민국",
+    "boundingbox": [
+     "37.1732125",
+     "37.1788701",
+     "128.4561884",
+     "128.4678896"
+    ]
+   }
+  },
+  "영월 스포츠파크, 강원특별자치도": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270366163,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 435230360,
+    "lat": "37.1759893",
+    "lon": "128.4619579",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.08003780193789575,
+    "addresstype": "park",
+    "name": "영월 스포츠파크",
+    "display_name": "영월 스포츠파크, 하송리, 영월읍, 영월군, 강원특별자치도, 26237, 대한민국",
+    "boundingbox": [
+     "37.1732125",
+     "37.1788701",
+     "128.4561884",
+     "128.4678896"
+    ]
+   }
+  },
+  "영월 스포츠파크": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 271528803,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 435230360,
+    "lat": "37.1759893",
+    "lon": "128.4619579",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.08003780193789575,
+    "addresstype": "park",
+    "name": "영월 스포츠파크",
+    "display_name": "영월 스포츠파크, 하송리, 영월읍, 영월군, 강원특별자치도, 26237, 대한민국",
+    "boundingbox": [
+     "37.1732125",
+     "37.1788701",
+     "128.4561884",
+     "128.4678896"
+    ]
+   }
+  },
+  "영월 스포츠파크 실내체육관, 영월군": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월 스포츠파크 실내체육관 주차장, 영월군": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월 스포츠파크 실내체육관 주차장, 영월군 영월읍": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월 스포츠파크 주차장, 영월군": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "스포츠파크, 영월군": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270016882,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 435230360,
+    "lat": "37.1759893",
+    "lon": "128.4619579",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.08003780193789575,
+    "addresstype": "park",
+    "name": "영월 스포츠파크",
+    "display_name": "영월 스포츠파크, 하송리, 영월읍, 영월군, 강원특별자치도, 26237, 대한민국",
+    "boundingbox": [
+     "37.1732125",
+     "37.1788701",
+     "128.4561884",
+     "128.4678896"
+    ]
+   }
+  },
+  "실내체육관, 영월군": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "실내체육관 주차장, 영월군": {
+   "ts": "2026-12-24T20:56:53+09:00",
+   "ok": true,
+   "result": null
   }
  },
  "holds": {
-  "over_1km": [
+  "over_1km": [],
+  "other": [],
+  "updatedAt": "2026-12-24",
+  "releasedAt": "2026-12-24",
+  "released": [
    {
     "courseId": "ganghwa-coastal-dongmak",
     "title": "강화도 해안도로·동막·석모도",
     "kind": "waypoint",
     "name": "석모대교",
-    "distanceM": 4350.7,
-    "osmQuery": "석모대교, 강화군",
-    "osm": {
-     "lat": 37.70132,
-     "lon": 126.3526145,
-     "display_name": "석모대교, 삼산면, 강화군, 인천광역시, 23006, 대한민국",
-     "place_id": 222658964,
-     "osm_type": "way",
-     "osm_id": 352741966,
-     "category": "highway",
-     "type": "tertiary"
-    },
     "reason": "over_1km",
-    "note": "기존 좌표 유지(coordSource unmatched). OSM 좌표는 1km 넘게 달라 오매칭 여부를 호리님이 확인 중."
+    "prevDistanceM": 4350.7,
+    "decision": "adopt_osm"
    },
    {
     "courseId": "mungyeong-yeonggang-ssangryong",
     "title": "문경 영강·쌍룡계곡 코스",
     "kind": "exit",
     "name": "쌍룡계곡",
-    "distanceM": 2760.3,
-    "osmQuery": "쌍룡계곡, 문경시",
-    "osm": {
-     "lat": 36.561754,
-     "lon": 127.965417,
-     "display_name": "쌍룡계곡 Ssangnyong Valley, 청화로, 내서리, 문경시, 경상북도, 37102, 대한민국",
-     "place_id": 223989795,
-     "osm_type": "node",
-     "osm_id": 368621227,
-     "category": "tourism",
-     "type": "camp_site"
-    },
     "reason": "over_1km",
-    "note": "기존 좌표 유지(coordSource unmatched). OSM 좌표는 1km 넘게 달라 오매칭 여부를 호리님이 확인 중."
+    "prevDistanceM": 2760.3,
+    "decision": "adopt_osm"
    },
    {
     "courseId": "miryang-eoreumgol-unmunsan",
     "title": "밀양 얼음골·운문산",
     "kind": "waypoint",
     "name": "운문재",
-    "distanceM": 2241.0,
-    "osmQuery": "운문재, 울주군",
-    "osm": {
-     "lat": 35.635962,
-     "lon": 129.0402952,
-     "display_name": "운문재, 울주군, 울산광역시, 대한민국",
-     "place_id": 269698509,
-     "osm_type": "node",
-     "osm_id": 11137569231,
-     "category": "natural",
-     "type": "saddle"
-    },
     "reason": "over_1km",
-    "note": "기존 좌표 유지(coordSource unmatched). OSM 좌표는 1km 넘게 달라 오매칭 여부를 호리님이 확인 중."
+    "prevDistanceM": 2241.0,
+    "decision": "adopt_osm"
    },
    {
     "courseId": "taean-anmyeondo-coastal",
     "title": "태안 안면도 해안 코스",
     "kind": "entry",
     "name": "꽃지해수욕장",
-    "distanceM": 1579.0,
-    "osmQuery": "꽃지해수욕장, 태안군",
-    "osm": {
-     "lat": 36.4871024,
-     "lon": 126.3355443,
-     "display_name": "꽃지해수욕장, 안면읍, 태안군, 충청남도, 대한민국",
-     "place_id": 223729209,
-     "osm_type": "way",
-     "osm_id": 1136955607,
-     "category": "natural",
-     "type": "beach"
-    },
     "reason": "over_1km",
-    "note": "기존 좌표 유지(coordSource unmatched). OSM 좌표는 1km 넘게 달라 오매칭 여부를 호리님이 확인 중."
+    "prevDistanceM": 1579.0,
+    "decision": "adopt_osm"
    },
    {
     "courseId": "namyangju-paldang-bukhangang",
     "title": "남양주 팔당·북한강로·운길산",
     "kind": "waypoint",
     "name": "샛터삼거리",
-    "distanceM": 1342.9,
-    "osmQuery": "샛터삼거리, 남양주시",
-    "osm": {
-     "lat": 37.662382,
-     "lon": 127.3701097,
-     "display_name": "샛터삼거리, 북한강로, 화도읍, 남양주시, 경기도, 12192, 대한민국",
-     "place_id": 222849601,
-     "osm_type": "node",
-     "osm_id": 436685437,
-     "category": "highway",
-     "type": "traffic_signals"
-    },
     "reason": "over_1km",
-    "note": "기존 좌표 유지(coordSource unmatched). OSM 좌표는 1km 넘게 달라 오매칭 여부를 호리님이 확인 중."
+    "prevDistanceM": 1342.9,
+    "decision": "adopt_osm"
    },
    {
     "courseId": "sejong-geumgang-gobok",
     "title": "세종 금강·고복저수지 코스",
     "kind": "entry",
     "name": "세종호수공원",
-    "distanceM": 1309.7,
-    "osmQuery": "세종호수공원, 세종특별자치시",
-    "osm": {
-     "lat": 36.5020984,
-     "lon": 127.2762464,
-     "display_name": "세종호수공원, 155, 나성동, 세종특별자치시, 대한민국",
-     "place_id": 221874511,
-     "osm_type": "relation",
-     "osm_id": 9734480,
-     "category": "leisure",
-     "type": "park"
-    },
     "reason": "over_1km",
-    "note": "기존 좌표 유지(coordSource unmatched). OSM 좌표는 1km 넘게 달라 오매칭 여부를 호리님이 확인 중."
+    "prevDistanceM": 1309.7,
+    "decision": "adopt_osm"
    },
    {
     "courseId": "jeju-seongsan-seopjikoji",
     "title": "제주 성산일출봉·섭지코지 코스",
     "kind": "waypoint",
     "name": "섭지코지",
-    "distanceM": 1242.0,
-    "osmQuery": "섭지코지, 서귀포시",
-    "osm": {
-     "lat": 33.4366031,
-     "lon": 126.9220829,
-     "display_name": "섭지코지, 성산등용로, 성산리, 성산읍, 서귀포시, 제주특별자치도, 63643, 대한민국",
-     "place_id": 222580231,
-     "osm_type": "node",
-     "osm_id": 6704932185,
-     "category": "highway",
-     "type": "bus_stop"
-    },
     "reason": "over_1km",
-    "note": "기존 좌표 유지(coordSource unmatched). OSM 좌표는 1km 넘게 달라 오매칭 여부를 호리님이 확인 중."
-   }
-  ],
-  "other": [
+    "prevDistanceM": 1242.0,
+    "decision": "adopt_osm"
+   },
    {
     "courseId": "jeongseon-donggang-yeongwol",
     "title": "정선 동강·영월 청령포 코스",
     "kind": "exit",
     "name": "별마로천문대",
-    "distanceM": 938.7,
-    "osmQuery": "별마로천문대, 영월군",
-    "osm": {
-     "lat": 37.193393,
-     "lon": 128.495475,
-     "display_name": "별마로천문대, 동강로, 덕포리, 영월읍, 영월군, 강원특별자치도, 26223, 대한민국",
-     "place_id": 270329950,
-     "osm_type": "node",
-     "osm_id": 368928003,
-     "category": "tourism",
-     "type": "observatory"
-    },
     "reason": "osm_off_road_parking_not_found",
-    "note": "OSM 관측소 노드(37.1933930, 128.4954750)는 차량 도로 밖이라 길찾기 불가(result_code 103). 영월군 범위 문자열만 쓴 Nominatim 주차장 검색(별마로천문대 주차장·공영주차장·앞 주차장 등 26개 질의, 주차장, 영월군 포함)에서 천문대 앞 도로 연결 주차장을 찾지 못해 기존 좌표 유지."
+    "prevDistanceM": 938.7,
+    "decision": "renamed_exit_osm_manual"
    }
   ],
-  "updatedAt": "2026-12-24",
-  "description": "build_courses.py는 holds에 있는 지점은 캐시 결과를 채택하지 않고 기존 data/courses.json 좌표를 유지하며 coordSource를 unmatched로 기록한다."
+  "description": "build_courses.py는 holds에 있는 지점은 캐시 결과를 채택하지 않고 기존 data/courses.json 좌표를 유지하며 coordSource를 unmatched로 기록한다. 2026-12-24 2차 반영으로 1km 초과 보류 7곳은 OSM 좌표 채택, 정선 exit(별마로천문대)는 영월스포츠파크 실내체육관 주차장으로 이름을 바꾸고 리포트 수동 좌표(osm-manual)로 전환해 보류를 모두 해제했다."
  }
 }
