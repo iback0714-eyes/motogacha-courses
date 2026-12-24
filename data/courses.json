@@ -1,7 +1,7 @@
 {
   "attribution": "© OpenStreetMap contributors",
   "version": "2026-12-22",
-  "generatedAt": "2026-12-24T20:43:37+09:00",
+  "generatedAt": "2026-12-24T21:07:40+09:00",
   "courses": [
     {
       "id": "yesan-yedangho-deoksan",
@@ -1474,9 +1474,9 @@
       "intro": "세종호수공원에서 금강보행교를 건너 금강변을 달리고, 연서면 고복저수지를 돌아 도심 라이더 카페로 돌아오는 세종 순환 코스",
       "entry": {
         "name": "세종호수공원",
-        "lat": 36.4917028371463,
-        "lon": 127.269357438063,
-        "coordSource": "unmatched"
+        "lat": 36.5020984,
+        "lon": 127.2762464,
+        "coordSource": "osm"
       },
       "waypoints": [
         {
@@ -1839,9 +1839,9 @@
         },
         {
           "name": "섭지코지",
-          "lat": 33.4260423785235,
-          "lon": 126.926442688389,
-          "coordSource": "unmatched"
+          "lat": 33.4366031,
+          "lon": 126.9220829,
+          "coordSource": "osm"
         }
       ],
       "exit": {
@@ -2904,9 +2904,9 @@
       "intro": "꽃지해수욕장에서 안면암과 삼봉해변을 돌아 방포·꽃지해안로로 마무리하는 안면도 서해 해안 코스",
       "entry": {
         "name": "꽃지해수욕장",
-        "lat": 36.5012836629639,
-        "lon": 126.334620981362,
-        "coordSource": "unmatched"
+        "lat": 36.4871024,
+        "lon": 126.3355443,
+        "coordSource": "osm"
       },
       "waypoints": [
         {
@@ -3014,7 +3014,7 @@
       "addedAt": "2026-12-08",
       "updatedAt": "2026-12-18",
       "courseKm": 32,
-      "courseKmCalc": 32
+      "courseKmCalc": 30
     },
     {
       "id": "pohang-homigot-yeongdeok-coast",
@@ -3176,10 +3176,10 @@
         }
       ],
       "exit": {
-        "name": "별마로천문대",
-        "lat": 37.1983089067038,
-        "lon": 128.486859129874,
-        "coordSource": "unmatched"
+        "name": "영월스포츠파크 실내체육관 주차장",
+        "lat": 37.1761131,
+        "lon": 128.464343,
+        "coordSource": "osm-manual"
       },
       "foodZone": {
         "lat": 37.17908911803149,
@@ -3187,8 +3187,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 37.1983089067038,
-        "lon": 128.486859129874,
+        "lat": 37.1761131,
+        "lon": 128.464343,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -3250,14 +3250,14 @@
       "cautions": [
         "동강길(국도 59호선)은 폭이 좁고 낙석·결빙 구간이 있다",
         "청령포는 17시에 닫고 배로 건너는 유적지 — 늦게 도착하면 입장 불가",
-        "별마로천문대는 자체 주차 불가 — 영월스포츠파크 주차장에서 셔틀",
+        "별마로천문대는 개인 차량 진입 통제 — 영월스포츠파크에서 무료 셔틀(천문대 홈페이지 예약)",
         "주유: 마차재주유소 지나면 동강 계곡길(동강로) 거쳐 신동읍까지 약 32km 주유소 없음 — 미리 넣기"
       ],
       "sourceUrl": "https://www.youtube.com/watch?v=oVvsV8tz-2g",
       "addedAt": "2026-12-08",
       "updatedAt": "2026-12-21",
-      "courseKm": 115,
-      "courseKmCalc": 115
+      "courseKm": 104,
+      "courseKmCalc": 104
     },
     {
       "id": "jeju-aewol-hallim-coast",
@@ -6033,9 +6033,9 @@
         },
         {
           "name": "샛터삼거리",
-          "lat": 37.6740109903888,
-          "lon": 127.365994144927,
-          "coordSource": "unmatched"
+          "lat": 37.662382,
+          "lon": 127.3701097,
+          "coordSource": "osm"
         }
       ],
       "exit": {
@@ -6141,7 +6141,7 @@
       "addedAt": "2026-12-07",
       "updatedAt": "2026-12-21",
       "courseKm": 45,
-      "courseKmCalc": 45
+      "courseKmCalc": 43
     },
     {
       "id": "namhae-mulmi-daraengi",
@@ -6462,9 +6462,9 @@
         },
         {
           "name": "운문재",
-          "lat": 35.6158366437159,
-          "lon": 129.038978916554,
-          "coordSource": "unmatched"
+          "lat": 35.635962,
+          "lon": 129.0402952,
+          "coordSource": "osm"
         }
       ],
       "exit": {
@@ -6581,7 +6581,7 @@
       "addedAt": "2026-12-07",
       "updatedAt": "2026-12-21",
       "courseKm": 35,
-      "courseKmCalc": 35
+      "courseKmCalc": 37
     },
     {
       "id": "jinhae-coastal-loop",
@@ -7651,9 +7651,9 @@
         },
         {
           "name": "석모대교",
-          "lat": 37.681838436403,
-          "lon": 126.395494917948,
-          "coordSource": "unmatched"
+          "lat": 37.70132,
+          "lon": 126.3526145,
+          "coordSource": "osm"
         }
       ],
       "exit": {
@@ -7759,7 +7759,7 @@
       "addedAt": "2026-12-07",
       "updatedAt": "2026-12-21",
       "courseKm": 59,
-      "courseKmCalc": 59
+      "courseKmCalc": 66
     },
     {
       "id": "damyang-metasequoia-chuwolsan",
@@ -8536,9 +8536,9 @@
       ],
       "exit": {
         "name": "쌍룡계곡",
-        "lat": 36.5711925887573,
-        "lon": 127.93683106571,
-        "coordSource": "unmatched"
+        "lat": 36.561754,
+        "lon": 127.965417,
+        "coordSource": "osm"
       },
       "foodZone": {
         "lat": 36.6125510223432,
@@ -8546,8 +8546,8 @@
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 36.5711925887573,
-        "lon": 127.93683106571,
+        "lat": 36.561754,
+        "lon": 127.965417,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -8638,7 +8638,7 @@
       "addedAt": "2026-12-04",
       "updatedAt": "2026-12-21",
       "courseKm": 71,
-      "courseKmCalc": 71
+      "courseKmCalc": 68
     }
   ]
 }
