@@ -1,6 +1,6 @@
 {
   "version": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-24T20:35:09+09:00",
   "items": [
     {
       "courseId": "changwon-machang-guisan",
@@ -15,13 +15,15 @@
         {
           "name": "가포해안변공원",
           "address": "경남 창원시 마산합포구 드림베이대로 361",
-          "kakaoUrl": "http://place.map.kakao.com/27539157",
+          "kakaoUrl": "https://place.map.kakao.com/27539157",
+          "kakaoPlaceId": "27539157",
           "note": "상시 개방·연중무휴·입장료 무료·주차 가능. 스카이워크 전망대에서 마창대교가 정면으로 보임. 문의 055-220-4507"
         },
         {
           "name": "돝섬해상유원지",
           "address": "경남 창원시 마산합포구 돝섬2길 101",
-          "kakaoUrl": "http://place.map.kakao.com/7845041",
+          "kakaoUrl": "https://place.map.kakao.com/7845041",
+          "kakaoPlaceId": "7845041",
           "note": "동절기 09:00~17:30·30분 간격, 돝섬 가는 마지막 배 16:30·나오는 배 17:30. 유람선 왕복 대인 12,000원, 바이크는 터미널 주차장에 두고 승선(신분증 지참). 매표소: 마산합포구 제2부두로 56 (055-245-4451)"
         }
       ],
@@ -41,13 +43,15 @@
         {
           "name": "진해해양공원",
           "address": "경남 창원시 진해구 명동로 62",
-          "kakaoUrl": "http://place.map.kakao.com/17884380",
+          "kakaoUrl": "https://place.map.kakao.com/17884380",
+          "kakaoPlaceId": "17884380",
           "note": "09:00~18:00(매표마감 17:00)·매주 월요일 휴관(야외 시설 개방). 야외 산책로 무료·창원솔라타워 어른 3,500원(창원시민 2,000원). 문의 055-712-0425"
         },
         {
           "name": "진해루해변공원",
           "address": "경남 창원시 진해구 진희로 142",
-          "kakaoUrl": "http://place.map.kakao.com/27144213",
+          "kakaoUrl": "https://place.map.kakao.com/27144213",
+          "kakaoPlaceId": "27144213",
           "note": "상시 개방·연중무휴·입장료 무료·주차 가능. 진해루 누각에서 진해만 전망, 소죽도공원에서 직선 약 0.7km. 진해루 야외공연장은 정비공사로 2026-12-31까지 이용 제한. 문의 055-225-3707"
         }
       ],
@@ -67,13 +71,15 @@
         {
           "name": "사천바다케이블카",
           "address": "경남 사천시 사천대로 18",
-          "kakaoUrl": "http://place.map.kakao.com/814485325",
+          "kakaoUrl": "https://place.map.kakao.com/814485325",
+          "kakaoPlaceId": "814485325",
           "note": "월~목 09:30~18:00(매표 17:00)·금 09:30~19:00·토 09:00~19:00·일 09:00~18:00. 일반캐빈 왕복 대인 18,000원·크리스탈캐빈 23,000원. 당일 현장발권·문의 055-831-7300"
         },
         {
           "name": "비토섬 · 비토어촌체험휴양마을",
           "address": "경남 사천시 서포면 거북길 447",
-          "kakaoUrl": "http://place.map.kakao.com/613809662",
+          "kakaoUrl": "https://place.map.kakao.com/613809662",
+          "kakaoPlaceId": "613809662",
           "note": "별주부전의 무대가 된 섬, 비토섬 갯벌은 사천 8경·썰물 때 월등도 바닷길이 열림. 비토해양낚시공원 동계 07:00~17:00·단순 입장 성인 2,000원. 문의 055-855-7888 (비토도 카카오맵 place 27306528)"
         }
       ],

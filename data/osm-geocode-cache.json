@@ -1,0 +1,5874 @@
+{
+ "meta": {
+  "createdAt": "2026-12-24T19:55:38+09:00",
+  "lastRequestAt": 1798111447.1456547,
+  "requests": 560,
+  "heldOver1Km": 7,
+  "heldOther": 1
+ },
+ "queries": {
+  "예당호 출렁다리, 예산군": {
+   "ts": "2026-12-24T19:55:39+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222960282,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 916060567,
+    "lat": "36.6388019",
+    "lon": "126.8020231",
+    "category": "highway",
+    "type": "footway",
+    "place_rank": 27,
+    "importance": 0.04004000076295108,
+    "addresstype": "road",
+    "name": "예당호 출렁다리",
+    "display_name": "예당호 출렁다리, 후사리, 예산군, 충청남도, 32447, 대한민국",
+    "boundingbox": [
+     "36.6371803",
+     "36.6404382",
+     "126.8011551",
+     "126.8028628"
+    ]
+   }
+  },
+  "수덕사, 예산군": {
+   "ts": "2026-12-24T19:55:40+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222904621,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1137536301,
+    "lat": "36.6618145",
+    "lon": "126.6221048",
+    "category": "amenity",
+    "type": "place_of_worship",
+    "place_rank": 30,
+    "importance": 0.30663527500158994,
+    "addresstype": "amenity",
+    "name": "수덕사",
+    "display_name": "수덕사, 79, 수덕사안길, 덕산면, 예산군, 충청남도, 32409, 대한민국",
+    "boundingbox": [
+     "36.6593386",
+     "36.6642761",
+     "126.6180496",
+     "126.6249738"
+    ]
+   }
+  },
+  "덕산온천족욕장, 예산군": {
+   "ts": "2026-12-24T19:55:42+09:00",
+   "ok": true,
+   "result": null
+  },
+  "덕산온천족욕장, 예산군 덕산면": {
+   "ts": "2026-12-24T19:55:43+09:00",
+   "ok": true,
+   "result": null
+  },
+  "덕산온천족욕장, 충남": {
+   "ts": "2026-12-24T19:55:45+09:00",
+   "ok": true,
+   "result": null
+  },
+  "덕산온천족욕장": {
+   "ts": "2026-12-24T19:55:46+09:00",
+   "ok": true,
+   "result": null
+  },
+  "물치항, 양양군": {
+   "ts": "2026-12-24T19:55:48+09:00",
+   "ok": true,
+   "result": null
+  },
+  "물치항, 양양군 강현면": {
+   "ts": "2026-12-24T19:55:49+09:00",
+   "ok": true,
+   "result": null
+  },
+  "물치항, 강원": {
+   "ts": "2026-12-24T19:55:51+09:00",
+   "ok": true,
+   "result": null
+  },
+  "물치항": {
+   "ts": "2026-12-24T19:55:52+09:00",
+   "ok": true,
+   "result": null
+  },
+  "하조대, 양양군": {
+   "ts": "2026-12-24T19:55:54+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 271567607,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 12105536902,
+    "lat": "38.0201220",
+    "lon": "128.7235500",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "highway",
+    "name": "하조대",
+    "display_name": "하조대, 하조대1길, 하광정리, 현북면, 양양군, 강원특별자치도, 25047, 대한민국",
+    "boundingbox": [
+     "38.0200720",
+     "38.0201720",
+     "128.7235000",
+     "128.7236000"
+    ]
+   }
+  },
+  "죽도해변 공영주차장, 양양군": {
+   "ts": "2026-12-24T19:55:55+09:00",
+   "ok": true,
+   "result": null
+  },
+  "죽도해변 공영주차장, 양양군 현남면": {
+   "ts": "2026-12-24T19:55:56+09:00",
+   "ok": true,
+   "result": null
+  },
+  "죽도해변 공영주차장, 강원": {
+   "ts": "2026-12-24T19:55:58+09:00",
+   "ok": true,
+   "result": null
+  },
+  "죽도해변 공영주차장": {
+   "ts": "2026-12-24T19:55:59+09:00",
+   "ok": true,
+   "result": null
+  },
+  "남애항, 양양군": {
+   "ts": "2026-12-24T19:56:01+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 268696363,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 4757834874,
+    "lat": "37.9450033",
+    "lon": "128.7808966",
+    "category": "junction",
+    "type": "yes",
+    "place_rank": 30,
+    "importance": 3.75242236972155e-05,
+    "addresstype": "junction",
+    "name": "남애항삼거리",
+    "display_name": "남애항삼거리, 안남애길, 남애리, 현남면, 양양군, 강원특별자치도, 25057, 대한민국",
+    "boundingbox": [
+     "37.9449533",
+     "37.9450533",
+     "128.7808466",
+     "128.7809466"
+    ]
+   }
+  },
+  "간절곶공영주차장, 울주군": {
+   "ts": "2026-12-24T19:56:02+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 268251802,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 8447894258,
+    "lat": "35.3637595",
+    "lon": "129.3565165",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 6.686884870675238e-05,
+    "addresstype": "highway",
+    "name": "간절곶공영주차장",
+    "display_name": "간절곶공영주차장, 간절곶해안길, 서생면, 울주군, 울산광역시, 45014, 대한민국",
+    "boundingbox": [
+     "35.3637095",
+     "35.3638095",
+     "129.3564665",
+     "129.3565665"
+    ]
+   }
+  },
+  "서생포왜성, 울주군": {
+   "ts": "2026-12-24T19:56:04+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270935928,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 9747940481,
+    "lat": "35.3833976",
+    "lon": "129.3335588",
+    "category": "historic",
+    "type": "archaeological_site",
+    "place_rank": 30,
+    "importance": 0.26704010519783294,
+    "addresstype": "historic",
+    "name": "서생포왜성",
+    "display_name": "서생포왜성, 진하터널, 서생면, 울주군, 울산광역시, 45011, 대한민국",
+    "boundingbox": [
+     "35.3833476",
+     "35.3834476",
+     "129.3335088",
+     "129.3336088"
+    ]
+   }
+  },
+  "진하해수욕장, 울주군": {
+   "ts": "2026-12-24T19:56:06+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270132661,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 176265083,
+    "lat": "35.3832687",
+    "lon": "129.3457425",
+    "category": "natural",
+    "type": "beach",
+    "place_rank": 22,
+    "importance": 0.10673353551537344,
+    "addresstype": "beach",
+    "name": "진하해수욕장 (Jinha beach)",
+    "display_name": "진하해수욕장 (Jinha beach), 서생면, 울주군, 울산광역시, 대한민국",
+    "boundingbox": [
+     "35.3781072",
+     "35.3887263",
+     "129.3444367",
+     "129.3482001"
+    ]
+   }
+  },
+  "외고산옹기마을, 울주군": {
+   "ts": "2026-12-24T19:56:07+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 271153047,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 8447892352,
+    "lat": "35.4345980",
+    "lon": "129.2811715",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 6.686884870675238e-05,
+    "addresstype": "highway",
+    "name": "외고산옹기마을",
+    "display_name": "외고산옹기마을, 외고산옹기길, 온양읍, 울주군, 울산광역시, 44974, 대한민국",
+    "boundingbox": [
+     "35.4345480",
+     "35.4346480",
+     "129.2811215",
+     "129.2812215"
+    ]
+   }
+  },
+  "순천만습지, 순천시": {
+   "ts": "2026-12-24T19:56:09+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 224329154,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 9035795929,
+    "lat": "34.8866784",
+    "lon": "127.5074978",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 5.773174639501057e-05,
+    "addresstype": "highway",
+    "name": "순천만습지",
+    "display_name": "순천만습지, 순천만길, 대대동, 선학리, 순천시, 전남광주통합특별시, 58027, 대한민국",
+    "boundingbox": [
+     "34.8866284",
+     "34.8867284",
+     "127.5074478",
+     "127.5075478"
+    ]
+   }
+  },
+  "순천만국가정원, 순천시": {
+   "ts": "2026-12-24T19:56:10+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223392529,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 231160666,
+    "lat": "34.9266193",
+    "lon": "127.5101220",
+    "category": "leisure",
+    "type": "garden",
+    "place_rank": 25,
+    "importance": 0.1570394422394589,
+    "addresstype": "garden",
+    "name": "순천만국가정원",
+    "display_name": "순천만국가정원, 대안리, 순천시, 전남광주통합특별시, 대한민국",
+    "boundingbox": [
+     "34.9218451",
+     "34.9314449",
+     "127.5029244",
+     "127.5152730"
+    ]
+   }
+  },
+  "순천 낙안읍성, 순천시": {
+   "ts": "2026-12-24T19:56:12+09:00",
+   "ok": true,
+   "result": null
+  },
+  "순천 낙안읍성, 순천시 낙안면": {
+   "ts": "2026-12-24T19:56:13+09:00",
+   "ok": true,
+   "result": null
+  },
+  "순천 낙안읍성, 전남": {
+   "ts": "2026-12-24T19:56:15+09:00",
+   "ok": true,
+   "result": null
+  },
+  "순천 낙안읍성": {
+   "ts": "2026-12-24T19:56:16+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223742665,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 7176736185,
+    "lat": "34.9057416",
+    "lon": "127.3430314",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 5.773174639501057e-05,
+    "addresstype": "highway",
+    "name": "낙안읍성 3.1운동 기념공원",
+    "display_name": "낙안읍성 3.1운동 기념공원, 삼일로, 낙안면, 순천시, 전남광주통합특별시, 57918, 대한민국",
+    "boundingbox": [
+     "34.9056916",
+     "34.9057916",
+     "127.3429814",
+     "127.3430814"
+    ]
+   }
+  },
+  "선암사, 순천시": {
+   "ts": "2026-12-24T19:56:17+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223319090,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 223223743,
+    "lat": "34.9968844",
+    "lon": "127.3309334",
+    "category": "amenity",
+    "type": "place_of_worship",
+    "place_rank": 30,
+    "importance": 0.3704139248106284,
+    "addresstype": "amenity",
+    "name": "선암사",
+    "display_name": "선암사, 조계산 등산로, 죽학리, 순천시, 전남광주통합특별시, 57908, 대한민국",
+    "boundingbox": [
+     "34.9951419",
+     "34.9977677",
+     "127.3296654",
+     "127.3321545"
+    ]
+   }
+  },
+  "신비의도로주차장, 제주시": {
+   "ts": "2026-12-24T19:56:19+09:00",
+   "ok": true,
+   "result": null
+  },
+  "신비의도로주차장, 제주": {
+   "ts": "2026-12-24T19:56:20+09:00",
+   "ok": true,
+   "result": null
+  },
+  "신비의도로주차장": {
+   "ts": "2026-12-24T19:56:22+09:00",
+   "ok": true,
+   "result": null
+  },
+  "1100고지휴게소 주차장, 서귀포시": {
+   "ts": "2026-12-24T19:56:24+09:00",
+   "ok": true,
+   "result": null
+  },
+  "1100고지휴게소 주차장, 제주": {
+   "ts": "2026-12-24T19:56:25+09:00",
+   "ok": true,
+   "result": null
+  },
+  "1100고지휴게소 주차장": {
+   "ts": "2026-12-24T19:56:26+09:00",
+   "ok": true,
+   "result": null
+  },
+  "한라산국립공원 영실매표소, 서귀포시": {
+   "ts": "2026-12-24T19:56:27+09:00",
+   "ok": true,
+   "result": null
+  },
+  "한라산국립공원 영실매표소, 제주": {
+   "ts": "2026-12-24T19:56:29+09:00",
+   "ok": true,
+   "result": null
+  },
+  "한라산국립공원 영실매표소": {
+   "ts": "2026-12-24T19:56:30+09:00",
+   "ok": true,
+   "result": null
+  },
+  "산방산 공영주차장, 서귀포시": {
+   "ts": "2026-12-24T19:56:32+09:00",
+   "ok": true,
+   "result": null
+  },
+  "산방산 공영주차장, 서귀포시 안덕면": {
+   "ts": "2026-12-24T19:56:34+09:00",
+   "ok": true,
+   "result": null
+  },
+  "산방산 공영주차장, 제주": {
+   "ts": "2026-12-24T19:56:35+09:00",
+   "ok": true,
+   "result": null
+  },
+  "산방산 공영주차장": {
+   "ts": "2026-12-24T19:56:36+09:00",
+   "ok": true,
+   "result": null
+  },
+  "옥정호출렁다리, 임실군": {
+   "ts": "2026-12-24T19:56:38+09:00",
+   "ok": true,
+   "result": null
+  },
+  "옥정호출렁다리, 임실군 운암면": {
+   "ts": "2026-12-24T19:56:39+09:00",
+   "ok": true,
+   "result": null
+  },
+  "옥정호출렁다리, 전북": {
+   "ts": "2026-12-24T19:56:41+09:00",
+   "ok": true,
+   "result": null
+  },
+  "옥정호출렁다리": {
+   "ts": "2026-12-24T19:56:42+09:00",
+   "ok": true,
+   "result": null
+  },
+  "사선대, 임실군": {
+   "ts": "2026-12-24T19:56:44+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223566047,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 110861515,
+    "lat": "35.6718948",
+    "lon": "127.2758710",
+    "category": "tourism",
+    "type": "theme_park",
+    "place_rank": 30,
+    "importance": 4.0000762951049326e-05,
+    "addresstype": "tourism",
+    "name": "사선대",
+    "display_name": "사선대, 관마로, 관촌면, 임실군, 전북특별자치도, 55910, 대한민국",
+    "boundingbox": [
+     "35.6692854",
+     "35.6746174",
+     "127.2713951",
+     "127.2782467"
+    ]
+   }
+  },
+  "섬진강댐 물문화관 주차장, 임실군": {
+   "ts": "2026-12-24T19:56:45+09:00",
+   "ok": true,
+   "result": null
+  },
+  "섬진강댐 물문화관 주차장, 임실군 운암면": {
+   "ts": "2026-12-24T19:56:46+09:00",
+   "ok": true,
+   "result": null
+  },
+  "섬진강댐 물문화관 주차장, 전북": {
+   "ts": "2026-12-24T19:56:48+09:00",
+   "ok": true,
+   "result": null
+  },
+  "섬진강댐 물문화관 주차장": {
+   "ts": "2026-12-24T19:56:49+09:00",
+   "ok": true,
+   "result": null
+  },
+  "궁평항 주차장, 화성시": {
+   "ts": "2026-12-24T19:56:51+09:00",
+   "ok": true,
+   "result": null
+  },
+  "궁평항 주차장, 화성시 서신면": {
+   "ts": "2026-12-24T19:56:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "궁평항 주차장, 경기": {
+   "ts": "2026-12-24T19:56:54+09:00",
+   "ok": true,
+   "result": null
+  },
+  "궁평항 주차장": {
+   "ts": "2026-12-24T19:56:56+09:00",
+   "ok": true,
+   "result": null
+  },
+  "제부도해수욕장, 화성시": {
+   "ts": "2026-12-24T19:56:57+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222613793,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 345148470,
+    "lat": "37.1651357",
+    "lon": "126.6174411",
+    "category": "natural",
+    "type": "beach",
+    "place_rank": 22,
+    "importance": 0.10672668116273744,
+    "addresstype": "beach",
+    "name": "제부도해수욕장",
+    "display_name": "제부도해수욕장, 만세구, 화성시, 경기도, 대한민국",
+    "boundingbox": [
+     "37.1575260",
+     "37.1727313",
+     "126.6164204",
+     "126.6228940"
+    ]
+   }
+  },
+  "전곡항마리나, 화성시": {
+   "ts": "2026-12-24T19:56:59+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222610476,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 3176074369,
+    "lat": "37.1867026",
+    "lon": "126.6518456",
+    "category": "amenity",
+    "type": "cafe;boat_sharing",
+    "place_rank": 30,
+    "importance": 6.001449607075635e-05,
+    "addresstype": "amenity",
+    "name": "전곡항마리나",
+    "display_name": "전곡항마리나, 5, 전곡항로, 만세구, 화성시, 경기도, 18554, 대한민국",
+    "boundingbox": [
+     "37.1866526",
+     "37.1867526",
+     "126.6517956",
+     "126.6518956"
+    ]
+   }
+  },
+  "매향리 평화생태공원, 화성시": {
+   "ts": "2026-12-24T19:57:00+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 221391951,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 840167309,
+    "lat": "37.0450807",
+    "lon": "126.7515321",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.08006001449607077,
+    "addresstype": "park",
+    "name": "매향리 평화생태공원",
+    "display_name": "매향리 평화생태공원, 만세구, 화성시, 경기도, 대한민국",
+    "boundingbox": [
+     "37.0427137",
+     "37.0471158",
+     "126.7465068",
+     "126.7564056"
+    ]
+   }
+  },
+  "지안재, 함양군": {
+   "ts": "2026-12-24T19:57:02+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223414619,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 12427936051,
+    "lat": "35.4728793",
+    "lon": "127.7024482",
+    "category": "natural",
+    "type": "saddle",
+    "place_rank": 22,
+    "importance": 0.10670666742961774,
+    "addresstype": "saddle",
+    "name": "지안재",
+    "display_name": "지안재, 구룡리, 함양군, 경상남도, 50029, 대한민국",
+    "boundingbox": [
+     "35.4728293",
+     "35.4729293",
+     "127.7023982",
+     "127.7024982"
+    ]
+   }
+  },
+  "오도재, 함양군": {
+   "ts": "2026-12-24T19:57:03+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 224508020,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 13468101141,
+    "lat": "35.4438351",
+    "lon": "127.7005023",
+    "category": "natural",
+    "type": "saddle",
+    "place_rank": 22,
+    "importance": 0.10670479819943539,
+    "addresstype": "saddle",
+    "name": "오도재",
+    "display_name": "오도재, 구양리, 함양군, 경상남도, 50052, 대한민국",
+    "boundingbox": [
+     "35.4437851",
+     "35.4438851",
+     "127.7004523",
+     "127.7005523"
+    ]
+   }
+  },
+  "서암정사, 함양군": {
+   "ts": "2026-12-24T19:57:04+09:00",
+   "ok": true,
+   "result": null
+  },
+  "서암정사, 함양군 마천면": {
+   "ts": "2026-12-24T19:57:06+09:00",
+   "ok": true,
+   "result": null
+  },
+  "서암정사, 경남": {
+   "ts": "2026-12-24T19:57:07+09:00",
+   "ok": true,
+   "result": null
+  },
+  "서암정사": {
+   "ts": "2026-12-24T19:57:09+09:00",
+   "ok": true,
+   "result": null
+  },
+  "수승대관광지, 거창군": {
+   "ts": "2026-12-24T19:57:11+09:00",
+   "ok": true,
+   "result": null
+  },
+  "수승대관광지, 거창군 위천면": {
+   "ts": "2026-12-24T19:57:12+09:00",
+   "ok": true,
+   "result": null
+  },
+  "수승대관광지, 경남": {
+   "ts": "2026-12-24T19:57:14+09:00",
+   "ok": true,
+   "result": null
+  },
+  "수승대관광지": {
+   "ts": "2026-12-24T19:57:15+09:00",
+   "ok": true,
+   "result": null
+  },
+  "호반광장 공영주차장, 경주시": {
+   "ts": "2026-12-24T19:57:17+09:00",
+   "ok": true,
+   "result": null
+  },
+  "호반광장 공영주차장, 경북": {
+   "ts": "2026-12-24T19:57:19+09:00",
+   "ok": true,
+   "result": null
+  },
+  "호반광장 공영주차장": {
+   "ts": "2026-12-24T19:57:20+09:00",
+   "ok": true,
+   "result": null
+  },
+  "경주문무대왕릉, 경주시": {
+   "ts": "2026-12-24T19:57:22+09:00",
+   "ok": true,
+   "result": null
+  },
+  "경주문무대왕릉, 경주시 문무대왕면": {
+   "ts": "2026-12-24T19:57:23+09:00",
+   "ok": true,
+   "result": null
+  },
+  "경주문무대왕릉, 경북": {
+   "ts": "2026-12-24T19:57:25+09:00",
+   "ok": true,
+   "result": null
+  },
+  "경주문무대왕릉": {
+   "ts": "2026-12-24T19:57:26+09:00",
+   "ok": true,
+   "result": null
+  },
+  "감포항, 경주시": {
+   "ts": "2026-12-24T19:57:28+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 269798841,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 12114739060,
+    "lat": "35.8042394",
+    "lon": "129.5026317",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 6.248645761802117e-05,
+    "addresstype": "highway",
+    "name": "감포시장.감포항",
+    "display_name": "감포시장.감포항, 감포로, 사대골, 감포읍, 경주시, 경상북도, 38125, 대한민국",
+    "boundingbox": [
+     "35.8041894",
+     "35.8042894",
+     "129.5025817",
+     "129.5026817"
+    ]
+   }
+  },
+  "경주 주상절리 전망대, 경주시": {
+   "ts": "2026-12-24T19:57:29+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270511998,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1210831807,
+    "lat": "35.6860589",
+    "lon": "129.4742506",
+    "category": "building",
+    "type": "yes",
+    "place_rank": 30,
+    "importance": 6.248645761802117e-05,
+    "addresstype": "building",
+    "name": "경주 양남 주상절리 전망대",
+    "display_name": "경주 양남 주상절리 전망대, 동해안 자전거길, 진리, 양남면, 경주시, 경상북도, 38219, 대한민국",
+    "boundingbox": [
+     "35.6859461",
+     "35.6861701",
+     "129.4741123",
+     "129.4743890"
+    ]
+   }
+  },
+  "충주댐물문화관 주차장, 충주시": {
+   "ts": "2026-12-24T19:57:31+09:00",
+   "ok": true,
+   "result": null
+  },
+  "충주댐물문화관 주차장, 충주시 동량면": {
+   "ts": "2026-12-24T19:57:32+09:00",
+   "ok": true,
+   "result": null
+  },
+  "충주댐물문화관 주차장, 충북": {
+   "ts": "2026-12-24T19:57:34+09:00",
+   "ok": true,
+   "result": null
+  },
+  "충주댐물문화관 주차장": {
+   "ts": "2026-12-24T19:57:35+09:00",
+   "ok": true,
+   "result": null
+  },
+  "하천대교, 충주시": {
+   "ts": "2026-12-24T19:57:37+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270612941,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 81611123,
+    "lat": "37.0329557",
+    "lon": "128.0364881",
+    "category": "bridge",
+    "type": "yes",
+    "place_rank": 30,
+    "importance": 5.8802929732158656e-05,
+    "addresstype": "bridge",
+    "name": "하천대교",
+    "display_name": "하천대교, 호반로, 조동리, 충주시, 충청북도, 27321, 대한민국",
+    "boundingbox": [
+     "37.0329228",
+     "37.0329886",
+     "128.0347239",
+     "128.0382523"
+    ]
+   }
+  },
+  "미륵대원지 주차장, 충주시": {
+   "ts": "2026-12-24T19:57:38+09:00",
+   "ok": true,
+   "result": null
+  },
+  "미륵대원지 주차장, 충주시 수안보면": {
+   "ts": "2026-12-24T19:57:39+09:00",
+   "ok": true,
+   "result": null
+  },
+  "미륵대원지 주차장, 충북": {
+   "ts": "2026-12-24T19:57:40+09:00",
+   "ok": true,
+   "result": null
+  },
+  "미륵대원지 주차장": {
+   "ts": "2026-12-24T19:57:42+09:00",
+   "ok": true,
+   "result": null
+  },
+  "수안보온천랜드, 충주시": {
+   "ts": "2026-12-24T19:57:44+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 227506750,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 5860144685,
+    "lat": "36.8466729",
+    "lon": "127.9891883",
+    "category": "leisure",
+    "type": "sauna",
+    "place_rank": 30,
+    "importance": 5.8802929732158656e-05,
+    "addresstype": "leisure",
+    "name": "수안보온천랜드",
+    "display_name": "수안보온천랜드, 주정산로, 수안보면, 충주시, 충청북도, 27497, 대한민국",
+    "boundingbox": [
+     "36.8466229",
+     "36.8467229",
+     "127.9891383",
+     "127.9892383"
+    ]
+   }
+  },
+  "울릉여객선터미널, 울릉군": {
+   "ts": "2026-12-24T19:57:45+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 272779261,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 467677287,
+    "lat": "37.4813954",
+    "lon": "130.9097905",
+    "category": "amenity",
+    "type": "ferry_terminal",
+    "place_rank": 30,
+    "importance": 4.0000762951049326e-05,
+    "addresstype": "amenity",
+    "name": "울릉여객선터미널",
+    "display_name": "울릉여객선터미널, 14, 도동길, 울릉읍, 울릉군, 경상북도, 40227, 대한민국",
+    "boundingbox": [
+     "37.4812535",
+     "37.4816772",
+     "130.9095197",
+     "130.9100017"
+    ]
+   }
+  },
+  "관음도, 울릉군": {
+   "ts": "2026-12-24T19:57:46+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 269761026,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 975337179,
+    "lat": "37.5434874",
+    "lon": "130.9214289",
+    "category": "place",
+    "type": "islet",
+    "place_rank": 20,
+    "importance": 0.23094323434513592,
+    "addresstype": "islet",
+    "name": "관음도",
+    "display_name": "관음도, 저동리, 울릉군, 경상북도, 대한민국",
+    "boundingbox": [
+     "37.5416096",
+     "37.5452864",
+     "130.9187042",
+     "130.9240990"
+    ]
+   }
+  },
+  "나리분지, 울릉군": {
+   "ts": "2026-12-24T19:57:48+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 268570753,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 467376969,
+    "lat": "37.5205291",
+    "lon": "130.8712627",
+    "category": "landuse",
+    "type": "farmland",
+    "place_rank": 24,
+    "importance": 0.08004000076295106,
+    "addresstype": "farmland",
+    "name": "나리분지",
+    "display_name": "나리분지, 나리, 울릉군, 경상북도, 대한민국",
+    "boundingbox": [
+     "37.5158147",
+     "37.5253963",
+     "130.8633996",
+     "130.8761025"
+    ]
+   }
+  },
+  "저동항, 울릉군": {
+   "ts": "2026-12-24T19:57:50+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 271430504,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 1982766421,
+    "lat": "37.4954263",
+    "lon": "130.9100543",
+    "category": "place",
+    "type": "locality",
+    "place_rank": 25,
+    "importance": 0.06670666742961776,
+    "addresstype": "locality",
+    "name": "저동항",
+    "display_name": "저동항, 울릉읍, 울릉군, 경상북도, 40219, 대한민국",
+    "boundingbox": [
+     "37.4854263",
+     "37.5054263",
+     "130.9000543",
+     "130.9200543"
+    ]
+   }
+  },
+  "세종호수공원, 세종특별자치시": {
+   "ts": "2026-12-24T19:57:51+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 221874511,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 9734480,
+    "lat": "36.5020984",
+    "lon": "127.2762464",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.0800610154879072,
+    "addresstype": "park",
+    "name": "세종호수공원",
+    "display_name": "세종호수공원, 155, 나성동, 세종특별자치시, 대한민국",
+    "boundingbox": [
+     "36.4922960",
+     "36.5034315",
+     "127.2684098",
+     "127.2814093"
+    ]
+   },
+   "hold_over_1km": true,
+   "holdReason": "distance_over_1km"
+  },
+  "금강보행교, 세종특별자치시": {
+   "ts": "2026-12-24T19:57:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "금강보행교": {
+   "ts": "2026-12-24T19:57:55+09:00",
+   "ok": true,
+   "result": null
+  },
+  "고복저수지, 세종특별자치시": {
+   "ts": "2026-12-24T19:57:56+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222942707,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 183944876,
+    "lat": "36.6057941",
+    "lon": "127.2351080",
+    "category": "water",
+    "type": "reservoir",
+    "place_rank": 20,
+    "importance": 0.13339434882124054,
+    "addresstype": "reservoir",
+    "name": "고복저수지",
+    "display_name": "고복저수지, 연서면, 세종특별자치시, 대한민국",
+    "boundingbox": [
+     "36.5982678",
+     "36.6132340",
+     "127.2275788",
+     "127.2486505"
+    ]
+   }
+  },
+  "새롬동행정복지센터, 세종특별자치시": {
+   "ts": "2026-12-24T19:57:58+09:00",
+   "ok": true,
+   "result": null
+  },
+  "새롬동행정복지센터": {
+   "ts": "2026-12-24T19:57:59+09:00",
+   "ok": true,
+   "result": null
+  },
+  "장호마을주차장, 삼척시": {
+   "ts": "2026-12-24T19:58:00+09:00",
+   "ok": true,
+   "result": null
+  },
+  "장호마을주차장, 삼척시 근덕면": {
+   "ts": "2026-12-24T19:58:02+09:00",
+   "ok": true,
+   "result": null
+  },
+  "장호마을주차장, 강원특별자치도": {
+   "ts": "2026-12-24T19:58:03+09:00",
+   "ok": true,
+   "result": null
+  },
+  "장호마을주차장": {
+   "ts": "2026-12-24T19:58:05+09:00",
+   "ok": true,
+   "result": null
+  },
+  "초곡항, 삼척시": {
+   "ts": "2026-12-24T19:58:06+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270670456,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 3800320373,
+    "lat": "37.3109032",
+    "lon": "129.2932597",
+    "category": "place",
+    "type": "locality",
+    "place_rank": 25,
+    "importance": 0.06672169451438162,
+    "addresstype": "locality",
+    "name": "초곡항",
+    "display_name": "초곡항, 근덕면, 삼척시, 강원특별자치도, 대한민국",
+    "boundingbox": [
+     "37.3009032",
+     "37.3209032",
+     "129.2832597",
+     "129.3032597"
+    ]
+   }
+  },
+  "갈남항, 삼척시": {
+   "ts": "2026-12-24T19:58:07+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270975570,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 3800320372,
+    "lat": "37.2808873",
+    "lon": "129.3265998",
+    "category": "place",
+    "type": "locality",
+    "place_rank": 25,
+    "importance": 0.06672169451438162,
+    "addresstype": "locality",
+    "name": "갈남항",
+    "display_name": "갈남항, 원덕읍, 삼척시, 강원특별자치도, 대한민국",
+    "boundingbox": [
+     "37.2708873",
+     "37.2908873",
+     "129.3165998",
+     "129.3365998"
+    ]
+   }
+  },
+  "해신당공원, 삼척시": {
+   "ts": "2026-12-24T19:58:09+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 268564048,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 38482067,
+    "lat": "37.2695796",
+    "lon": "129.3259401",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 30,
+    "importance": 0.1679799034751623,
+    "addresstype": "leisure",
+    "name": "해신당공원",
+    "display_name": "해신당공원, 삼척로, 원덕읍, 삼척시, 강원특별자치도, 25956, 대한민국",
+    "boundingbox": [
+     "37.2668744",
+     "37.2723440",
+     "129.3224215",
+     "129.3288196"
+    ]
+   }
+  },
+  "대관령양떼목장, 평창군": {
+   "ts": "2026-12-24T19:58:10+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270605977,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1132161302,
+    "lat": "37.6867570",
+    "lon": "128.7528354",
+    "category": "building",
+    "type": "yes",
+    "place_rank": 30,
+    "importance": 4.5001144426596745e-05,
+    "addresstype": "building",
+    "name": "대관령양떼목장 매표소",
+    "display_name": "대관령양떼목장 매표소, 대관령마루길, 대관령면, 평창군, 강원특별자치도, 25342, 대한민국",
+    "boundingbox": [
+     "37.6867247",
+     "37.6867892",
+     "128.7527937",
+     "128.7528771"
+    ]
+   }
+  },
+  "월정사, 평창군": {
+   "ts": "2026-12-24T19:58:12+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 271474187,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 476358120,
+    "lat": "37.7319368",
+    "lon": "128.5919951",
+    "category": "amenity",
+    "type": "place_of_worship",
+    "place_rank": 30,
+    "importance": 0.3463314325418498,
+    "addresstype": "amenity",
+    "name": "월정사",
+    "display_name": "월정사, 374-8, 오대산로, 진부면, 평창군, 강원특별자치도, 25318, 대한민국",
+    "boundingbox": [
+     "37.7310676",
+     "37.7327708",
+     "128.5904472",
+     "128.5947060"
+    ]
+   }
+  },
+  "효석문화마을, 평창군": {
+   "ts": "2026-12-24T19:58:14+09:00",
+   "ok": true,
+   "result": null
+  },
+  "효석문화마을, 평창군 봉평면": {
+   "ts": "2026-12-24T19:58:15+09:00",
+   "ok": true,
+   "result": null
+  },
+  "효석문화마을, 강원": {
+   "ts": "2026-12-24T19:58:17+09:00",
+   "ok": true,
+   "result": null
+  },
+  "효석문화마을": {
+   "ts": "2026-12-24T19:58:18+09:00",
+   "ok": true,
+   "result": null
+  },
+  "성산일출봉 공영주차장, 서귀포시": {
+   "ts": "2026-12-24T19:58:20+09:00",
+   "ok": true,
+   "result": null
+  },
+  "성산일출봉 공영주차장, 서귀포시 성산읍": {
+   "ts": "2026-12-24T19:58:21+09:00",
+   "ok": true,
+   "result": null
+  },
+  "성산일출봉 공영주차장, 제주특별자치도": {
+   "ts": "2026-12-24T19:58:23+09:00",
+   "ok": true,
+   "result": null
+  },
+  "성산일출봉 공영주차장": {
+   "ts": "2026-12-24T19:58:24+09:00",
+   "ok": true,
+   "result": null
+  },
+  "광치기해변 공영주차장, 서귀포시": {
+   "ts": "2026-12-24T19:58:26+09:00",
+   "ok": true,
+   "result": null
+  },
+  "광치기해변 공영주차장, 서귀포시 성산읍": {
+   "ts": "2026-12-24T19:58:27+09:00",
+   "ok": true,
+   "result": null
+  },
+  "광치기해변 공영주차장, 제주특별자치도": {
+   "ts": "2026-12-24T19:58:29+09:00",
+   "ok": true,
+   "result": null
+  },
+  "광치기해변 공영주차장": {
+   "ts": "2026-12-24T19:58:30+09:00",
+   "ok": true,
+   "result": null
+  },
+  "섭지코지, 서귀포시": {
+   "ts": "2026-12-24T19:58:32+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222580231,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 6704932185,
+    "lat": "33.4366031",
+    "lon": "126.9220829",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 5.5001907377691576e-05,
+    "addresstype": "highway",
+    "name": "섭지코지",
+    "display_name": "섭지코지, 성산등용로, 성산리, 성산읍, 서귀포시, 제주특별자치도, 63643, 대한민국",
+    "boundingbox": [
+     "33.4365531",
+     "33.4366531",
+     "126.9220329",
+     "126.9221329"
+    ]
+   },
+   "hold_over_1km": true,
+   "holdReason": "distance_over_1km"
+  },
+  "섭지코지 올인휴게소, 서귀포시": {
+   "ts": "2026-12-24T19:58:33+09:00",
+   "ok": true,
+   "result": null
+  },
+  "섭지코지 올인휴게소, 서귀포시 성산읍": {
+   "ts": "2026-12-24T19:58:35+09:00",
+   "ok": true,
+   "result": null
+  },
+  "섭지코지 올인휴게소, 제주특별자치도": {
+   "ts": "2026-12-24T19:58:36+09:00",
+   "ok": true,
+   "result": null
+  },
+  "섭지코지 올인휴게소": {
+   "ts": "2026-12-24T19:58:38+09:00",
+   "ok": true,
+   "result": null
+  },
+  "청풍문화유산단지, 제천시": {
+   "ts": "2026-12-24T19:58:39+09:00",
+   "ok": true,
+   "result": null
+  },
+  "청풍문화유산단지, 제천시 청풍면": {
+   "ts": "2026-12-24T19:58:40+09:00",
+   "ok": true,
+   "result": null
+  },
+  "청풍문화유산단지, 충북": {
+   "ts": "2026-12-24T19:58:42+09:00",
+   "ok": true,
+   "result": null
+  },
+  "청풍문화유산단지": {
+   "ts": "2026-12-24T19:58:43+09:00",
+   "ok": true,
+   "result": null
+  },
+  "청풍호유람선, 제천시": {
+   "ts": "2026-12-24T19:58:45+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270629456,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 877751077,
+    "lat": "37.0078888",
+    "lon": "128.1726716",
+    "category": "man_made",
+    "type": "pier",
+    "place_rank": 30,
+    "importance": 5.344701304641821e-05,
+    "addresstype": "man_made",
+    "name": "청풍호유람선(주)",
+    "display_name": "청풍호유람선(주), 문화재길, 청풍면, 제천시, 충청북도, 27214, 대한민국",
+    "boundingbox": [
+     "37.0076666",
+     "37.0081817",
+     "128.1722545",
+     "128.1728500"
+    ]
+   }
+  },
+  "수산면행정복지센터, 제천시": {
+   "ts": "2026-12-24T19:58:46+09:00",
+   "ok": true,
+   "result": null
+  },
+  "수산면행정복지센터, 제천시 수산면": {
+   "ts": "2026-12-24T19:58:47+09:00",
+   "ok": true,
+   "result": null
+  },
+  "수산면행정복지센터, 충북": {
+   "ts": "2026-12-24T19:58:49+09:00",
+   "ok": true,
+   "result": null
+  },
+  "수산면행정복지센터": {
+   "ts": "2026-12-24T19:58:50+09:00",
+   "ok": true,
+   "result": null
+  },
+  "제천옥순봉출렁다리 제1주차장, 제천시": {
+   "ts": "2026-12-24T19:58:52+09:00",
+   "ok": true,
+   "result": null
+  },
+  "제천옥순봉출렁다리 제1주차장, 제천시 수산면": {
+   "ts": "2026-12-24T19:58:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "제천옥순봉출렁다리 제1주차장, 충북": {
+   "ts": "2026-12-24T19:58:54+09:00",
+   "ok": true,
+   "result": null
+  },
+  "제천옥순봉출렁다리 제1주차장": {
+   "ts": "2026-12-24T19:58:56+09:00",
+   "ok": true,
+   "result": null
+  },
+  "증심사, 동구": {
+   "ts": "2026-12-24T19:58:58+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 224256994,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 810353608,
+    "lat": "35.1288460",
+    "lon": "126.9695465",
+    "category": "amenity",
+    "type": "place_of_worship",
+    "place_rank": 30,
+    "importance": 6.760738536655249e-05,
+    "addresstype": "amenity",
+    "name": "증심사",
+    "display_name": "증심사, 무등산 증심사 등산로, 동구, 광주, 전남광주통합특별시, 61492, 대한민국",
+    "boundingbox": [
+     "35.1283401",
+     "35.1293676",
+     "126.9682488",
+     "126.9705946"
+    ]
+   }
+  },
+  "학동행정복지센터, 동구": {
+   "ts": "2026-12-24T19:58:59+09:00",
+   "ok": true,
+   "result": null
+  },
+  "학동행정복지센터, 광주": {
+   "ts": "2026-12-24T19:59:01+09:00",
+   "ok": true,
+   "result": null
+  },
+  "학동행정복지센터": {
+   "ts": "2026-12-24T19:59:02+09:00",
+   "ok": true,
+   "result": null
+  },
+  "원효사, 북구": {
+   "ts": "2026-12-24T19:59:04+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223223240,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 485077782,
+    "lat": "35.1485387",
+    "lon": "126.9856741",
+    "category": "amenity",
+    "type": "place_of_worship",
+    "place_rank": 30,
+    "importance": 6.760738536655249e-05,
+    "addresstype": "amenity",
+    "name": "원효사",
+    "display_name": "원효사, 무등로, 화암동, 북구, 가사문학면, 전남광주통합특별시, 61512, 대한민국",
+    "boundingbox": [
+     "35.1479600",
+     "35.1489408",
+     "126.9852211",
+     "126.9862873"
+    ]
+   }
+  },
+  "광주호호수생태원, 북구": {
+   "ts": "2026-12-24T19:59:05+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 221761030,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 479409309,
+    "lat": "35.1841662",
+    "lon": "126.9991127",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.08006760738536657,
+    "addresstype": "park",
+    "name": "광주호호수생태원",
+    "display_name": "광주호호수생태원, 수리마을, 북구, 지곡리, 전남광주통합특별시, 대한민국",
+    "boundingbox": [
+     "35.1802060",
+     "35.1880953",
+     "126.9931716",
+     "127.0026488"
+    ]
+   }
+  },
+  "대청댐휴게소, 대덕구": {
+   "ts": "2026-12-24T19:59:06+09:00",
+   "ok": true,
+   "result": null
+  },
+  "대청댐휴게소, 대전": {
+   "ts": "2026-12-24T19:59:08+09:00",
+   "ok": true,
+   "result": null
+  },
+  "대청댐휴게소": {
+   "ts": "2026-12-24T19:59:10+09:00",
+   "ok": true,
+   "result": null
+  },
+  "대청호오백리길 4코스(호반낭만길), 동구": {
+   "ts": "2026-12-24T19:59:11+09:00",
+   "ok": true,
+   "result": null
+  },
+  "대청호오백리길 4코스, 동구": {
+   "ts": "2026-12-24T19:59:13+09:00",
+   "ok": true,
+   "result": null
+  },
+  "대청호오백리길 4코스(호반낭만길), 대전": {
+   "ts": "2026-12-24T19:59:14+09:00",
+   "ok": true,
+   "result": null
+  },
+  "대청호오백리길 4코스, 대전": {
+   "ts": "2026-12-24T19:59:16+09:00",
+   "ok": true,
+   "result": null
+  },
+  "대청호오백리길 4코스(호반낭만길)": {
+   "ts": "2026-12-24T19:59:17+09:00",
+   "ok": true,
+   "result": null
+  },
+  "대청호오백리길 4코스": {
+   "ts": "2026-12-24T19:59:19+09:00",
+   "ok": true,
+   "result": null
+  },
+  "세천공원, 동구": {
+   "ts": "2026-12-24T19:59:20+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223787555,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 12778500071,
+    "lat": "36.3306680",
+    "lon": "127.4813050",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 6.655756466005978e-05,
+    "addresstype": "highway",
+    "name": "세천공원",
+    "display_name": "세천공원, 세천공원로, 세천동, 대청동, 동구, 대전광역시, 34521, 대한민국",
+    "boundingbox": [
+     "36.3306180",
+     "36.3307180",
+     "127.4812550",
+     "127.4813550"
+    ]
+   }
+  },
+  "만인산자연휴양림, 동구": {
+   "ts": "2026-12-24T19:59:22+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223843223,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1268552711,
+    "lat": "36.2012308",
+    "lon": "127.4539266",
+    "category": "tourism",
+    "type": "picnic_site",
+    "place_rank": 30,
+    "importance": 6.655756466005978e-05,
+    "addresstype": "tourism",
+    "name": "만인산자연휴양림",
+    "display_name": "만인산자연휴양림, 산내로, 하소동, 산내동, 동구, 대전광역시, 32713, 대한민국",
+    "boundingbox": [
+     "36.1996031",
+     "36.2027978",
+     "127.4495615",
+     "127.4559277"
+    ]
+   }
+  },
+  "동화사 주차장, 동구": {
+   "ts": "2026-12-24T19:59:24+09:00",
+   "ok": true,
+   "result": null
+  },
+  "동화사 주차장, 대구": {
+   "ts": "2026-12-24T19:59:25+09:00",
+   "ok": true,
+   "result": null
+  },
+  "동화사 주차장": {
+   "ts": "2026-12-24T19:59:27+09:00",
+   "ok": true,
+   "result": null
+  },
+  "파계사, 동구": {
+   "ts": "2026-12-24T19:59:28+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270417338,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 550355871,
+    "lat": "36.0017247",
+    "lon": "128.6399801",
+    "category": "amenity",
+    "type": "place_of_worship",
+    "place_rank": 30,
+    "importance": 7.06881818874955e-05,
+    "addresstype": "amenity",
+    "name": "파계사",
+    "display_name": "파계사, 파계로, 중대동, 공산동, 동구, 대구광역시, 41001, 대한민국",
+    "boundingbox": [
+     "36.0003090",
+     "36.0031782",
+     "128.6365668",
+     "128.6435665"
+    ]
+   }
+  },
+  "북지장사 주차장, 동구": {
+   "ts": "2026-12-24T19:59:29+09:00",
+   "ok": true,
+   "result": null
+  },
+  "북지장사 주차장, 대구": {
+   "ts": "2026-12-24T19:59:31+09:00",
+   "ok": true,
+   "result": null
+  },
+  "북지장사 주차장": {
+   "ts": "2026-12-24T19:59:33+09:00",
+   "ok": true,
+   "result": null
+  },
+  "북지장사, 동구": {
+   "ts": "2026-12-24T19:59:34+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270073338,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1039575458,
+    "lat": "35.9760664",
+    "lon": "128.7148286",
+    "category": "amenity",
+    "type": "place_of_worship",
+    "place_rank": 30,
+    "importance": 7.06881818874955e-05,
+    "addresstype": "amenity",
+    "name": "북지장사",
+    "display_name": "북지장사, 도장길, 공산동, 동구, 대구광역시, 41007, 대한민국",
+    "boundingbox": [
+     "35.9754930",
+     "35.9766100",
+     "128.7141088",
+     "128.7155600"
+    ]
+   }
+  },
+  "태종대유원지, 영도구": {
+   "ts": "2026-12-24T19:59:36+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270031541,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 131451630,
+    "lat": "35.0585100",
+    "lon": "129.0876858",
+    "category": "tourism",
+    "type": "picnic_site",
+    "place_rank": 30,
+    "importance": 0.3960456341796639,
+    "addresstype": "tourism",
+    "name": "태종대유원지",
+    "display_name": "태종대유원지, 24, 전망로, 동삼2동, 영도구, 부산광역시, 49127, 대한민국",
+    "boundingbox": [
+     "35.0499196",
+     "35.0672121",
+     "129.0780704",
+     "129.0959139"
+    ]
+   }
+  },
+  "흰여울문화마을, 영도구": {
+   "ts": "2026-12-24T19:59:38+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 268196681,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 5450264422,
+    "lat": "35.0773961",
+    "lon": "129.0456513",
+    "category": "tourism",
+    "type": "viewpoint",
+    "place_rank": 30,
+    "importance": 7.220035095745812e-05,
+    "addresstype": "tourism",
+    "name": "흰여울문화마을",
+    "display_name": "흰여울문화마을, 갈맷길, 영선동4가, 영선2동, 영도구, 부산광역시, 49078, 대한민국",
+    "boundingbox": [
+     "35.0773461",
+     "35.0774461",
+     "129.0456013",
+     "129.0457013"
+    ]
+   }
+  },
+  "감천문화마을, 사하구": {
+   "ts": "2026-12-24T19:59:39+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270170235,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 382693934,
+    "lat": "35.0963371",
+    "lon": "129.0087897",
+    "category": "tourism",
+    "type": "attraction",
+    "place_rank": 30,
+    "importance": 0.2548773901198179,
+    "addresstype": "tourism",
+    "name": "감천문화마을",
+    "display_name": "감천문화마을, 천해로, 감천동, 감천2동, 사하구, 부산광역시, 49374, 대한민국",
+    "boundingbox": [
+     "35.0931341",
+     "35.0994464",
+     "129.0066503",
+     "129.0109449"
+    ]
+   }
+  },
+  "감천항 주차장, 사하구": {
+   "ts": "2026-12-24T19:59:41+09:00",
+   "ok": true,
+   "result": null
+  },
+  "감천항 주차장, 부산": {
+   "ts": "2026-12-24T19:59:42+09:00",
+   "ok": true,
+   "result": null
+  },
+  "감천항 주차장": {
+   "ts": "2026-12-24T19:59:44+09:00",
+   "ok": true,
+   "result": null
+  },
+  "대왕암공원, 동구": {
+   "ts": "2026-12-24T19:59:46+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 269837491,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 476518093,
+    "lat": "35.4923597",
+    "lon": "129.4401777",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.3750543179568698,
+    "addresstype": "park",
+    "name": "대왕암공원",
+    "display_name": "대왕암공원, 동구, 울산광역시, 대한민국",
+    "boundingbox": [
+     "35.4892069",
+     "35.4955529",
+     "129.4337840",
+     "129.4455904"
+    ]
+   }
+  },
+  "주전몽돌해변, 동구": {
+   "ts": "2026-12-24T19:59:47+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 271003794,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 569372446,
+    "lat": "35.5709849",
+    "lon": "129.4528065",
+    "category": "natural",
+    "type": "shingle",
+    "place_rank": 22,
+    "importance": 0.10673353551537344,
+    "addresstype": "shingle",
+    "name": "주전몽돌해변",
+    "display_name": "주전몽돌해변, 동구, 울산광역시, 대한민국",
+    "boundingbox": [
+     "35.5644222",
+     "35.5771459",
+     "129.4520922",
+     "129.4574582"
+    ]
+   }
+  },
+  "강동몽돌해변, 북구": {
+   "ts": "2026-12-24T19:59:48+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 267380436,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 568437411,
+    "lat": "35.6268459",
+    "lon": "129.4426249",
+    "category": "natural",
+    "type": "shingle",
+    "place_rank": 22,
+    "importance": 0.10673353551537344,
+    "addresstype": "shingle",
+    "name": "강동몽돌해변",
+    "display_name": "강동몽돌해변, 북구, 울산광역시, 대한민국",
+    "boundingbox": [
+     "35.6203161",
+     "35.6336403",
+     "129.4406610",
+     "129.4495850"
+    ]
+   }
+  },
+  "정자항, 북구": {
+   "ts": "2026-12-24T19:59:50+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 269996820,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 13047660715,
+    "lat": "35.6165664",
+    "lon": "129.4522459",
+    "category": "place",
+    "type": "locality",
+    "place_rank": 25,
+    "importance": 0.06673353551537346,
+    "addresstype": "locality",
+    "name": "정자항",
+    "display_name": "정자항, 북구, 울산광역시, 44233, 대한민국",
+    "boundingbox": [
+     "35.6065664",
+     "35.6265664",
+     "129.4422459",
+     "129.4622459"
+    ]
+   }
+  },
+  "꽃지해수욕장, 태안군": {
+   "ts": "2026-12-24T19:59:52+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223729209,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1136955607,
+    "lat": "36.4871024",
+    "lon": "126.3355443",
+    "category": "natural",
+    "type": "beach",
+    "place_rank": 22,
+    "importance": 0.10670416800183105,
+    "addresstype": "beach",
+    "name": "꽃지해수욕장",
+    "display_name": "꽃지해수욕장, 안면읍, 태안군, 충청남도, 대한민국",
+    "boundingbox": [
+     "36.4739647",
+     "36.5013280",
+     "126.3320616",
+     "126.3363588"
+    ]
+   },
+   "hold_over_1km": true,
+   "holdReason": "distance_over_1km"
+  },
+  "안면암, 태안군": {
+   "ts": "2026-12-24T19:59:53+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222912534,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 2625923058,
+    "lat": "36.5595288",
+    "lon": "126.3744362",
+    "category": "historic",
+    "type": "tomb",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "historic",
+    "name": "안면암",
+    "display_name": "안면암, 여수해길, 정당리, 태안군, 충청남도, 32160, 대한민국",
+    "boundingbox": [
+     "36.5594788",
+     "36.5595788",
+     "126.3743862",
+     "126.3744862"
+    ]
+   }
+  },
+  "삼봉해수욕장, 태안군": {
+   "ts": "2026-12-24T19:59:55+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222810060,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1363010550,
+    "lat": "36.5679718",
+    "lon": "126.3171779",
+    "category": "natural",
+    "type": "beach",
+    "place_rank": 22,
+    "importance": 0.10670416800183105,
+    "addresstype": "beach",
+    "name": "삼봉해수욕장",
+    "display_name": "삼봉해수욕장, 태안군, 충청남도, 대한민국",
+    "boundingbox": [
+     "36.5646230",
+     "36.5713484",
+     "126.3141972",
+     "126.3204682"
+    ]
+   }
+  },
+  "꽃지해수욕장 주차장, 태안군": {
+   "ts": "2026-12-24T19:59:56+09:00",
+   "ok": true,
+   "result": null
+  },
+  "꽃지해수욕장 주차장, 태안군 안면읍": {
+   "ts": "2026-12-24T19:59:58+09:00",
+   "ok": true,
+   "result": null
+  },
+  "꽃지해수욕장 주차장, 충남": {
+   "ts": "2026-12-24T20:00:00+09:00",
+   "ok": true,
+   "result": null
+  },
+  "꽃지해수욕장 주차장": {
+   "ts": "2026-12-24T20:00:01+09:00",
+   "ok": true,
+   "result": null
+  },
+  "호미곶 해맞이광장, 포항시 남구": {
+   "ts": "2026-12-24T20:00:03+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 271144819,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 12146020775,
+    "lat": "36.0760228",
+    "lon": "129.5660290",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 6.0380712596277065e-05,
+    "addresstype": "highway",
+    "name": "호미곶 해맞이광장",
+    "display_name": "호미곶 해맞이광장, 해맞이로, 호미곶면, 남구, 포항시, 경상북도, 37928, 대한민국",
+    "boundingbox": [
+     "36.0759728",
+     "36.0760728",
+     "129.5659790",
+     "129.5660790"
+    ]
+   }
+  },
+  "고래불해수욕장, 영덕군": {
+   "ts": "2026-12-24T20:00:05+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 271418004,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1262656200,
+    "lat": "36.5971965",
+    "lon": "129.4104581",
+    "category": "natural",
+    "type": "beach",
+    "place_rank": 22,
+    "importance": 0.10670666742961774,
+    "addresstype": "beach",
+    "name": "고래불해수욕장",
+    "display_name": "고래불해수욕장, 병곡리, 병곡면, 영덕군, 경상북도, 대한민국",
+    "boundingbox": [
+     "36.5951173",
+     "36.5994932",
+     "129.4094112",
+     "129.4138115"
+    ]
+   }
+  },
+  "영덕해맞이공원, 영덕군": {
+   "ts": "2026-12-24T20:00:06+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270654132,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1283821428,
+    "lat": "36.4273665",
+    "lon": "129.4352794",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.08003793621728844,
+    "addresstype": "park",
+    "name": "영덕해맞이공원",
+    "display_name": "영덕해맞이공원, 대탄리, 영덕읍, 영덕군, 경상북도, 대한민국",
+    "boundingbox": [
+     "36.4239967",
+     "36.4306936",
+     "129.4336447",
+     "129.4357641"
+    ]
+   }
+  },
+  "영덕대게타운거리, 영덕군": {
+   "ts": "2026-12-24T20:00:07+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영덕대게타운거리, 영덕군 강구면": {
+   "ts": "2026-12-24T20:00:09+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영덕대게타운거리, 경북": {
+   "ts": "2026-12-24T20:01:35+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영덕대게타운거리": {
+   "ts": "2026-12-24T20:01:37+09:00",
+   "ok": true,
+   "result": null
+  },
+  "아우라지, 정선군": {
+   "ts": "2026-12-24T20:01:39+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270275301,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 4693461948,
+    "lat": "37.4728673",
+    "lon": "128.7221084",
+    "category": "railway",
+    "type": "station",
+    "place_rank": 30,
+    "importance": 0.2853231881743613,
+    "addresstype": "railway",
+    "name": "아우라지",
+    "display_name": "아우라지, 서동로, 여량리, 여량면, 정선군, 강원특별자치도, 26106, 대한민국",
+    "boundingbox": [
+     "37.4678673",
+     "37.4778673",
+     "128.7171084",
+     "128.7271084"
+    ]
+   }
+  },
+  "동강전망자연휴양림, 정선군": {
+   "ts": "2026-12-24T20:01:40+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 271247192,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1230753633,
+    "lat": "37.2605176",
+    "lon": "128.6082246",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.08004500114442661,
+    "addresstype": "park",
+    "name": "동강전망자연휴양림",
+    "display_name": "동강전망자연휴양림, 운치리, 신동읍, 정선군, 강원특별자치도, 대한민국",
+    "boundingbox": [
+     "37.2596424",
+     "37.2615636",
+     "128.6070353",
+     "128.6091810"
+    ]
+   }
+  },
+  "청령포, 영월군": {
+   "ts": "2026-12-24T20:01:42+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 435154367,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 4767326624,
+    "lat": "37.1707531",
+    "lon": "128.4496599",
+    "category": "railway",
+    "type": "service_station",
+    "place_rank": 30,
+    "importance": 0.2782362227145218,
+    "addresstype": "railway",
+    "name": "청령포",
+    "display_name": "청령포, 하송로, 하송리, 영월읍, 영월군, 강원특별자치도, 26239, 대한민국",
+    "boundingbox": [
+     "37.1707031",
+     "37.1708031",
+     "128.4496099",
+     "128.4497099"
+    ]
+   }
+  },
+  "별마로천문대, 영월군": {
+   "ts": "2026-12-24T20:01:43+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270329950,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 368928003,
+    "lat": "37.1933930",
+    "lon": "128.4954750",
+    "category": "tourism",
+    "type": "observatory",
+    "place_rank": 30,
+    "importance": 3.780193789573537e-05,
+    "addresstype": "tourism",
+    "name": "별마로천문대",
+    "display_name": "별마로천문대, 동강로, 덕포리, 영월읍, 영월군, 강원특별자치도, 26223, 대한민국",
+    "boundingbox": [
+     "37.1933430",
+     "37.1934430",
+     "128.4954250",
+     "128.4955250"
+    ]
+   },
+   "hold": "osm_off_road_parking_not_found"
+  },
+  "한담해변, 제주시": {
+   "ts": "2026-12-24T20:01:44+09:00",
+   "ok": true,
+   "result": null
+  },
+  "한담해변, 제주시 애월읍": {
+   "ts": "2026-12-24T20:01:46+09:00",
+   "ok": true,
+   "result": null
+  },
+  "한담해변, 제주": {
+   "ts": "2026-12-24T20:01:48+09:00",
+   "ok": true,
+   "result": null
+  },
+  "한담해변": {
+   "ts": "2026-12-24T20:01:49+09:00",
+   "ok": true,
+   "result": null
+  },
+  "곽지해수욕장, 제주시": {
+   "ts": "2026-12-24T20:01:51+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 224195077,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 10694705456,
+    "lat": "33.4559612",
+    "lon": "126.3065032",
+    "category": "emergency",
+    "type": "phone",
+    "place_rank": 30,
+    "importance": 5.871900511172682e-05,
+    "addresstype": "emergency",
+    "name": "곽지해수욕장",
+    "display_name": "곽지해수욕장, 28, 제주올레길15코스, 곽지리, 애월읍, 제주시, 제주특별자치도, 63034, 대한민국",
+    "boundingbox": [
+     "33.4559112",
+     "33.4560112",
+     "126.3064532",
+     "126.3065532"
+    ]
+   }
+  },
+  "협재해수욕장, 제주시": {
+   "ts": "2026-12-24T20:01:52+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223999409,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 368950786,
+    "lat": "33.3951120",
+    "lon": "126.2402796",
+    "category": "natural",
+    "type": "beach",
+    "place_rank": 22,
+    "importance": 0.13618373728802152,
+    "addresstype": "beach",
+    "name": "협재해수욕장",
+    "display_name": "협재해수욕장, 협재리, 한림읍, 제주시, 제주특별자치도, 63011, 대한민국",
+    "boundingbox": [
+     "33.3950620",
+     "33.3951620",
+     "126.2402296",
+     "126.2403296"
+    ]
+   }
+  },
+  "수월봉, 제주시": {
+   "ts": "2026-12-24T20:01:53+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 224508343,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 3778001599,
+    "lat": "33.2945665",
+    "lon": "126.1632411",
+    "category": "natural",
+    "type": "peak",
+    "place_rank": 18,
+    "importance": 0.16005871900511176,
+    "addresstype": "peak",
+    "name": "수월봉(노꼬물오름)",
+    "display_name": "수월봉(노꼬물오름), 제주시, 제주특별자치도, 63008, 대한민국",
+    "boundingbox": [
+     "33.2945165",
+     "33.2946165",
+     "126.1631911",
+     "126.1632911"
+    ]
+   }
+  },
+  "원통버스터미널, 인제군": {
+   "ts": "2026-12-24T20:01:55+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270024531,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 4488351091,
+    "lat": "38.1232856",
+    "lon": "128.2029165",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 4.5001144426596745e-05,
+    "addresstype": "highway",
+    "name": "원통버스터미널 원통시외버스터미널",
+    "display_name": "원통버스터미널 원통시외버스터미널, 원통로177번길, 원통리, 북면, 인제군, 강원특별자치도, 24612, 대한민국",
+    "boundingbox": [
+     "38.1232356",
+     "38.1233356",
+     "128.2028665",
+     "128.2029665"
+    ]
+   }
+  },
+  "미시령옛길, 고성군": {
+   "ts": "2026-12-24T20:01:57+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 271466754,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1342359371,
+    "lat": "38.2070604",
+    "lon": "128.4895885",
+    "category": "highway",
+    "type": "tertiary",
+    "place_rank": 26,
+    "importance": 0.053370834668497714,
+    "addresstype": "tertiary",
+    "name": "미시령옛길",
+    "display_name": "미시령옛길, 원암리, 토성면, 고성군, 강원특별자치도, 24768, 대한민국",
+    "boundingbox": [
+     "38.2068667",
+     "38.2096893",
+     "128.4859507",
+     "128.4940412"
+    ]
+   }
+  },
+  "영랑호, 속초시": {
+   "ts": "2026-12-24T20:01:58+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270203800,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 7143200,
+    "lat": "38.2174045",
+    "lon": "128.5805088",
+    "category": "water",
+    "type": "lagoon",
+    "place_rank": 22,
+    "importance": 0.10672120469977872,
+    "addresstype": "lagoon",
+    "name": "영랑호",
+    "display_name": "영랑호, 속초시, 강원특별자치도, 대한민국",
+    "boundingbox": [
+     "38.2122266",
+     "38.2226417",
+     "128.5668979",
+     "128.5906837"
+    ]
+   }
+  },
+  "속초관광수산시장, 속초시": {
+   "ts": "2026-12-24T20:01:59+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 268576153,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1306387160,
+    "lat": "38.2047700",
+    "lon": "128.5897997",
+    "category": "amenity",
+    "type": "marketplace",
+    "place_rank": 30,
+    "importance": 5.453803311203201e-05,
+    "addresstype": "amenity",
+    "name": "속초관광수산시장",
+    "display_name": "속초관광수산시장, 중앙시장로, 중앙동, 금호동, 속초시, 강원특별자치도, 24832, 대한민국",
+    "boundingbox": [
+     "38.2038197",
+     "38.2057216",
+     "128.5886420",
+     "128.5915039"
+    ]
+   }
+  },
+  "주문진수산시장, 강릉시": {
+   "ts": "2026-12-24T20:02:01+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270058026,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 9295645786,
+    "lat": "37.8899920",
+    "lon": "128.8282500",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 6.204852368958599e-05,
+    "addresstype": "highway",
+    "name": "주문진수산시장",
+    "display_name": "주문진수산시장, 해안로, 주문진읍, 강릉시, 강원특별자치도, 25411, 대한민국",
+    "boundingbox": [
+     "37.8899420",
+     "37.8900420",
+     "128.8282000",
+     "128.8283000"
+    ]
+   }
+  },
+  "정동진역, 강릉시": {
+   "ts": "2026-12-24T20:02:02+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270576104,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 4292242739,
+    "lat": "37.6918304",
+    "lon": "129.0325076",
+    "category": "railway",
+    "type": "station",
+    "place_rank": 30,
+    "importance": 0.41300133700796254,
+    "addresstype": "railway",
+    "name": "정동진",
+    "display_name": "정동진, 정동역길, 강동면, 강릉시, 강원특별자치도, 25631, 대한민국",
+    "boundingbox": [
+     "37.6868304",
+     "37.6968304",
+     "129.0275076",
+     "129.0375076"
+    ]
+   }
+  },
+  "사근진해변, 강릉시": {
+   "ts": "2026-12-24T20:02:04+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270340150,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 2375891382,
+    "lat": "37.8128204",
+    "lon": "128.8987427",
+    "category": "natural",
+    "type": "beach",
+    "place_rank": 22,
+    "importance": 0.10672871519035627,
+    "addresstype": "beach",
+    "name": "사근진해변",
+    "display_name": "사근진해변, 경포동, 강릉시, 강원특별자치도, 25459, 대한민국",
+    "boundingbox": [
+     "37.8127704",
+     "37.8128704",
+     "128.8986927",
+     "128.8987927"
+    ]
+   }
+  },
+  "안목해변, 강릉시": {
+   "ts": "2026-12-24T20:02:05+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 271417619,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 9295646025,
+    "lat": "37.7735690",
+    "lon": "128.9453880",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 6.204852368958599e-05,
+    "addresstype": "highway",
+    "name": "안목해변",
+    "display_name": "안목해변, 창해로, 송정동, 강릉시, 강원특별자치도, 25556, 대한민국",
+    "boundingbox": [
+     "37.7735190",
+     "37.7736190",
+     "128.9453380",
+     "128.9454380"
+    ]
+   }
+  },
+  "도담삼봉관광지, 단양군": {
+   "ts": "2026-12-24T20:02:07+09:00",
+   "ok": true,
+   "result": null
+  },
+  "도담삼봉관광지, 단양군 매포읍": {
+   "ts": "2026-12-24T20:02:08+09:00",
+   "ok": true,
+   "result": null
+  },
+  "도담삼봉관광지, 충북": {
+   "ts": "2026-12-24T20:02:10+09:00",
+   "ok": true,
+   "result": null
+  },
+  "도담삼봉관광지": {
+   "ts": "2026-12-24T20:02:11+09:00",
+   "ok": true,
+   "result": null
+  },
+  "보발재, 단양군": {
+   "ts": "2026-12-24T20:02:13+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270095683,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 9561040753,
+    "lat": "37.0338330",
+    "lon": "128.4716759",
+    "category": "natural",
+    "type": "saddle",
+    "place_rank": 22,
+    "importance": 0.10670666742961774,
+    "addresstype": "saddle",
+    "name": "보발재",
+    "display_name": "보발재, 백자리, 단양군, 충청북도, 27022, 대한민국",
+    "boundingbox": [
+     "37.0337830",
+     "37.0338830",
+     "128.4716259",
+     "128.4717259"
+    ]
+   }
+  },
+  "사인암, 단양군": {
+   "ts": "2026-12-24T20:02:15+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270366253,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 8865790517,
+    "lat": "36.8948438",
+    "lon": "128.3409803",
+    "category": "tourism",
+    "type": "attraction",
+    "place_rank": 30,
+    "importance": 4.0000762951049326e-05,
+    "addresstype": "tourism",
+    "name": "사인암",
+    "display_name": "사인암, 사인암길, 사인암리, 단양군, 충청북도, 27028, 대한민국",
+    "boundingbox": [
+     "36.8947938",
+     "36.8948938",
+     "128.3409303",
+     "128.3410303"
+    ]
+   }
+  },
+  "단양구경시장, 단양군": {
+   "ts": "2026-12-24T20:02:17+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 272768698,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 472874334,
+    "lat": "36.9828021",
+    "lon": "128.3698925",
+    "category": "amenity",
+    "type": "marketplace",
+    "place_rank": 30,
+    "importance": 4.0000762951049326e-05,
+    "addresstype": "amenity",
+    "name": "단양구경시장",
+    "display_name": "단양구경시장, 31, 도전5길, 단양읍, 단양군, 충청북도, 27011, 대한민국",
+    "boundingbox": [
+     "36.9821918",
+     "36.9834099",
+     "128.3696100",
+     "128.3701809"
+    ]
+   }
+  },
+  "무창포해수욕장, 보령시": {
+   "ts": "2026-12-24T20:02:18+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 220580894,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 368950951,
+    "lat": "36.2447836",
+    "lon": "126.5360642",
+    "category": "natural",
+    "type": "beach",
+    "place_rank": 22,
+    "importance": 0.10672182269016553,
+    "addresstype": "beach",
+    "name": "무창포해수욕장",
+    "display_name": "무창포해수욕장, 관당리, 보령시, 충청남도, 대한민국",
+    "boundingbox": [
+     "36.2447336",
+     "36.2448336",
+     "126.5360142",
+     "126.5361142"
+    ]
+   }
+  },
+  "대천해수욕장, 보령시": {
+   "ts": "2026-12-24T20:02:20+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223042229,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 591698660,
+    "lat": "36.3113395",
+    "lon": "126.5127201",
+    "category": "natural",
+    "type": "beach",
+    "place_rank": 22,
+    "importance": 0.22489365626900393,
+    "addresstype": "beach",
+    "name": "대천해수욕장",
+    "display_name": "대천해수욕장, 보령시, 충청남도, 대한민국",
+    "boundingbox": [
+     "36.2999617",
+     "36.3225313",
+     "126.5043830",
+     "126.5182330"
+    ]
+   }
+  },
+  "대천항수산시장, 보령시": {
+   "ts": "2026-12-24T20:02:21+09:00",
+   "ok": true,
+   "result": null
+  },
+  "대천항수산시장, 충남": {
+   "ts": "2026-12-24T20:02:22+09:00",
+   "ok": true,
+   "result": null
+  },
+  "대천항수산시장": {
+   "ts": "2026-12-24T20:02:23+09:00",
+   "ok": true,
+   "result": null
+  },
+  "성주산자연휴양림, 보령시": {
+   "ts": "2026-12-24T20:02:25+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223647915,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1204236499,
+    "lat": "36.3349176",
+    "lon": "126.6674061",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.08005515602349886,
+    "addresstype": "park",
+    "name": "성주산자연휴양림",
+    "display_name": "성주산자연휴양림, 성주면, 보령시, 충청남도, 대한민국",
+    "boundingbox": [
+     "36.3308142",
+     "36.3390249",
+     "126.6544461",
+     "126.6738760"
+    ]
+   }
+  },
+  "안동하회마을, 안동시": {
+   "ts": "2026-12-24T20:02:27+09:00",
+   "ok": true,
+   "result": null
+  },
+  "안동하회마을, 안동시 풍천면": {
+   "ts": "2026-12-24T20:02:28+09:00",
+   "ok": true,
+   "result": null
+  },
+  "안동하회마을, 경북": {
+   "ts": "2026-12-24T20:02:30+09:00",
+   "ok": true,
+   "result": null
+  },
+  "안동하회마을": {
+   "ts": "2026-12-24T20:02:31+09:00",
+   "ok": true,
+   "result": null
+  },
+  "부용대, 안동시": {
+   "ts": "2026-12-24T20:02:33+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 271377312,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 908177349,
+    "lat": "36.5428308",
+    "lon": "128.5164318",
+    "category": "tourism",
+    "type": "viewpoint",
+    "place_rank": 30,
+    "importance": 5.869459067669211e-05,
+    "addresstype": "tourism",
+    "name": "부용대 (Buyongdae Cliff)",
+    "display_name": "부용대 (Buyongdae Cliff), 광덕솔밭길, 하회리, 안동시, 경상북도, 36760, 대한민국",
+    "boundingbox": [
+     "36.5427808",
+     "36.5428808",
+     "128.5163818",
+     "128.5164818"
+    ]
+   }
+  },
+  "도산서원, 안동시": {
+   "ts": "2026-12-24T20:02:35+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 429640851,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 313680336,
+    "lat": "36.7272204",
+    "lon": "128.8435309",
+    "category": "historic",
+    "type": "heritage",
+    "place_rank": 30,
+    "importance": 0.3367302927095036,
+    "addresstype": "historic",
+    "name": "도산서원",
+    "display_name": "도산서원, 의촌길, 의촌리, 안동시, 경상북도, 36604, 대한민국",
+    "boundingbox": [
+     "36.7266790",
+     "36.7276696",
+     "128.8431109",
+     "128.8439338"
+    ]
+   }
+  },
+  "안동호 선성수상길, 안동시": {
+   "ts": "2026-12-24T20:02:36+09:00",
+   "ok": true,
+   "result": null
+  },
+  "안동호 선성수상길, 안동시 도산면": {
+   "ts": "2026-12-24T20:02:37+09:00",
+   "ok": true,
+   "result": null
+  },
+  "안동호 선성수상길, 경북": {
+   "ts": "2026-12-24T20:02:39+09:00",
+   "ok": true,
+   "result": null
+  },
+  "안동호 선성수상길": {
+   "ts": "2026-12-24T20:02:41+09:00",
+   "ok": true,
+   "result": null
+  },
+  "거북선대교, 여수시": {
+   "ts": "2026-12-24T20:02:42+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 224488526,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 165039247,
+    "lat": "34.7339578",
+    "lon": "127.7485125",
+    "category": "highway",
+    "type": "primary",
+    "place_rank": 26,
+    "importance": 0.05339196078431369,
+    "addresstype": "primary",
+    "name": "거북선대교",
+    "display_name": "거북선대교, 중앙동, 우두리, 여수시, 전남광주통합특별시, 59746, 대한민국",
+    "boundingbox": [
+     "34.7307129",
+     "34.7371985",
+     "127.7474776",
+     "127.7495675"
+    ]
+   }
+  },
+  "백리섬섬길, 여수시": {
+   "ts": "2026-12-24T20:02:44+09:00",
+   "ok": true,
+   "result": null
+  },
+  "백리섬섬길, 여수시 화정면": {
+   "ts": "2026-12-24T20:02:45+09:00",
+   "ok": true,
+   "result": null
+  },
+  "백리섬섬길, 전남광주통합특별시": {
+   "ts": "2026-12-24T20:02:47+09:00",
+   "ok": true,
+   "result": null
+  },
+  "백리섬섬길": {
+   "ts": "2026-12-24T20:02:48+09:00",
+   "ok": true,
+   "result": null
+  },
+  "향일암, 여수시": {
+   "ts": "2026-12-24T20:02:50+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 224204293,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1304265380,
+    "lat": "34.5915967",
+    "lon": "127.8038089",
+    "category": "amenity",
+    "type": "place_of_worship",
+    "place_rank": 30,
+    "importance": 0.1679799034751623,
+    "addresstype": "amenity",
+    "name": "향일암",
+    "display_name": "향일암, 금오산 등산로, 율림리, 여수시, 전남광주통합특별시, 대한민국",
+    "boundingbox": [
+     "34.5915260",
+     "34.5916673",
+     "127.8037351",
+     "127.8038827"
+    ]
+   }
+  },
+  "이순신광장 공영주차장, 여수시": {
+   "ts": "2026-12-24T20:02:51+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 221120667,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 10711700863,
+    "lat": "34.7394476",
+    "lon": "127.7364569",
+    "category": "amenity",
+    "type": "parking",
+    "place_rank": 30,
+    "importance": 5.862745098034665e-05,
+    "addresstype": "amenity",
+    "name": "이순신광장 공영주차장",
+    "display_name": "이순신광장 공영주차장, 선어시장길, 중앙동, 여수시, 전남광주통합특별시, 59735, 대한민국",
+    "boundingbox": [
+     "34.7393976",
+     "34.7394976",
+     "127.7364069",
+     "127.7365069"
+    ]
+   }
+  },
+  "마시안해변, 영종구": {
+   "ts": "2026-12-24T20:02:52+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223418814,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 243684552,
+    "lat": "37.4276103",
+    "lon": "126.4186504",
+    "category": "natural",
+    "type": "beach",
+    "place_rank": 22,
+    "importance": 0.10673795147631035,
+    "addresstype": "beach",
+    "name": "마시안해변",
+    "display_name": "마시안해변, 덕교동, 용유동, 영종구, 인천광역시, 대한민국",
+    "boundingbox": [
+     "37.4222604",
+     "37.4319442",
+     "126.4163231",
+     "126.4200478"
+    ]
+   }
+  },
+  "하나개해수욕장, 영종구": {
+   "ts": "2026-12-24T20:02:54+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223561895,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 2420669225,
+    "lat": "37.3851944",
+    "lon": "126.4123687",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 7.128480964365632e-05,
+    "addresstype": "highway",
+    "name": "하나개해수욕장",
+    "display_name": "하나개해수욕장, 하나개로, 무의동, 용유동, 영종구, 인천광역시, 22387, 대한민국",
+    "boundingbox": [
+     "37.3851444",
+     "37.3852444",
+     "126.4123187",
+     "126.4124187"
+    ]
+   }
+  },
+  "소무의도, 영종구": {
+   "ts": "2026-12-24T20:02:55+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223523310,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 894079002,
+    "lat": "37.3727949",
+    "lon": "126.4431843",
+    "category": "place",
+    "type": "islet",
+    "place_rank": 20,
+    "importance": 0.13340461814297702,
+    "addresstype": "islet",
+    "name": "소무의도",
+    "display_name": "소무의도, 용유동, 영종구, 인천광역시, 대한민국",
+    "boundingbox": [
+     "37.3703983",
+     "37.3751888",
+     "126.4400688",
+     "126.4466574"
+    ]
+   }
+  },
+  "영종도 공영주차장, 영종구": {
+   "ts": "2026-12-24T20:02:57+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영종도 공영주차장, 인천": {
+   "ts": "2026-12-24T20:02:59+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영종도 공영주차장": {
+   "ts": "2026-12-24T20:03:00+09:00",
+   "ok": true,
+   "result": null
+  },
+  "백제불교최초도래지 정문주차장, 영광군": {
+   "ts": "2026-12-24T20:03:02+09:00",
+   "ok": true,
+   "result": null
+  },
+  "백제불교최초도래지 정문주차장, 영광군 법성면": {
+   "ts": "2026-12-24T20:03:03+09:00",
+   "ok": true,
+   "result": null
+  },
+  "백제불교최초도래지 정문주차장, 전남광주통합특별시": {
+   "ts": "2026-12-24T20:03:05+09:00",
+   "ok": true,
+   "result": null
+  },
+  "백제불교최초도래지 정문주차장": {
+   "ts": "2026-12-24T20:03:07+09:00",
+   "ok": true,
+   "result": null
+  },
+  "계마항, 영광군": {
+   "ts": "2026-12-24T20:03:08+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 225284006,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 5895971243,
+    "lat": "35.3896001",
+    "lon": "126.4068793",
+    "category": "amenity",
+    "type": "ferry_terminal",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "amenity",
+    "name": "계마항",
+    "display_name": "계마항, 가마미로, 계마리, 홍농읍, 영광군, 전남광주통합특별시, 57004, 대한민국",
+    "boundingbox": [
+     "35.3895501",
+     "35.3896501",
+     "126.4068293",
+     "126.4069293"
+    ]
+   }
+  },
+  "모래미해변, 영광군": {
+   "ts": "2026-12-24T20:03:10+09:00",
+   "ok": true,
+   "result": null
+  },
+  "모래미해변, 영광군 백수읍": {
+   "ts": "2026-12-24T20:03:11+09:00",
+   "ok": true,
+   "result": null
+  },
+  "모래미해변, 전남광주통합특별시": {
+   "ts": "2026-12-24T20:03:13+09:00",
+   "ok": true,
+   "result": null
+  },
+  "모래미해변": {
+   "ts": "2026-12-24T20:03:15+09:00",
+   "ok": true,
+   "result": null
+  },
+  "백수읍사무소, 영광군": {
+   "ts": "2026-12-24T20:03:16+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223361753,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 624631333,
+    "lat": "35.2832533",
+    "lon": "126.4207058",
+    "category": "office",
+    "type": "government",
+    "place_rank": 30,
+    "importance": 4.0000762951049326e-05,
+    "addresstype": "office",
+    "name": "백수읍사무소",
+    "display_name": "백수읍사무소, 13, 천마길, 천마리, 백수읍, 영광군, 전남광주통합특별시, 57028, 대한민국",
+    "boundingbox": [
+     "35.2831556",
+     "35.2833428",
+     "126.4205806",
+     "126.4208775"
+    ]
+   }
+  },
+  "신륵사, 여주시": {
+   "ts": "2026-12-24T20:03:18+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223279750,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 2632031838,
+    "lat": "37.2976273",
+    "lon": "127.6615659",
+    "category": "amenity",
+    "type": "place_of_worship",
+    "place_rank": 30,
+    "importance": 0.2924747081334101,
+    "addresstype": "amenity",
+    "name": "신륵사",
+    "display_name": "신륵사, 73, 신륵사길, 천송동, 여주시, 경기도, 12636, 대한민국",
+    "boundingbox": [
+     "37.2975773",
+     "37.2976773",
+     "127.6615159",
+     "127.6616159"
+    ]
+   }
+  },
+  "여주보 전망타워, 여주시": {
+   "ts": "2026-12-24T20:03:19+09:00",
+   "ok": true,
+   "result": null
+  },
+  "여주보 전망타워, 여주시 세종대왕면": {
+   "ts": "2026-12-24T20:03:21+09:00",
+   "ok": true,
+   "result": null
+  },
+  "여주보 전망타워, 경기": {
+   "ts": "2026-12-24T20:03:23+09:00",
+   "ok": true,
+   "result": null
+  },
+  "여주보 전망타워": {
+   "ts": "2026-12-24T20:03:24+09:00",
+   "ok": true,
+   "result": null
+  },
+  "당남리섬, 여주시": {
+   "ts": "2026-12-24T20:03:26+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 221865092,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 584120737,
+    "lat": "37.3954512",
+    "lon": "127.5430184",
+    "category": "place",
+    "type": "islet",
+    "place_rank": 20,
+    "importance": 0.13339021057450215,
+    "addresstype": "islet",
+    "name": "당남리섬",
+    "display_name": "당남리섬, 이포리, 여주시, 경기도, 대한민국",
+    "boundingbox": [
+     "37.3888088",
+     "37.4021110",
+     "127.5406909",
+     "127.5462377"
+    ]
+   }
+  },
+  "한강3경 이포대교주차장, 여주시": {
+   "ts": "2026-12-24T20:03:27+09:00",
+   "ok": true,
+   "result": null
+  },
+  "한강3경 이포대교주차장, 여주시 대신면": {
+   "ts": "2026-12-24T20:03:29+09:00",
+   "ok": true,
+   "result": null
+  },
+  "한강3경 이포대교주차장, 경기": {
+   "ts": "2026-12-24T20:03:31+09:00",
+   "ok": true,
+   "result": null
+  },
+  "한강3경 이포대교주차장": {
+   "ts": "2026-12-24T20:03:33+09:00",
+   "ok": true,
+   "result": null
+  },
+  "두물머리나루터, 양평군": {
+   "ts": "2026-12-24T20:03:34+09:00",
+   "ok": true,
+   "result": null
+  },
+  "두물머리나루터, 양평군 양서면": {
+   "ts": "2026-12-24T20:03:36+09:00",
+   "ok": true,
+   "result": null
+  },
+  "두물머리나루터, 경기": {
+   "ts": "2026-12-24T20:03:37+09:00",
+   "ok": true,
+   "result": null
+  },
+  "두물머리나루터": {
+   "ts": "2026-12-24T20:03:39+09:00",
+   "ok": true,
+   "result": null
+  },
+  "세미원, 양평군": {
+   "ts": "2026-12-24T20:03:40+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222220930,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 369875579,
+    "lat": "37.5387045",
+    "lon": "127.3226211",
+    "category": "leisure",
+    "type": "garden",
+    "place_rank": 25,
+    "importance": 0.07194870560319186,
+    "addresstype": "garden",
+    "name": "세미원",
+    "display_name": "세미원, 양서면, 양평군, 경기도, 대한민국",
+    "boundingbox": [
+     "37.5362872",
+     "37.5411898",
+     "127.3207763",
+     "127.3246441"
+    ]
+   }
+  },
+  "국립중미산자연휴양림, 양평군": {
+   "ts": "2026-12-24T20:03:42+09:00",
+   "ok": true,
+   "result": null
+  },
+  "국립중미산자연휴양림, 양평군 옥천면": {
+   "ts": "2026-12-24T20:03:43+09:00",
+   "ok": true,
+   "result": null
+  },
+  "국립중미산자연휴양림, 경기": {
+   "ts": "2026-12-24T20:03:45+09:00",
+   "ok": true,
+   "result": null
+  },
+  "국립중미산자연휴양림": {
+   "ts": "2026-12-24T20:03:47+09:00",
+   "ok": true,
+   "result": null
+  },
+  "왕창2리마을회관, 양평군": {
+   "ts": "2026-12-24T20:03:48+09:00",
+   "ok": true,
+   "result": null
+  },
+  "왕창2리마을회관, 양평군 강하면": {
+   "ts": "2026-12-24T20:03:49+09:00",
+   "ok": true,
+   "result": null
+  },
+  "왕창2리마을회관, 경기": {
+   "ts": "2026-12-24T20:03:51+09:00",
+   "ok": true,
+   "result": null
+  },
+  "왕창2리마을회관": {
+   "ts": "2026-12-24T20:03:52+09:00",
+   "ok": true,
+   "result": null
+  },
+  "신지대교휴게소, 완도군": {
+   "ts": "2026-12-24T20:03:54+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 224400350,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 6743708492,
+    "lat": "34.3344439",
+    "lon": "126.7554978",
+    "category": "highway",
+    "type": "rest_area",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "highway",
+    "name": "신지대교휴게소",
+    "display_name": "신지대교휴게소, 완도로, 완도읍, 완도군, 전남광주통합특별시, 59113, 대한민국",
+    "boundingbox": [
+     "34.3343939",
+     "34.3344939",
+     "126.7554478",
+     "126.7555478"
+    ]
+   }
+  },
+  "명사십리 오토캠핑장, 완도군": {
+   "ts": "2026-12-24T20:03:56+09:00",
+   "ok": true,
+   "result": null
+  },
+  "명사십리 오토캠핑장, 완도군 신지면": {
+   "ts": "2026-12-24T20:03:57+09:00",
+   "ok": true,
+   "result": null
+  },
+  "명사십리 오토캠핑장, 전남광주통합특별시": {
+   "ts": "2026-12-24T20:03:59+09:00",
+   "ok": true,
+   "result": null
+  },
+  "명사십리 오토캠핑장": {
+   "ts": "2026-12-24T20:04:01+09:00",
+   "ok": true,
+   "result": null
+  },
+  "동고해수욕장, 완도군": {
+   "ts": "2026-12-24T20:04:03+09:00",
+   "ok": true,
+   "result": null
+  },
+  "동고해수욕장, 완도군 신지면": {
+   "ts": "2026-12-24T20:04:04+09:00",
+   "ok": true,
+   "result": null
+  },
+  "동고해수욕장, 전남광주통합특별시": {
+   "ts": "2026-12-24T20:04:06+09:00",
+   "ok": true,
+   "result": null
+  },
+  "동고해수욕장": {
+   "ts": "2026-12-24T20:04:07+09:00",
+   "ok": true,
+   "result": null
+  },
+  "신지면사무소, 완도군": {
+   "ts": "2026-12-24T20:04:08+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223770796,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 7849148343,
+    "lat": "34.3347512",
+    "lon": "126.8271996",
+    "category": "amenity",
+    "type": "townhall",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "amenity",
+    "name": "신지면사무소",
+    "display_name": "신지면사무소, 11, 신지로549번길, 신지면, 완도군, 전남광주통합특별시, 59146, 대한민국",
+    "boundingbox": [
+     "34.3347012",
+     "34.3348012",
+     "126.8271496",
+     "126.8272496"
+    ]
+   }
+  },
+  "가례초등학교, 의령군": {
+   "ts": "2026-12-24T20:04:09+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 266996849,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 368938870,
+    "lat": "35.3329280",
+    "lon": "128.2465340",
+    "category": "amenity",
+    "type": "school",
+    "place_rank": 30,
+    "importance": 0.4114290048959136,
+    "addresstype": "amenity",
+    "name": "가례초등학교",
+    "display_name": "가례초등학교, 1037, 수성리, 의령군, 경상남도, 52137, 대한민국",
+    "boundingbox": [
+     "35.3328780",
+     "35.3329780",
+     "128.2464840",
+     "128.2465840"
+    ]
+   }
+  },
+  "가례교차로, 의령군": {
+   "ts": "2026-12-24T20:04:11+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270265439,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 414669181,
+    "lat": "35.3266655",
+    "lon": "128.2369121",
+    "category": "junction",
+    "type": "yes",
+    "place_rank": 30,
+    "importance": 4.0000762951049326e-05,
+    "addresstype": "junction",
+    "name": "가례교차로",
+    "display_name": "가례교차로, 의령대로, 가례리, 의령군, 경상남도, 52137, 대한민국",
+    "boundingbox": [
+     "35.3266155",
+     "35.3267155",
+     "128.2368621",
+     "128.2369621"
+    ]
+   }
+  },
+  "궁류면사무소, 의령군": {
+   "ts": "2026-12-24T20:04:12+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270009392,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 7838566964,
+    "lat": "35.4473492",
+    "lon": "128.2490300",
+    "category": "amenity",
+    "type": "townhall",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "amenity",
+    "name": "궁류면사무소",
+    "display_name": "궁류면사무소, 124, 궁류로, 궁류면, 의령군, 경상남도, 52112, 대한민국",
+    "boundingbox": [
+     "35.4472992",
+     "35.4473992",
+     "128.2489800",
+     "128.2490800"
+    ]
+   }
+  },
+  "의령군청, 의령군": {
+   "ts": "2026-12-24T20:04:14+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270390506,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1167479367,
+    "lat": "35.3221350",
+    "lon": "128.2615077",
+    "category": "amenity",
+    "type": "townhall",
+    "place_rank": 30,
+    "importance": 4.0000762951049326e-05,
+    "addresstype": "amenity",
+    "name": "의령군청",
+    "display_name": "의령군청, 충익로, 중동리, 의령군, 경상남도, 52140, 대한민국",
+    "boundingbox": [
+     "35.3219522",
+     "35.3223318",
+     "128.2612830",
+     "128.2619784"
+    ]
+   }
+  },
+  "통영대교, 통영시": {
+   "ts": "2026-12-24T20:04:15+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 269908033,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 199386695,
+    "lat": "34.8295463",
+    "lon": "128.4048347",
+    "category": "highway",
+    "type": "secondary",
+    "place_rank": 26,
+    "importance": 0.05338947508964672,
+    "addresstype": "secondary",
+    "name": "통영대교",
+    "display_name": "통영대교, 미수동, 남평리, 통영시, 경상남도, 53070, 대한민국",
+    "boundingbox": [
+     "34.8276057",
+     "34.8314868",
+     "128.4047725",
+     "128.4048969"
+    ]
+   }
+  },
+  "달아공원, 통영시": {
+   "ts": "2026-12-24T20:04:17+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 268006143,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1232832707,
+    "lat": "34.7687133",
+    "lon": "128.4001192",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.08005614175631338,
+    "addresstype": "park",
+    "name": "달아공원",
+    "display_name": "달아공원, 미남리, 통영시, 경상남도, 대한민국",
+    "boundingbox": [
+     "34.7683862",
+     "34.7692991",
+     "128.3997619",
+     "128.4008556"
+    ]
+   }
+  },
+  "도남관광단지, 통영시": {
+   "ts": "2026-12-24T20:04:19+09:00",
+   "ok": true,
+   "result": null
+  },
+  "도남관광단지, 경남": {
+   "ts": "2026-12-24T20:04:20+09:00",
+   "ok": true,
+   "result": null
+  },
+  "도남관광단지": {
+   "ts": "2026-12-24T20:04:22+09:00",
+   "ok": true,
+   "result": null
+  },
+  "통영대교, 경남": {
+   "ts": "2026-12-24T20:04:23+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 269448861,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 199386695,
+    "lat": "34.8295463",
+    "lon": "128.4048347",
+    "category": "highway",
+    "type": "secondary",
+    "place_rank": 26,
+    "importance": 0.05338947508964672,
+    "addresstype": "secondary",
+    "name": "통영대교",
+    "display_name": "통영대교, 미수동, 남평리, 통영시, 경상남도, 53070, 대한민국",
+    "boundingbox": [
+     "34.8276057",
+     "34.8314868",
+     "128.4047725",
+     "128.4048969"
+    ]
+   }
+  },
+  "순창메타세콰이어길, 순창군": {
+   "ts": "2026-12-24T20:04:25+09:00",
+   "ok": true,
+   "result": null
+  },
+  "순창메타세콰이어길, 순창군 팔덕면": {
+   "ts": "2026-12-24T20:04:26+09:00",
+   "ok": true,
+   "result": null
+  },
+  "순창메타세콰이어길, 전북특별자치도": {
+   "ts": "2026-12-24T20:04:28+09:00",
+   "ok": true,
+   "result": null
+  },
+  "순창메타세콰이어길": {
+   "ts": "2026-12-24T20:04:29+09:00",
+   "ok": true,
+   "result": null
+  },
+  "강천산군립공원 매표소, 순창군": {
+   "ts": "2026-12-24T20:04:31+09:00",
+   "ok": true,
+   "result": null
+  },
+  "강천산군립공원 매표소, 순창군 팔덕면": {
+   "ts": "2026-12-24T20:04:33+09:00",
+   "ok": true,
+   "result": null
+  },
+  "강천산군립공원 매표소, 전북특별자치도": {
+   "ts": "2026-12-24T20:04:34+09:00",
+   "ok": true,
+   "result": null
+  },
+  "강천산군립공원 매표소": {
+   "ts": "2026-12-24T20:04:36+09:00",
+   "ok": true,
+   "result": null
+  },
+  "강천제, 순창군": {
+   "ts": "2026-12-24T20:04:37+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 224139287,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1025502774,
+    "lat": "35.4033981",
+    "lon": "127.0827222",
+    "category": "water",
+    "type": "reservoir",
+    "place_rank": 20,
+    "importance": 0.1333733340962844,
+    "addresstype": "reservoir",
+    "name": "강천제",
+    "display_name": "강천제, 용산리, 팔덕면, 순창군, 전북특별자치도, 대한민국",
+    "boundingbox": [
+     "35.3975210",
+     "35.4093025",
+     "127.0779398",
+     "127.0884781"
+    ]
+   }
+  },
+  "팔덕면행정복지센터, 순창군": {
+   "ts": "2026-12-24T20:04:38+09:00",
+   "ok": true,
+   "result": null
+  },
+  "팔덕면행정복지센터, 순창군 팔덕면": {
+   "ts": "2026-12-24T20:04:40+09:00",
+   "ok": true,
+   "result": null
+  },
+  "팔덕면행정복지센터, 전북특별자치도": {
+   "ts": "2026-12-24T20:04:41+09:00",
+   "ok": true,
+   "result": null
+  },
+  "팔덕면행정복지센터": {
+   "ts": "2026-12-24T20:04:43+09:00",
+   "ok": true,
+   "result": null
+  },
+  "백범광장, 중구": {
+   "ts": "2026-12-24T20:04:44+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223080631,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 357821021,
+    "lat": "37.5557300",
+    "lon": "126.9799700",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 7.29800869763793e-05,
+    "addresstype": "highway",
+    "name": "백범광장",
+    "display_name": "백범광장, 소파로, 남창동, 회현동, 중구, 서울특별시, 04635, 대한민국",
+    "boundingbox": [
+     "37.5556800",
+     "37.5557800",
+     "126.9799200",
+     "126.9800200"
+    ]
+   }
+  },
+  "남산도서관 주차장, 용산구": {
+   "ts": "2026-12-24T20:04:46+09:00",
+   "ok": true,
+   "result": null
+  },
+  "남산도서관 주차장, 서울": {
+   "ts": "2026-12-24T20:04:47+09:00",
+   "ok": true,
+   "result": null
+  },
+  "남산도서관 주차장": {
+   "ts": "2026-12-24T20:04:49+09:00",
+   "ok": true,
+   "result": null
+  },
+  "노들섬, 용산구": {
+   "ts": "2026-12-24T20:04:51+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223468370,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 270343281,
+    "lat": "37.5175598",
+    "lon": "126.9585668",
+    "category": "amenity",
+    "type": "theatre",
+    "place_rank": 30,
+    "importance": 0.2521482229732802,
+    "addresstype": "amenity",
+    "name": "노들섬",
+    "display_name": "노들섬, 양녕로, 이촌동, 이촌2동, 용산구, 서울특별시, 04427, 대한민국",
+    "boundingbox": [
+     "37.5160320",
+     "37.5191678",
+     "126.9548503",
+     "126.9625421"
+    ]
+   }
+  },
+  "한강대교남단교차로, 동작구": {
+   "ts": "2026-12-24T20:04:52+09:00",
+   "ok": true,
+   "result": null
+  },
+  "한강대교남단교차로, 서울": {
+   "ts": "2026-12-24T20:04:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "한강대교남단교차로": {
+   "ts": "2026-12-24T20:04:55+09:00",
+   "ok": true,
+   "result": null
+  },
+  "와룡공원, 종로구": {
+   "ts": "2026-12-24T20:04:56+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223162785,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 607913399,
+    "lat": "37.5904159",
+    "lon": "126.9900889",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.31827171020639217,
+    "addresstype": "park",
+    "name": "와룡공원",
+    "display_name": "와룡공원, 192, 혜화동, 종로구, 서울특별시, 03063, 대한민국",
+    "boundingbox": [
+     "37.5892410",
+     "37.5917452",
+     "126.9882271",
+     "126.9918370"
+    ]
+   }
+  },
+  "하늘전망대, 종로구": {
+   "ts": "2026-12-24T20:04:58+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223501150,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 10216106608,
+    "lat": "37.6063786",
+    "lon": "126.9859090",
+    "category": "man_made",
+    "type": "tower",
+    "place_rank": 30,
+    "importance": 7.29800869763793e-05,
+    "addresstype": "man_made",
+    "name": "하늘전망대",
+    "display_name": "하늘전망대, 북악산로, 평창동, 종로구, 서울특별시, 02703, 대한민국",
+    "boundingbox": [
+     "37.6063286",
+     "37.6064286",
+     "126.9858590",
+     "126.9859590"
+    ]
+   }
+  },
+  "북악팔각정 주차장, 종로구": {
+   "ts": "2026-12-24T20:04:59+09:00",
+   "ok": true,
+   "result": null
+  },
+  "북악팔각정 주차장, 서울": {
+   "ts": "2026-12-24T20:05:01+09:00",
+   "ok": true,
+   "result": null
+  },
+  "북악팔각정 주차장": {
+   "ts": "2026-12-24T20:05:02+09:00",
+   "ok": true,
+   "result": null
+  },
+  "한성대학교, 성북구": {
+   "ts": "2026-12-24T20:05:05+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222836698,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 223434839,
+    "lat": "37.5821124",
+    "lon": "127.0105404",
+    "category": "amenity",
+    "type": "university",
+    "place_rank": 30,
+    "importance": 0.3863874290870923,
+    "addresstype": "amenity",
+    "name": "한성대학교",
+    "display_name": "한성대학교, 낙산길, e편한세상보문1단지아파트, 삼선동2가, 삼선동, 성북구, 서울특별시, 03093, 대한민국",
+    "boundingbox": [
+     "37.5807817",
+     "37.5836451",
+     "127.0084071",
+     "127.0122835"
+    ]
+   }
+  },
+  "서포면행정복지센터, 사천시": {
+   "ts": "2026-12-24T20:05:06+09:00",
+   "ok": true,
+   "result": null
+  },
+  "서포면행정복지센터, 사천시 서포면": {
+   "ts": "2026-12-24T20:05:08+09:00",
+   "ok": true,
+   "result": null
+  },
+  "서포면행정복지센터, 경남": {
+   "ts": "2026-12-24T20:05:09+09:00",
+   "ok": true,
+   "result": null
+  },
+  "서포면행정복지센터": {
+   "ts": "2026-12-24T20:05:11+09:00",
+   "ok": true,
+   "result": null
+  },
+  "삼천포항 공영주차장, 사천시": {
+   "ts": "2026-12-24T20:05:12+09:00",
+   "ok": true,
+   "result": null
+  },
+  "삼천포항 공영주차장, 경남": {
+   "ts": "2026-12-24T20:05:13+09:00",
+   "ok": true,
+   "result": null
+  },
+  "삼천포항 공영주차장": {
+   "ts": "2026-12-24T20:05:15+09:00",
+   "ok": true,
+   "result": null
+  },
+  "비토섬, 사천시": {
+   "ts": "2026-12-24T20:05:17+09:00",
+   "ok": true,
+   "result": null
+  },
+  "비토섬, 사천시 서포면": {
+   "ts": "2026-12-24T20:05:18+09:00",
+   "ok": true,
+   "result": null
+  },
+  "비토섬, 경남": {
+   "ts": "2026-12-24T20:05:20+09:00",
+   "ok": true,
+   "result": null
+  },
+  "비토섬": {
+   "ts": "2026-12-24T20:05:21+09:00",
+   "ok": true,
+   "result": null
+  },
+  "비토마을회관, 사천시": {
+   "ts": "2026-12-24T20:05:23+09:00",
+   "ok": true,
+   "result": null
+  },
+  "비토마을회관, 사천시 서포면": {
+   "ts": "2026-12-24T20:05:24+09:00",
+   "ok": true,
+   "result": null
+  },
+  "비토마을회관, 경남": {
+   "ts": "2026-12-24T20:05:26+09:00",
+   "ok": true,
+   "result": null
+  },
+  "비토마을회관": {
+   "ts": "2026-12-24T20:05:28+09:00",
+   "ok": true,
+   "result": null
+  },
+  "국립수목원, 포천시": {
+   "ts": "2026-12-24T20:05:29+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222611969,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 489293262,
+    "lat": "37.7532334",
+    "lon": "127.1628866",
+    "category": "leisure",
+    "type": "park",
+    "place_rank": 24,
+    "importance": 0.08005706797894252,
+    "addresstype": "park",
+    "name": "국립수목원",
+    "display_name": "국립수목원, 직동리, 포천시, 경기도, 대한민국",
+    "boundingbox": [
+     "37.7472952",
+     "37.7592942",
+     "127.1555550",
+     "127.1711607"
+    ]
+   }
+  },
+  "산정호수 하동주차장, 포천시": {
+   "ts": "2026-12-24T20:05:31+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222844263,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 13078147244,
+    "lat": "38.0656038",
+    "lon": "127.3156327",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 5.706797894250427e-05,
+    "addresstype": "highway",
+    "name": "산정호수.하동주차장",
+    "display_name": "산정호수.하동주차장, 산정호수로, 산정리, 포천시, 경기도, 11103, 대한민국",
+    "boundingbox": [
+     "38.0655538",
+     "38.0656538",
+     "127.3155827",
+     "127.3156827"
+    ]
+   }
+  },
+  "내촌IC, 포천시": {
+   "ts": "2026-12-24T20:05:32+09:00",
+   "ok": true,
+   "result": null
+  },
+  "내촌IC, 포천시 내촌면": {
+   "ts": "2026-12-24T20:05:34+09:00",
+   "ok": true,
+   "result": null
+  },
+  "내촌IC, 경기": {
+   "ts": "2026-12-24T20:05:37+09:00",
+   "ok": true,
+   "result": null
+  },
+  "내촌IC": {
+   "ts": "2026-12-24T20:05:38+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 271709667,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 5298950027,
+    "lat": "37.7895696",
+    "lon": "128.1439276",
+    "category": "highway",
+    "type": "motorway_junction",
+    "place_rank": 30,
+    "importance": 4.5001144426596745e-05,
+    "addresstype": "highway",
+    "name": "내촌IC",
+    "display_name": "내촌IC, 서울양양고속도로, 물걸리, 내촌면, 홍천군, 강원특별자치도, 25162, 대한민국",
+    "boundingbox": [
+     "37.7895196",
+     "37.7896196",
+     "128.1438776",
+     "128.1439776"
+    ]
+   }
+  },
+  "헤이리예술마을 주차장11, 파주시": {
+   "ts": "2026-12-24T20:05:40+09:00",
+   "ok": true,
+   "result": null
+  },
+  "헤이리예술마을 주차장11, 파주시 탄현면": {
+   "ts": "2026-12-24T20:05:42+09:00",
+   "ok": true,
+   "result": null
+  },
+  "헤이리예술마을 주차장11, 경기": {
+   "ts": "2026-12-24T20:05:43+09:00",
+   "ok": true,
+   "result": null
+  },
+  "헤이리예술마을 주차장11": {
+   "ts": "2026-12-24T20:05:44+09:00",
+   "ok": true,
+   "result": null
+  },
+  "임진각 평화누리 야외공연장, 파주시": {
+   "ts": "2026-12-24T20:05:46+09:00",
+   "ok": true,
+   "result": null
+  },
+  "임진각 평화누리 야외공연장, 파주시 문산읍": {
+   "ts": "2026-12-24T20:05:47+09:00",
+   "ok": true,
+   "result": null
+  },
+  "임진각 평화누리 야외공연장, 경기": {
+   "ts": "2026-12-24T20:05:49+09:00",
+   "ok": true,
+   "result": null
+  },
+  "임진각 평화누리 야외공연장": {
+   "ts": "2026-12-24T20:05:50+09:00",
+   "ok": true,
+   "result": null
+  },
+  "임진강역, 파주시": {
+   "ts": "2026-12-24T20:05:52+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223232299,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 3276829574,
+    "lat": "37.8889232",
+    "lon": "126.7473679",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 5.989394979777245e-05,
+    "addresstype": "highway",
+    "name": "임진강역",
+    "display_name": "임진강역, 자유로, 문산읍, 파주시, 경기도, 10818, 대한민국",
+    "boundingbox": [
+     "37.8888732",
+     "37.8889732",
+     "126.7473179",
+     "126.7474179"
+    ]
+   }
+  },
+  "양수대교, 남양주시": {
+   "ts": "2026-12-24T20:05:54+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223254804,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1068400368,
+    "lat": "37.5469978",
+    "lon": "127.3133411",
+    "category": "man_made",
+    "type": "bridge",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "man_made",
+    "name": "양수대교",
+    "display_name": "양수대교, 양수로, 조안면, 양수리, 양평군, 경기도, 12585, 대한민국",
+    "boundingbox": [
+     "37.5457316",
+     "37.5483096",
+     "127.3102459",
+     "127.3163861"
+    ]
+   }
+  },
+  "양수대교, 남양주시 조안면": {
+   "ts": "2026-12-24T20:05:55+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223254804,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1068400368,
+    "lat": "37.5469978",
+    "lon": "127.3133411",
+    "category": "man_made",
+    "type": "bridge",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "man_made",
+    "name": "양수대교",
+    "display_name": "양수대교, 양수로, 조안면, 양수리, 양평군, 경기도, 12585, 대한민국",
+    "boundingbox": [
+     "37.5457316",
+     "37.5483096",
+     "127.3102459",
+     "127.3163861"
+    ]
+   }
+  },
+  "양수대교, 경기": {
+   "ts": "2026-12-24T20:05:56+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222683193,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1068400368,
+    "lat": "37.5469978",
+    "lon": "127.3133411",
+    "category": "man_made",
+    "type": "bridge",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "man_made",
+    "name": "양수대교",
+    "display_name": "양수대교, 양수로, 조안면, 양수리, 양평군, 경기도, 12585, 대한민국",
+    "boundingbox": [
+     "37.5457316",
+     "37.5483096",
+     "127.3102459",
+     "127.3163861"
+    ]
+   }
+  },
+  "양수대교": {
+   "ts": "2026-12-24T20:05:58+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222683193,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1068400368,
+    "lat": "37.5469978",
+    "lon": "127.3133411",
+    "category": "man_made",
+    "type": "bridge",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "man_made",
+    "name": "양수대교",
+    "display_name": "양수대교, 양수로, 조안면, 양수리, 양평군, 경기도, 12585, 대한민국",
+    "boundingbox": [
+     "37.5457316",
+     "37.5483096",
+     "127.3102459",
+     "127.3163861"
+    ]
+   }
+  },
+  "물의정원 제2공영주차장, 남양주시": {
+   "ts": "2026-12-24T20:05:59+09:00",
+   "ok": true,
+   "result": null
+  },
+  "물의정원 제2공영주차장, 남양주시 조안면": {
+   "ts": "2026-12-24T20:06:01+09:00",
+   "ok": true,
+   "result": null
+  },
+  "물의정원 제2공영주차장, 경기": {
+   "ts": "2026-12-24T20:06:02+09:00",
+   "ok": true,
+   "result": null
+  },
+  "물의정원 제2공영주차장": {
+   "ts": "2026-12-24T20:06:04+09:00",
+   "ok": true,
+   "result": null
+  },
+  "샛터삼거리, 남양주시": {
+   "ts": "2026-12-24T20:06:05+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222849601,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 436685437,
+    "lat": "37.6623820",
+    "lon": "127.3701097",
+    "category": "highway",
+    "type": "traffic_signals",
+    "place_rank": 30,
+    "importance": 5.9190508888334745e-05,
+    "addresstype": "highway",
+    "name": "샛터삼거리",
+    "display_name": "샛터삼거리, 북한강로, 화도읍, 남양주시, 경기도, 12192, 대한민국",
+    "boundingbox": [
+     "37.6623320",
+     "37.6624320",
+     "127.3700597",
+     "127.3701597"
+    ]
+   },
+   "hold_over_1km": true,
+   "holdReason": "distance_over_1km"
+  },
+  "서종면사무소, 양평군": {
+   "ts": "2026-12-24T20:06:06+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 417211915,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 13836393858,
+    "lat": "37.6063936",
+    "lon": "127.3493424",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 5.9190508888334745e-05,
+    "addresstype": "highway",
+    "name": "서종면사무소",
+    "display_name": "서종면사무소, 북한강로, 문호리, 양평군, 경기도, 12194, 대한민국",
+    "boundingbox": [
+     "37.6063436",
+     "37.6064436",
+     "127.3492924",
+     "127.3493924"
+    ]
+   }
+  },
+  "미조초등학교, 남해군": {
+   "ts": "2026-12-24T20:06:09+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 269827019,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1414823845,
+    "lat": "34.7151897",
+    "lon": "128.0414623",
+    "category": "amenity",
+    "type": "school",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "amenity",
+    "name": "미조초등학교",
+    "display_name": "미조초등학교, 남해대로, 미조면, 남해군, 경상남도, 52442, 대한민국",
+    "boundingbox": [
+     "34.7147010",
+     "34.7159921",
+     "128.0409935",
+     "128.0419595"
+    ]
+   }
+  },
+  "물건리 방조어부림, 남해군": {
+   "ts": "2026-12-24T20:06:10+09:00",
+   "ok": true,
+   "result": null
+  },
+  "물건리 방조어부림, 남해군 삼동면": {
+   "ts": "2026-12-24T20:06:12+09:00",
+   "ok": true,
+   "result": null
+  },
+  "물건리 방조어부림, 경남": {
+   "ts": "2026-12-24T20:06:13+09:00",
+   "ok": true,
+   "result": null
+  },
+  "물건리 방조어부림": {
+   "ts": "2026-12-24T20:06:15+09:00",
+   "ok": true,
+   "result": null
+  },
+  "남면사무소, 남해군": {
+   "ts": "2026-12-24T20:06:16+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223345547,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 368903719,
+    "lat": "34.7715070",
+    "lon": "127.8867705",
+    "category": "amenity",
+    "type": "townhall",
+    "place_rank": 30,
+    "importance": 4.0000762951049326e-05,
+    "addresstype": "amenity",
+    "name": "남면사무소",
+    "display_name": "남면사무소, 778, 남서대로, 죽전리, 남면, 남해군, 경상남도, 52437, 대한민국",
+    "boundingbox": [
+     "34.7714570",
+     "34.7715570",
+     "127.8867205",
+     "127.8868205"
+    ]
+   }
+  },
+  "다랭이마을 제2주차장, 남해군": {
+   "ts": "2026-12-24T20:06:18+09:00",
+   "ok": true,
+   "result": null
+  },
+  "다랭이마을 제2주차장, 남해군 남면": {
+   "ts": "2026-12-24T20:06:19+09:00",
+   "ok": true,
+   "result": null
+  },
+  "다랭이마을 제2주차장, 경남": {
+   "ts": "2026-12-24T20:06:21+09:00",
+   "ok": true,
+   "result": null
+  },
+  "다랭이마을 제2주차장": {
+   "ts": "2026-12-24T20:06:22+09:00",
+   "ok": true,
+   "result": null
+  },
+  "구천동농협 하나로마트 구천지점, 무주군": {
+   "ts": "2026-12-24T20:06:23+09:00",
+   "ok": true,
+   "result": null
+  },
+  "구천동농협 하나로마트 구천지점, 무주군 설천면": {
+   "ts": "2026-12-24T20:06:25+09:00",
+   "ok": true,
+   "result": null
+  },
+  "구천동농협 하나로마트 구천지점, 전북특별자치도": {
+   "ts": "2026-12-24T20:06:26+09:00",
+   "ok": true,
+   "result": null
+  },
+  "구천동농협 하나로마트 구천지점": {
+   "ts": "2026-12-24T20:06:28+09:00",
+   "ok": true,
+   "result": null
+  },
+  "라제통문, 무주군": {
+   "ts": "2026-12-24T20:06:30+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223096909,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 783601528,
+    "lat": "35.9962459",
+    "lon": "127.7959966",
+    "category": "highway",
+    "type": "primary",
+    "place_rank": 26,
+    "importance": 0.05337333409628439,
+    "addresstype": "primary",
+    "name": "라제통문",
+    "display_name": "라제통문, 소천리, 설천면, 무주군, 전북특별자치도, 55549, 대한민국",
+    "boundingbox": [
+     "35.9961899",
+     "35.9962967",
+     "127.7957784",
+     "127.7962160"
+    ]
+   }
+  },
+  "무주덕유산리조트 관광곤도라, 무주군": {
+   "ts": "2026-12-24T20:06:31+09:00",
+   "ok": true,
+   "result": null
+  },
+  "무주덕유산리조트 관광곤도라, 무주군 설천면": {
+   "ts": "2026-12-24T20:06:33+09:00",
+   "ok": true,
+   "result": null
+  },
+  "무주덕유산리조트 관광곤도라, 전북특별자치도": {
+   "ts": "2026-12-24T20:06:35+09:00",
+   "ok": true,
+   "result": null
+  },
+  "무주덕유산리조트 관광곤도라": {
+   "ts": "2026-12-24T20:06:36+09:00",
+   "ok": true,
+   "result": null
+  },
+  "덕유산국립공원 탐방안내소, 무주군": {
+   "ts": "2026-12-24T20:06:38+09:00",
+   "ok": true,
+   "result": null
+  },
+  "덕유산국립공원 탐방안내소, 무주군 설천면": {
+   "ts": "2026-12-24T20:06:39+09:00",
+   "ok": true,
+   "result": null
+  },
+  "덕유산국립공원 탐방안내소, 전북특별자치도": {
+   "ts": "2026-12-24T20:06:41+09:00",
+   "ok": true,
+   "result": null
+  },
+  "덕유산국립공원 탐방안내소": {
+   "ts": "2026-12-24T20:06:42+09:00",
+   "ok": true,
+   "result": null
+  },
+  "산내면행정복지센터, 밀양시": {
+   "ts": "2026-12-24T20:06:43+09:00",
+   "ok": true,
+   "result": null
+  },
+  "산내면행정복지센터, 밀양시 산내면": {
+   "ts": "2026-12-24T20:06:45+09:00",
+   "ok": true,
+   "result": null
+  },
+  "산내면행정복지센터, 경남": {
+   "ts": "2026-12-24T20:06:46+09:00",
+   "ok": true,
+   "result": null
+  },
+  "산내면행정복지센터": {
+   "ts": "2026-12-24T20:06:48+09:00",
+   "ok": true,
+   "result": null
+  },
+  "얼음골 제1주차장, 밀양시": {
+   "ts": "2026-12-24T20:06:49+09:00",
+   "ok": true,
+   "result": null
+  },
+  "얼음골 제1주차장, 밀양시 산내면": {
+   "ts": "2026-12-24T20:06:50+09:00",
+   "ok": true,
+   "result": null
+  },
+  "얼음골 제1주차장, 경남": {
+   "ts": "2026-12-24T20:06:52+09:00",
+   "ok": true,
+   "result": null
+  },
+  "얼음골 제1주차장": {
+   "ts": "2026-12-24T20:06:54+09:00",
+   "ok": true,
+   "result": null
+  },
+  "운문재, 울주군": {
+   "ts": "2026-12-24T20:06:55+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 269698509,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 11137569231,
+    "lat": "35.6359620",
+    "lon": "129.0402952",
+    "category": "natural",
+    "type": "saddle",
+    "place_rank": 22,
+    "importance": 0.10670666742961774,
+    "addresstype": "saddle",
+    "name": "운문재",
+    "display_name": "운문재, 울주군, 울산광역시, 대한민국",
+    "boundingbox": [
+     "35.6359120",
+     "35.6360120",
+     "129.0402452",
+     "129.0403452"
+    ]
+   },
+   "hold_over_1km": true,
+   "holdReason": "distance_over_1km"
+  },
+  "국립운문산자연휴양림 주차장1, 청도군": {
+   "ts": "2026-12-24T20:06:57+09:00",
+   "ok": true,
+   "result": null
+  },
+  "국립운문산자연휴양림 주차장1, 청도군 운문면": {
+   "ts": "2026-12-24T20:06:58+09:00",
+   "ok": true,
+   "result": null
+  },
+  "국립운문산자연휴양림 주차장1, 경북": {
+   "ts": "2026-12-24T20:07:00+09:00",
+   "ok": true,
+   "result": null
+  },
+  "국립운문산자연휴양림 주차장1": {
+   "ts": "2026-12-24T20:07:01+09:00",
+   "ok": true,
+   "result": null
+  },
+  "소죽도공원, 창원시 진해구": {
+   "ts": "2026-12-24T20:07:03+09:00",
+   "ok": true,
+   "result": null
+  },
+  "소죽도공원, 경남": {
+   "ts": "2026-12-24T20:07:05+09:00",
+   "ok": true,
+   "result": null
+  },
+  "소죽도공원": {
+   "ts": "2026-12-24T20:07:06+09:00",
+   "ok": true,
+   "result": null
+  },
+  "어은부락마을회관, 창원시 진해구": {
+   "ts": "2026-12-24T20:07:08+09:00",
+   "ok": true,
+   "result": null
+  },
+  "어은부락마을회관, 경남": {
+   "ts": "2026-12-24T20:07:09+09:00",
+   "ok": true,
+   "result": null
+  },
+  "어은부락마을회관": {
+   "ts": "2026-12-24T20:07:11+09:00",
+   "ok": true,
+   "result": null
+  },
+  "웅천동행정복지센터, 창원시 진해구": {
+   "ts": "2026-12-24T20:07:13+09:00",
+   "ok": true,
+   "result": null
+  },
+  "웅천동행정복지센터, 경남": {
+   "ts": "2026-12-24T20:07:14+09:00",
+   "ok": true,
+   "result": null
+  },
+  "웅천동행정복지센터": {
+   "ts": "2026-12-24T20:07:16+09:00",
+   "ok": true,
+   "result": null
+  },
+  "와성마을회관, 창원시 진해구": {
+   "ts": "2026-12-24T20:07:17+09:00",
+   "ok": true,
+   "result": null
+  },
+  "와성마을회관, 경남": {
+   "ts": "2026-12-24T20:07:19+09:00",
+   "ok": true,
+   "result": null
+  },
+  "와성마을회관": {
+   "ts": "2026-12-24T20:07:20+09:00",
+   "ok": true,
+   "result": null
+  },
+  "마이산도립공원 남부주차장매표소, 진안군": {
+   "ts": "2026-12-24T20:07:22+09:00",
+   "ok": true,
+   "result": null
+  },
+  "마이산도립공원 남부주차장매표소, 진안군 마령면": {
+   "ts": "2026-12-24T20:07:23+09:00",
+   "ok": true,
+   "result": null
+  },
+  "마이산도립공원 남부주차장매표소, 전북특별자치도": {
+   "ts": "2026-12-24T20:07:25+09:00",
+   "ok": true,
+   "result": null
+  },
+  "마이산도립공원 남부주차장매표소": {
+   "ts": "2026-12-24T20:07:26+09:00",
+   "ok": true,
+   "result": null
+  },
+  "마이산관광단지 주차장, 진안군": {
+   "ts": "2026-12-24T20:07:28+09:00",
+   "ok": true,
+   "result": null
+  },
+  "마이산관광단지 주차장, 진안군 진안읍": {
+   "ts": "2026-12-24T20:07:30+09:00",
+   "ok": true,
+   "result": null
+  },
+  "마이산관광단지 주차장, 전북특별자치도": {
+   "ts": "2026-12-24T20:07:31+09:00",
+   "ok": true,
+   "result": null
+  },
+  "마이산관광단지 주차장": {
+   "ts": "2026-12-24T20:07:33+09:00",
+   "ok": true,
+   "result": null
+  },
+  "모래재휴게소, 진안군": {
+   "ts": "2026-12-24T20:07:34+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223848877,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 10840967876,
+    "lat": "35.8289793",
+    "lon": "127.3129438",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "highway",
+    "name": "모래재휴게소",
+    "display_name": "모래재휴게소, 모래재로, 세동리, 진안군, 전북특별자치도, 55416, 대한민국",
+    "boundingbox": [
+     "35.8289293",
+     "35.8290293",
+     "127.3128938",
+     "127.3129938"
+    ]
+   }
+  },
+  "수항보건진료소, 진안군": {
+   "ts": "2026-12-24T20:07:36+09:00",
+   "ok": true,
+   "result": null
+  },
+  "수항보건진료소, 진안군 부귀면": {
+   "ts": "2026-12-24T20:07:37+09:00",
+   "ok": true,
+   "result": null
+  },
+  "수항보건진료소, 전북특별자치도": {
+   "ts": "2026-12-24T20:07:39+09:00",
+   "ok": true,
+   "result": null
+  },
+  "수항보건진료소": {
+   "ts": "2026-12-24T20:07:40+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 270034919,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 7533946239,
+    "lat": "37.5596254",
+    "lon": "128.5634419",
+    "category": "amenity",
+    "type": "health_post",
+    "place_rank": 30,
+    "importance": 4.5001144426596745e-05,
+    "addresstype": "amenity",
+    "name": "수항보건진료소",
+    "display_name": "수항보건진료소, 924, 오대천로, 수항리, 진부면, 평창군, 강원특별자치도, 25337, 대한민국",
+    "boundingbox": [
+     "37.5595754",
+     "37.5596754",
+     "128.5633919",
+     "128.5634919"
+    ]
+   }
+  },
+  "송호해수욕장, 해남군": {
+   "ts": "2026-12-24T20:07:42+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 224181028,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 371126252,
+    "lat": "34.3132159",
+    "lon": "126.5196639",
+    "category": "natural",
+    "type": "beach",
+    "place_rank": 22,
+    "importance": 0.10670416800183105,
+    "addresstype": "beach",
+    "name": "송호해수욕장",
+    "display_name": "송호해수욕장, 송호리, 해남군, 전남광주통합특별시, 59065, 대한민국",
+    "boundingbox": [
+     "34.3131659",
+     "34.3132659",
+     "126.5196139",
+     "126.5197139"
+    ]
+   }
+  },
+  "땅끝전망대, 해남군": {
+   "ts": "2026-12-24T20:07:44+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222193378,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 2676713339,
+    "lat": "34.2948056",
+    "lon": "126.5249677",
+    "category": "historic",
+    "type": "monument",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "historic",
+    "name": "땅끝전망대",
+    "display_name": "땅끝전망대, 갈두산 등산로, 송호리, 해남군, 전남광주통합특별시, 59065, 대한민국",
+    "boundingbox": [
+     "34.2947556",
+     "34.2948556",
+     "126.5249177",
+     "126.5250177"
+    ]
+   }
+  },
+  "사구미해수욕장, 해남군": {
+   "ts": "2026-12-24T20:07:45+09:00",
+   "ok": true,
+   "result": null
+  },
+  "사구미해수욕장, 해남군 송지면": {
+   "ts": "2026-12-24T20:07:46+09:00",
+   "ok": true,
+   "result": null
+  },
+  "사구미해수욕장, 전남광주통합특별시": {
+   "ts": "2026-12-24T20:07:47+09:00",
+   "ok": true,
+   "result": null
+  },
+  "사구미해수욕장": {
+   "ts": "2026-12-24T20:07:49+09:00",
+   "ok": true,
+   "result": null
+  },
+  "송호해수욕장, 해남군 송지면": {
+   "ts": "2026-12-24T20:07:51+09:00",
+   "ok": true,
+   "result": null
+  },
+  "화개면사무소, 하동군": {
+   "ts": "2026-12-24T20:07:52+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 224255346,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1167643036,
+    "lat": "35.1939831",
+    "lon": "127.6270180",
+    "category": "office",
+    "type": "government",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "office",
+    "name": "화개면사무소",
+    "display_name": "화개면사무소, 쌍계로, 법하마을, 탑리, 화개면, 하동군, 경상남도, 52303, 대한민국",
+    "boundingbox": [
+     "35.1938625",
+     "35.1941036",
+     "127.6268350",
+     "127.6272011"
+    ]
+   }
+  },
+  "쌍계사주차장, 하동군": {
+   "ts": "2026-12-24T20:07:54+09:00",
+   "ok": true,
+   "result": null
+  },
+  "쌍계사주차장, 하동군 화개면": {
+   "ts": "2026-12-24T20:07:55+09:00",
+   "ok": true,
+   "result": null
+  },
+  "쌍계사주차장, 경남": {
+   "ts": "2026-12-24T20:07:57+09:00",
+   "ok": true,
+   "result": null
+  },
+  "쌍계사주차장": {
+   "ts": "2026-12-24T20:07:58+09:00",
+   "ok": true,
+   "result": null
+  },
+  "쌍계사, 하동군": {
+   "ts": "2026-12-24T20:08:00+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223065093,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 787003589,
+    "lat": "35.2325728",
+    "lon": "127.6500886",
+    "category": "amenity",
+    "type": "place_of_worship",
+    "place_rank": 30,
+    "importance": 0.3078369698940717,
+    "addresstype": "amenity",
+    "name": "쌍계사",
+    "display_name": "쌍계사, 59, 쌍계사길, 목압마을, 운수리, 화개면, 하동군, 경상남도, 52302, 대한민국",
+    "boundingbox": [
+     "35.2317098",
+     "35.2336785",
+     "127.6487597",
+     "127.6513929"
+    ]
+   }
+  },
+  "남도교차로, 하동군": {
+   "ts": "2026-12-24T20:08:01+09:00",
+   "ok": true,
+   "result": null
+  },
+  "남도교차로, 하동군 화개면": {
+   "ts": "2026-12-24T20:08:03+09:00",
+   "ok": true,
+   "result": null
+  },
+  "남도교차로, 경남": {
+   "ts": "2026-12-24T20:08:04+09:00",
+   "ok": true,
+   "result": null
+  },
+  "남도교차로": {
+   "ts": "2026-12-24T20:08:06+09:00",
+   "ok": true,
+   "result": null
+  },
+  "구례공영버스터미널, 구례군": {
+   "ts": "2026-12-24T20:08:08+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223351962,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 12675452107,
+    "lat": "35.2064590",
+    "lon": "127.4687113",
+    "category": "highway",
+    "type": "bus_stop",
+    "place_rank": 30,
+    "importance": 4.5001144426596745e-05,
+    "addresstype": "highway",
+    "name": "구례공영버스터미널",
+    "display_name": "구례공영버스터미널, 구례로, 봉동리, 구례읍, 구례군, 전남광주통합특별시, 57651, 대한민국",
+    "boundingbox": [
+     "35.2064090",
+     "35.2065090",
+     "127.4686613",
+     "127.4687613"
+    ]
+   }
+  },
+  "성삼재휴게소, 구례군": {
+   "ts": "2026-12-24T20:08:09+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222745063,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 376705445,
+    "lat": "35.3060949",
+    "lon": "127.5105775",
+    "category": "highway",
+    "type": "services",
+    "place_rank": 30,
+    "importance": 4.5001144426596745e-05,
+    "addresstype": "highway",
+    "name": "성삼재휴게소",
+    "display_name": "성삼재휴게소, 노고단로, 방광마을, 방광리, 산동면, 구례군, 전남광주통합특별시, 57611, 대한민국",
+    "boundingbox": [
+     "35.3059823",
+     "35.3061628",
+     "127.5104340",
+     "127.5107387"
+    ]
+   }
+  },
+  "천은사, 구례군": {
+   "ts": "2026-12-24T20:08:10+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 221849248,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1057094207,
+    "lat": "35.2741653",
+    "lon": "127.4763514",
+    "category": "landuse",
+    "type": "religious",
+    "place_rank": 24,
+    "importance": 0.08004500114442661,
+    "addresstype": "religious",
+    "name": "천은사",
+    "display_name": "천은사, 방광리, 광의면, 구례군, 전남광주통합특별시, 대한민국",
+    "boundingbox": [
+     "35.2725717",
+     "35.2752846",
+     "127.4757062",
+     "127.4770045"
+    ]
+   }
+  },
+  "구만제, 구례군": {
+   "ts": "2026-12-24T20:08:12+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223253972,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 37220699,
+    "lat": "35.2848869",
+    "lon": "127.4224510",
+    "category": "water",
+    "type": "reservoir",
+    "place_rank": 20,
+    "importance": 0.13337833447775996,
+    "addresstype": "reservoir",
+    "name": "구만제",
+    "display_name": "구만제, 이평리, 산동면, 구례군, 전남광주통합특별시, 대한민국",
+    "boundingbox": [
+     "35.2742123",
+     "35.2956361",
+     "127.4192924",
+     "127.4297849"
+    ]
+   }
+  },
+  "영남파출소, 고흥군": {
+   "ts": "2026-12-24T20:08:13+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 221105758,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 7795658745,
+    "lat": "34.6026089",
+    "lon": "127.4524657",
+    "category": "amenity",
+    "type": "police",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "amenity",
+    "name": "고흥경찰서 영남파출소",
+    "display_name": "고흥경찰서 영남파출소, 1041, 팔영로, 영남면, 고흥군, 전남광주통합특별시, 59520, 대한민국",
+    "boundingbox": [
+     "34.6025589",
+     "34.6026589",
+     "127.4524157",
+     "127.4525157"
+    ]
+   }
+  },
+  "남열전망대, 고흥군": {
+   "ts": "2026-12-24T20:08:15+09:00",
+   "ok": true,
+   "result": null
+  },
+  "남열전망대, 고흥군 영남면": {
+   "ts": "2026-12-24T20:08:16+09:00",
+   "ok": true,
+   "result": null
+  },
+  "남열전망대, 전남광주통합특별시": {
+   "ts": "2026-12-24T20:08:18+09:00",
+   "ok": true,
+   "result": null
+  },
+  "남열전망대": {
+   "ts": "2026-12-24T20:08:19+09:00",
+   "ok": true,
+   "result": null
+  },
+  "고흥 우주발사전망대, 고흥군": {
+   "ts": "2026-12-24T20:08:20+09:00",
+   "ok": true,
+   "result": null
+  },
+  "고흥 우주발사전망대, 고흥군 영남면": {
+   "ts": "2026-12-24T20:08:22+09:00",
+   "ok": true,
+   "result": null
+  },
+  "고흥 우주발사전망대, 전남광주통합특별시": {
+   "ts": "2026-12-24T20:08:23+09:00",
+   "ok": true,
+   "result": null
+  },
+  "고흥 우주발사전망대": {
+   "ts": "2026-12-24T20:08:24+09:00",
+   "ok": true,
+   "result": null
+  },
+  "우두교회, 고흥군": {
+   "ts": "2026-12-24T20:08:26+09:00",
+   "ok": true,
+   "result": null
+  },
+  "우두교회, 고흥군 영남면": {
+   "ts": "2026-12-24T20:08:28+09:00",
+   "ok": true,
+   "result": null
+  },
+  "우두교회, 전남광주통합특별시": {
+   "ts": "2026-12-24T20:08:29+09:00",
+   "ok": true,
+   "result": null
+  },
+  "우두교회": {
+   "ts": "2026-12-24T20:08:30+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 224258750,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 1141244398,
+    "lat": "34.7152662",
+    "lon": "127.7752730",
+    "category": "amenity",
+    "type": "place_of_worship",
+    "place_rank": 30,
+    "importance": 5.862745098034665e-05,
+    "addresstype": "amenity",
+    "name": "우두교회 (Woodu Church)",
+    "display_name": "우두교회 (Woodu Church), 상하동길, 우두리, 여수시, 전남광주통합특별시, 59771, 대한민국",
+    "boundingbox": [
+     "34.7152162",
+     "34.7153162",
+     "127.7752230",
+     "127.7753230"
+    ]
+   }
+  },
+  "지세포항, 거제시": {
+   "ts": "2026-12-24T20:08:32+09:00",
+   "ok": true,
+   "result": null
+  },
+  "지세포항, 거제시 일운면": {
+   "ts": "2026-12-24T20:08:33+09:00",
+   "ok": true,
+   "result": null
+  },
+  "지세포항, 경남": {
+   "ts": "2026-12-24T20:08:35+09:00",
+   "ok": true,
+   "result": null
+  },
+  "지세포항": {
+   "ts": "2026-12-24T20:08:36+09:00",
+   "ok": true,
+   "result": null
+  },
+  "바람의언덕, 거제시": {
+   "ts": "2026-12-24T20:08:37+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 269573483,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 241976359,
+    "lat": "34.7432915",
+    "lon": "128.6633088",
+    "category": "tourism",
+    "type": "viewpoint",
+    "place_rank": 30,
+    "importance": 5.5775539787854084e-05,
+    "addresstype": "tourism",
+    "name": "바람의언덕",
+    "display_name": "바람의언덕, 도장포1길, 남부면, 거제시, 경상남도, 대한민국",
+    "boundingbox": [
+     "34.7432449",
+     "34.7433399",
+     "128.6632510",
+     "128.6633668"
+    ]
+   }
+  },
+  "학동몽돌해수욕장, 거제시": {
+   "ts": "2026-12-24T20:08:39+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 266783064,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 242687250,
+    "lat": "34.7732942",
+    "lon": "128.6405889",
+    "category": "natural",
+    "type": "shingle",
+    "place_rank": 22,
+    "importance": 0.10672244220645453,
+    "addresstype": "shingle",
+    "name": "학동몽돌해수욕장",
+    "display_name": "학동몽돌해수욕장, 동부면, 거제시, 경상남도, 대한민국",
+    "boundingbox": [
+     "34.7690662",
+     "34.7774957",
+     "128.6386155",
+     "128.6444467"
+    ]
+   }
+  },
+  "바람의 언덕 공영주차장, 거제시": {
+   "ts": "2026-12-24T20:08:40+09:00",
+   "ok": true,
+   "result": null
+  },
+  "바람의 언덕 공영주차장, 거제시 남부면": {
+   "ts": "2026-12-24T20:08:42+09:00",
+   "ok": true,
+   "result": null
+  },
+  "바람의 언덕 공영주차장, 경남": {
+   "ts": "2026-12-24T20:08:44+09:00",
+   "ok": true,
+   "result": null
+  },
+  "바람의 언덕 공영주차장": {
+   "ts": "2026-12-24T20:08:45+09:00",
+   "ok": true,
+   "result": null
+  },
+  "청평호반문화체육센터, 가평군": {
+   "ts": "2026-12-24T20:08:47+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222948923,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 761644224,
+    "lat": "37.7392482",
+    "lon": "127.4243485",
+    "category": "leisure",
+    "type": "fitness_centre",
+    "place_rank": 30,
+    "importance": 4.0000762951049326e-05,
+    "addresstype": "leisure",
+    "name": "청평호반문화체육센터",
+    "display_name": "청평호반문화체육센터, 은고개로11번길, 청평리, 가평군, 경기도, 12452, 대한민국",
+    "boundingbox": [
+     "37.7389470",
+     "37.7394029",
+     "127.4239407",
+     "127.4247598"
+    ]
+   }
+  },
+  "아침고요수목원, 가평군": {
+   "ts": "2026-12-24T20:08:49+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222001421,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1070326918,
+    "lat": "37.7417282",
+    "lon": "127.3520162",
+    "category": "leisure",
+    "type": "garden",
+    "place_rank": 25,
+    "importance": 0.23648094285300414,
+    "addresstype": "garden",
+    "name": "아침고요수목원",
+    "display_name": "아침고요수목원, 432, 행현리, 상면, 가평군, 경기도, 12448, 대한민국",
+    "boundingbox": [
+     "37.7382779",
+     "37.7453745",
+     "127.3491007",
+     "127.3540676"
+    ]
+   }
+  },
+  "쁘띠프랑스, 가평군": {
+   "ts": "2026-12-24T20:08:50+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222162546,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1236045987,
+    "lat": "37.7150813",
+    "lon": "127.4905281",
+    "category": "tourism",
+    "type": "attraction",
+    "place_rank": 30,
+    "importance": 4.0000762951049326e-05,
+    "addresstype": "tourism",
+    "name": "쁘띠프랑스",
+    "display_name": "쁘띠프랑스, 호반로, 사룡리, 고성리, 가평군, 경기도, 12456, 대한민국",
+    "boundingbox": [
+     "37.7140426",
+     "37.7162238",
+     "127.4896135",
+     "127.4912846"
+    ]
+   }
+  },
+  "유명산 주차장, 가평군": {
+   "ts": "2026-12-24T20:08:52+09:00",
+   "ok": true,
+   "result": null
+  },
+  "유명산 주차장, 가평군 설악면": {
+   "ts": "2026-12-24T20:08:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "유명산 주차장, 경기": {
+   "ts": "2026-12-24T20:08:55+09:00",
+   "ok": true,
+   "result": null
+  },
+  "유명산 주차장": {
+   "ts": "2026-12-24T20:08:57+09:00",
+   "ok": true,
+   "result": null
+  },
+  "초지진 공영주차장, 강화군": {
+   "ts": "2026-12-24T20:08:58+09:00",
+   "ok": true,
+   "result": null
+  },
+  "초지진 공영주차장, 강화군 길상면": {
+   "ts": "2026-12-24T20:09:00+09:00",
+   "ok": true,
+   "result": null
+  },
+  "초지진 공영주차장, 인천": {
+   "ts": "2026-12-24T20:09:02+09:00",
+   "ok": true,
+   "result": null
+  },
+  "초지진 공영주차장": {
+   "ts": "2026-12-24T20:09:03+09:00",
+   "ok": true,
+   "result": null
+  },
+  "동막해변, 강화군": {
+   "ts": "2026-12-24T20:09:05+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222521573,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 567350104,
+    "lat": "37.5921285",
+    "lon": "126.4589970",
+    "category": "natural",
+    "type": "beach",
+    "place_rank": 22,
+    "importance": 0.10673795147631035,
+    "addresstype": "beach",
+    "name": "동막해변",
+    "display_name": "동막해변, 화도면, 강화군, 인천광역시, 대한민국",
+    "boundingbox": [
+     "37.5907570",
+     "37.5935948",
+     "126.4549263",
+     "126.4611331"
+    ]
+   }
+  },
+  "석모대교, 강화군": {
+   "ts": "2026-12-24T20:09:06+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222658964,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 352741966,
+    "lat": "37.7013200",
+    "lon": "126.3526145",
+    "category": "highway",
+    "type": "tertiary",
+    "place_rank": 26,
+    "importance": 0.053404618142977,
+    "addresstype": "tertiary",
+    "name": "석모대교",
+    "display_name": "석모대교, 삼산면, 강화군, 인천광역시, 23006, 대한민국",
+    "boundingbox": [
+     "37.6956011",
+     "37.7070388",
+     "126.3491843",
+     "126.3560446"
+    ]
+   },
+   "hold_over_1km": true,
+   "holdReason": "distance_over_1km"
+  },
+  "분오리돈대, 강화군": {
+   "ts": "2026-12-24T20:09:08+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 222907397,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1047548164,
+    "lat": "37.5900685",
+    "lon": "126.4618200",
+    "category": "historic",
+    "type": "archaeological_site",
+    "place_rank": 30,
+    "importance": 7.128480964365632e-05,
+    "addresstype": "historic",
+    "name": "분오리돈대",
+    "display_name": "분오리돈대, 해안남로, 화도면, 강화군, 인천광역시, 23062, 대한민국",
+    "boundingbox": [
+     "37.5898543",
+     "37.5903262",
+     "126.4616284",
+     "126.4621173"
+    ]
+   }
+  },
+  "담양공용버스터미널, 담양군": {
+   "ts": "2026-12-24T20:09:10+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 432227688,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 1575026269,
+    "lat": "35.3150648",
+    "lon": "126.9840972",
+    "category": "amenity",
+    "type": "bus_station",
+    "place_rank": 30,
+    "importance": 4.0000762951049326e-05,
+    "addresstype": "amenity",
+    "name": "담양공용버스터미널",
+    "display_name": "담양공용버스터미널, 22-2, 중앙로, 담양읍, 담양군, 전남광주통합특별시, 57344, 대한민국",
+    "boundingbox": [
+     "35.3148070",
+     "35.3153563",
+     "126.9837533",
+     "126.9844465"
+    ]
+   }
+  },
+  "메타세쿼이아 가로수길, 담양군": {
+   "ts": "2026-12-24T20:09:11+09:00",
+   "ok": true,
+   "result": null
+  },
+  "메타세쿼이아 가로수길, 담양군 담양읍": {
+   "ts": "2026-12-24T20:09:13+09:00",
+   "ok": true,
+   "result": null
+  },
+  "메타세쿼이아 가로수길, 전남광주통합특별시": {
+   "ts": "2026-12-24T20:09:15+09:00",
+   "ok": true,
+   "result": null
+  },
+  "메타세쿼이아 가로수길": {
+   "ts": "2026-12-24T20:09:16+09:00",
+   "ok": true,
+   "result": null
+  },
+  "추월산 주차장, 담양군": {
+   "ts": "2026-12-24T20:09:18+09:00",
+   "ok": true,
+   "result": null
+  },
+  "추월산 주차장, 담양군 용면": {
+   "ts": "2026-12-24T20:09:19+09:00",
+   "ok": true,
+   "result": null
+  },
+  "추월산 주차장, 전남광주통합특별시": {
+   "ts": "2026-12-24T20:09:21+09:00",
+   "ok": true,
+   "result": null
+  },
+  "추월산 주차장": {
+   "ts": "2026-12-24T20:09:23+09:00",
+   "ok": true,
+   "result": null
+  },
+  "용치삼거리, 담양군": {
+   "ts": "2026-12-24T20:09:24+09:00",
+   "ok": true,
+   "result": null
+  },
+  "용치삼거리, 담양군 용면": {
+   "ts": "2026-12-24T20:09:26+09:00",
+   "ok": true,
+   "result": null
+  },
+  "용치삼거리, 전남광주통합특별시": {
+   "ts": "2026-12-24T20:09:27+09:00",
+   "ok": true,
+   "result": null
+  },
+  "용치삼거리": {
+   "ts": "2026-12-24T20:09:28+09:00",
+   "ok": true,
+   "result": null
+  },
+  "귀산동마을회관, 창원시 성산구": {
+   "ts": "2026-12-24T20:09:30+09:00",
+   "ok": true,
+   "result": null
+  },
+  "귀산동마을회관, 경남": {
+   "ts": "2026-12-24T20:09:31+09:00",
+   "ok": true,
+   "result": null
+  },
+  "귀산동마을회관": {
+   "ts": "2026-12-24T20:09:33+09:00",
+   "ok": true,
+   "result": null
+  },
+  "마창대교 주차장, 창원시 성산구": {
+   "ts": "2026-12-24T20:09:34+09:00",
+   "ok": true,
+   "result": null
+  },
+  "마창대교 주차장, 경남": {
+   "ts": "2026-12-24T20:09:35+09:00",
+   "ok": true,
+   "result": null
+  },
+  "마창대교 주차장": {
+   "ts": "2026-12-24T20:09:37+09:00",
+   "ok": true,
+   "result": null
+  },
+  "삼귀포구, 창원시 성산구": {
+   "ts": "2026-12-24T20:09:38+09:00",
+   "ok": true,
+   "result": null
+  },
+  "삼귀포구, 경남": {
+   "ts": "2026-12-24T20:09:40+09:00",
+   "ok": true,
+   "result": null
+  },
+  "삼귀포구": {
+   "ts": "2026-12-24T20:09:41+09:00",
+   "ok": true,
+   "result": null
+  },
+  "송정역 동해선, 해운대구": {
+   "ts": "2026-12-24T20:09:43+09:00",
+   "ok": true,
+   "result": null
+  },
+  "송정역 동해선, 부산": {
+   "ts": "2026-12-24T20:09:44+09:00",
+   "ok": true,
+   "result": null
+  },
+  "송정역 동해선": {
+   "ts": "2026-12-24T20:09:46+09:00",
+   "ok": true,
+   "result": null
+  },
+  "송정해수욕장, 해운대구": {
+   "ts": "2026-12-24T20:09:48+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 424743137,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 21218076,
+    "lat": "35.1776530",
+    "lon": "129.1985831",
+    "category": "natural",
+    "type": "beach",
+    "place_rank": 22,
+    "importance": 0.10673886701762414,
+    "addresstype": "beach",
+    "name": "송정해수욕장",
+    "display_name": "송정해수욕장, 해운대구, 부산광역시, 대한민국",
+    "boundingbox": [
+     "35.1746574",
+     "35.1807191",
+     "129.1971829",
+     "129.2050019"
+    ]
+   }
+  },
+  "죽성 드라마세트장, 기장군": {
+   "ts": "2026-12-24T20:09:49+09:00",
+   "ok": true,
+   "result": null
+  },
+  "죽성 드라마세트장, 기장군 기장읍": {
+   "ts": "2026-12-24T20:09:51+09:00",
+   "ok": true,
+   "result": null
+  },
+  "죽성 드라마세트장, 부산": {
+   "ts": "2026-12-24T20:09:53+09:00",
+   "ok": true,
+   "result": null
+  },
+  "죽성 드라마세트장": {
+   "ts": "2026-12-24T20:09:54+09:00",
+   "ok": true,
+   "result": null
+  },
+  "월내역 동해선, 기장군": {
+   "ts": "2026-12-24T20:09:55+09:00",
+   "ok": true,
+   "result": null
+  },
+  "월내역 동해선, 기장군 장안읍": {
+   "ts": "2026-12-24T20:09:57+09:00",
+   "ok": true,
+   "result": null
+  },
+  "월내역 동해선, 부산": {
+   "ts": "2026-12-24T20:09:58+09:00",
+   "ok": true,
+   "result": null
+  },
+  "월내역 동해선": {
+   "ts": "2026-12-24T20:10:00+09:00",
+   "ok": true,
+   "result": null
+  },
+  "새만금방조제, 군산시": {
+   "ts": "2026-12-24T20:10:02+09:00",
+   "ok": true,
+   "result": null
+  },
+  "새만금방조제, 전북": {
+   "ts": "2026-12-24T20:10:03+09:00",
+   "ok": true,
+   "result": null
+  },
+  "새만금방조제": {
+   "ts": "2026-12-24T20:10:05+09:00",
+   "ok": true,
+   "result": null
+  },
+  "장자도, 군산시": {
+   "ts": "2026-12-24T20:10:06+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 226494467,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "relation",
+    "osm_id": 12337241,
+    "lat": "35.8108047",
+    "lon": "126.3978364",
+    "category": "place",
+    "type": "islet",
+    "place_rank": 20,
+    "importance": 0.13339099794003204,
+    "addresstype": "islet",
+    "name": "장자도",
+    "display_name": "장자도, 옥도면, 군산시, 전북특별자치도, 대한민국",
+    "boundingbox": [
+     "35.8074485",
+     "35.8141601",
+     "126.3938200",
+     "126.4002506"
+    ]
+   }
+  },
+  "채석강, 부안군": {
+   "ts": "2026-12-24T20:10:08+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 225248202,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 4395733094,
+    "lat": "35.6261008",
+    "lon": "126.4665009",
+    "category": "tourism",
+    "type": "attraction",
+    "place_rank": 30,
+    "importance": 3.750133516437045e-05,
+    "addresstype": "tourism",
+    "name": "채석강",
+    "display_name": "채석강, 격포항길, 격포리, 부안군, 전북특별자치도, 56340, 대한민국",
+    "boundingbox": [
+     "35.6260508",
+     "35.6261508",
+     "126.4664509",
+     "126.4665509"
+    ]
+   }
+  },
+  "소금산 그랜드밸리 매표소, 원주시": {
+   "ts": "2026-12-24T20:10:09+09:00",
+   "ok": true,
+   "result": null
+  },
+  "소금산 그랜드밸리 매표소, 원주시 지정면": {
+   "ts": "2026-12-24T20:10:11+09:00",
+   "ok": true,
+   "result": null
+  },
+  "소금산 그랜드밸리 매표소, 강원": {
+   "ts": "2026-12-24T20:10:12+09:00",
+   "ok": true,
+   "result": null
+  },
+  "소금산 그랜드밸리 매표소": {
+   "ts": "2026-12-24T20:10:13+09:00",
+   "ok": true,
+   "result": null
+  },
+  "소금산 그랜드밸리, 원주시": {
+   "ts": "2026-12-24T20:10:15+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 221045782,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 12636148861,
+    "lat": "37.3627468",
+    "lon": "127.8348827",
+    "category": "aerialway",
+    "type": "station",
+    "place_rank": 30,
+    "importance": 5.8555733577432175e-05,
+    "addresstype": "aerialway",
+    "name": "소금산 그랜드밸리",
+    "display_name": "소금산 그랜드밸리, 지정로, 지정면, 원주시, 강원특별자치도, 26359, 대한민국",
+    "boundingbox": [
+     "37.3626968",
+     "37.3627968",
+     "127.8348327",
+     "127.8349327"
+    ]
+   }
+  },
+  "문경읍행정복지센터, 문경시": {
+   "ts": "2026-12-24T20:10:17+09:00",
+   "ok": true,
+   "result": null
+  },
+  "문경읍행정복지센터, 문경시 문경읍": {
+   "ts": "2026-12-24T20:10:18+09:00",
+   "ok": true,
+   "result": null
+  },
+  "문경읍행정복지센터, 경북": {
+   "ts": "2026-12-24T20:10:20+09:00",
+   "ok": true,
+   "result": null
+  },
+  "문경읍행정복지센터": {
+   "ts": "2026-12-24T20:10:22+09:00",
+   "ok": true,
+   "result": null
+  },
+  "주암정, 문경시": {
+   "ts": "2026-12-24T20:10:23+09:00",
+   "ok": true,
+   "result": null
+  },
+  "주암정, 문경시 산북면": {
+   "ts": "2026-12-24T20:10:25+09:00",
+   "ok": true,
+   "result": null
+  },
+  "주암정, 경북": {
+   "ts": "2026-12-24T20:10:26+09:00",
+   "ok": true,
+   "result": null
+  },
+  "주암정": {
+   "ts": "2026-12-24T20:10:28+09:00",
+   "ok": true,
+   "result": null
+  },
+  "산양정행소, 문경시": {
+   "ts": "2026-12-24T20:10:30+09:00",
+   "ok": true,
+   "result": null
+  },
+  "산양정행소, 문경시 산양면": {
+   "ts": "2026-12-24T20:10:31+09:00",
+   "ok": true,
+   "result": null
+  },
+  "산양정행소, 경북": {
+   "ts": "2026-12-24T20:10:33+09:00",
+   "ok": true,
+   "result": null
+  },
+  "산양정행소": {
+   "ts": "2026-12-24T20:10:34+09:00",
+   "ok": true,
+   "result": null
+  },
+  "쌍룡계곡, 문경시": {
+   "ts": "2026-12-24T20:10:36+09:00",
+   "ok": true,
+   "result": {
+    "place_id": 223989795,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "node",
+    "osm_id": 368621227,
+    "lat": "36.5617540",
+    "lon": "127.9654170",
+    "category": "tourism",
+    "type": "camp_site",
+    "place_rank": 30,
+    "importance": 5.62119478140996e-05,
+    "addresstype": "tourism",
+    "name": "쌍룡계곡 Ssangnyong Valley",
+    "display_name": "쌍룡계곡 Ssangnyong Valley, 청화로, 내서리, 문경시, 경상북도, 37102, 대한민국",
+    "boundingbox": [
+     "36.5617040",
+     "36.5618040",
+     "127.9653670",
+     "127.9654670"
+    ]
+   },
+   "hold_over_1km": true,
+   "holdReason": "distance_over_1km"
+  },
+  "별마로천문대 주차장, 영월군": {
+   "ts": "2026-12-24T20:23:07+09:00",
+   "ok": true,
+   "result": null
+  },
+  "별마로천문대 공영주차장, 영월군": {
+   "ts": "2026-12-24T20:23:09+09:00",
+   "ok": true,
+   "result": null
+  },
+  "별마로천문대 제1주차장, 영월군": {
+   "ts": "2026-12-24T20:23:11+09:00",
+   "ok": true,
+   "result": null
+  },
+  "별마로천문대 제2주차장, 영월군": {
+   "ts": "2026-12-24T20:23:12+09:00",
+   "ok": true,
+   "result": null
+  },
+  "별마로천문대 주차장, 영월읍": {
+   "ts": "2026-12-24T20:23:14+09:00",
+   "ok": true,
+   "result": null
+  },
+  "별마로천문대 주차장": {
+   "ts": "2026-12-24T20:23:15+09:00",
+   "ok": true,
+   "result": null
+  },
+  "천문대 주차장, 영월군": {
+   "ts": "2026-12-24T20:23:17+09:00",
+   "ok": true,
+   "result": null
+  },
+  "천문대 공영주차장, 영월군": {
+   "ts": "2026-12-24T20:23:18+09:00",
+   "ok": true,
+   "result": null
+  },
+  "별마로천문대, 영월읍 영흥리": {
+   "ts": "2026-12-24T20:23:19+09:00",
+   "ok": true,
+   "result": null
+  },
+  "별마로천문대 앞 주차장, 영월군": {
+   "ts": "2026-12-24T20:23:43+09:00",
+   "ok": true,
+   "result": null
+  },
+  "별마로천문대입구 주차장, 영월군": {
+   "ts": "2026-12-24T20:23:44+09:00",
+   "ok": true,
+   "result": null
+  },
+  "별마로천문대 하부주차장, 영월군": {
+   "ts": "2026-12-24T20:23:45+09:00",
+   "ok": true,
+   "result": null
+  },
+  "별마로천문대 매표소, 영월군": {
+   "ts": "2026-12-24T20:23:47+09:00",
+   "ok": true,
+   "result": null
+  },
+  "별마로천문대 매표소 주차장, 영월군": {
+   "ts": "2026-12-24T20:23:48+09:00",
+   "ok": true,
+   "result": null
+  },
+  "별마로 주차장, 영월군": {
+   "ts": "2026-12-24T20:23:50+09:00",
+   "ok": true,
+   "result": null
+  },
+  "천문대길 주차장, 영월군": {
+   "ts": "2026-12-24T20:23:52+09:00",
+   "ok": true,
+   "result": null
+  },
+  "봉래산 주차장, 영월군": {
+   "ts": "2026-12-24T20:23:54+09:00",
+   "ok": true,
+   "result": null
+  },
+  "봉래산 공영주차장, 영월군": {
+   "ts": "2026-12-24T20:23:55+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영흥리 주차장, 영월군": {
+   "ts": "2026-12-24T20:23:57+09:00",
+   "ok": true,
+   "result": null
+  },
+  "덕포리 주차장, 영월군": {
+   "ts": "2026-12-24T20:23:58+09:00",
+   "ok": true,
+   "result": null
+  },
+  "동강로 주차장, 영월군": {
+   "ts": "2026-12-24T20:24:00+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월읍 주차장, 영월군": {
+   "ts": "2026-12-24T20:24:01+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월 공영주차장, 영월군": {
+   "ts": "2026-12-24T20:24:02+09:00",
+   "ok": true,
+   "result": null
+  },
+  "하송리 주차장, 영월군": {
+   "ts": "2026-12-24T20:24:03+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월 주차장, 영월군": {
+   "ts": "2026-12-24T20:24:05+09:00",
+   "ok": true,
+   "result": null
+  },
+  "영월천문대 주차장, 영월군": {
+   "ts": "2026-12-24T20:24:07+09:00",
+   "ok": true,
+   "result": null
+  }
+ },
+ "holds": {
+  "over_1km": [
+   {
+    "courseId": "ganghwa-coastal-dongmak",
+    "title": "강화도 해안도로·동막·석모도",
+    "kind": "waypoint",
+    "name": "석모대교",
+    "distanceM": 4350.7,
+    "osmQuery": "석모대교, 강화군",
+    "osm": {
+     "lat": 37.70132,
+     "lon": 126.3526145,
+     "display_name": "석모대교, 삼산면, 강화군, 인천광역시, 23006, 대한민국",
+     "place_id": 222658964,
+     "osm_type": "way",
+     "osm_id": 352741966,
+     "category": "highway",
+     "type": "tertiary"
+    },
+    "reason": "over_1km",
+    "note": "기존 좌표 유지(coordSource unmatched). OSM 좌표는 1km 넘게 달라 오매칭 여부를 호리님이 확인 중."
+   },
+   {
+    "courseId": "mungyeong-yeonggang-ssangryong",
+    "title": "문경 영강·쌍룡계곡 코스",
+    "kind": "exit",
+    "name": "쌍룡계곡",
+    "distanceM": 2760.3,
+    "osmQuery": "쌍룡계곡, 문경시",
+    "osm": {
+     "lat": 36.561754,
+     "lon": 127.965417,
+     "display_name": "쌍룡계곡 Ssangnyong Valley, 청화로, 내서리, 문경시, 경상북도, 37102, 대한민국",
+     "place_id": 223989795,
+     "osm_type": "node",
+     "osm_id": 368621227,
+     "category": "tourism",
+     "type": "camp_site"
+    },
+    "reason": "over_1km",
+    "note": "기존 좌표 유지(coordSource unmatched). OSM 좌표는 1km 넘게 달라 오매칭 여부를 호리님이 확인 중."
+   },
+   {
+    "courseId": "miryang-eoreumgol-unmunsan",
+    "title": "밀양 얼음골·운문산",
+    "kind": "waypoint",
+    "name": "운문재",
+    "distanceM": 2241.0,
+    "osmQuery": "운문재, 울주군",
+    "osm": {
+     "lat": 35.635962,
+     "lon": 129.0402952,
+     "display_name": "운문재, 울주군, 울산광역시, 대한민국",
+     "place_id": 269698509,
+     "osm_type": "node",
+     "osm_id": 11137569231,
+     "category": "natural",
+     "type": "saddle"
+    },
+    "reason": "over_1km",
+    "note": "기존 좌표 유지(coordSource unmatched). OSM 좌표는 1km 넘게 달라 오매칭 여부를 호리님이 확인 중."
+   },
+   {
+    "courseId": "taean-anmyeondo-coastal",
+    "title": "태안 안면도 해안 코스",
+    "kind": "entry",
+    "name": "꽃지해수욕장",
+    "distanceM": 1579.0,
+    "osmQuery": "꽃지해수욕장, 태안군",
+    "osm": {
+     "lat": 36.4871024,
+     "lon": 126.3355443,
+     "display_name": "꽃지해수욕장, 안면읍, 태안군, 충청남도, 대한민국",
+     "place_id": 223729209,
+     "osm_type": "way",
+     "osm_id": 1136955607,
+     "category": "natural",
+     "type": "beach"
+    },
+    "reason": "over_1km",
+    "note": "기존 좌표 유지(coordSource unmatched). OSM 좌표는 1km 넘게 달라 오매칭 여부를 호리님이 확인 중."
+   },
+   {
+    "courseId": "namyangju-paldang-bukhangang",
+    "title": "남양주 팔당·북한강로·운길산",
+    "kind": "waypoint",
+    "name": "샛터삼거리",
+    "distanceM": 1342.9,
+    "osmQuery": "샛터삼거리, 남양주시",
+    "osm": {
+     "lat": 37.662382,
+     "lon": 127.3701097,
+     "display_name": "샛터삼거리, 북한강로, 화도읍, 남양주시, 경기도, 12192, 대한민국",
+     "place_id": 222849601,
+     "osm_type": "node",
+     "osm_id": 436685437,
+     "category": "highway",
+     "type": "traffic_signals"
+    },
+    "reason": "over_1km",
+    "note": "기존 좌표 유지(coordSource unmatched). OSM 좌표는 1km 넘게 달라 오매칭 여부를 호리님이 확인 중."
+   },
+   {
+    "courseId": "sejong-geumgang-gobok",
+    "title": "세종 금강·고복저수지 코스",
+    "kind": "entry",
+    "name": "세종호수공원",
+    "distanceM": 1309.7,
+    "osmQuery": "세종호수공원, 세종특별자치시",
+    "osm": {
+     "lat": 36.5020984,
+     "lon": 127.2762464,
+     "display_name": "세종호수공원, 155, 나성동, 세종특별자치시, 대한민국",
+     "place_id": 221874511,
+     "osm_type": "relation",
+     "osm_id": 9734480,
+     "category": "leisure",
+     "type": "park"
+    },
+    "reason": "over_1km",
+    "note": "기존 좌표 유지(coordSource unmatched). OSM 좌표는 1km 넘게 달라 오매칭 여부를 호리님이 확인 중."
+   },
+   {
+    "courseId": "jeju-seongsan-seopjikoji",
+    "title": "제주 성산일출봉·섭지코지 코스",
+    "kind": "waypoint",
+    "name": "섭지코지",
+    "distanceM": 1242.0,
+    "osmQuery": "섭지코지, 서귀포시",
+    "osm": {
+     "lat": 33.4366031,
+     "lon": 126.9220829,
+     "display_name": "섭지코지, 성산등용로, 성산리, 성산읍, 서귀포시, 제주특별자치도, 63643, 대한민국",
+     "place_id": 222580231,
+     "osm_type": "node",
+     "osm_id": 6704932185,
+     "category": "highway",
+     "type": "bus_stop"
+    },
+    "reason": "over_1km",
+    "note": "기존 좌표 유지(coordSource unmatched). OSM 좌표는 1km 넘게 달라 오매칭 여부를 호리님이 확인 중."
+   }
+  ],
+  "other": [
+   {
+    "courseId": "jeongseon-donggang-yeongwol",
+    "title": "정선 동강·영월 청령포 코스",
+    "kind": "exit",
+    "name": "별마로천문대",
+    "distanceM": 938.7,
+    "osmQuery": "별마로천문대, 영월군",
+    "osm": {
+     "lat": 37.193393,
+     "lon": 128.495475,
+     "display_name": "별마로천문대, 동강로, 덕포리, 영월읍, 영월군, 강원특별자치도, 26223, 대한민국",
+     "place_id": 270329950,
+     "osm_type": "node",
+     "osm_id": 368928003,
+     "category": "tourism",
+     "type": "observatory"
+    },
+    "reason": "osm_off_road_parking_not_found",
+    "note": "OSM 관측소 노드(37.1933930, 128.4954750)는 차량 도로 밖이라 길찾기 불가(result_code 103). 영월군 범위 문자열만 쓴 Nominatim 주차장 검색(별마로천문대 주차장·공영주차장·앞 주차장 등 26개 질의, 주차장, 영월군 포함)에서 천문대 앞 도로 연결 주차장을 찾지 못해 기존 좌표 유지."
+   }
+  ],
+  "updatedAt": "2026-12-24",
+  "description": "build_courses.py는 holds에 있는 지점은 캐시 결과를 채택하지 않고 기존 data/courses.json 좌표를 유지하며 coordSource를 unmatched로 기록한다."
+ }
+}

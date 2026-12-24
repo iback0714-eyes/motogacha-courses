@@ -1,9 +1,14 @@
 """
 reports/*.md 의 앱용 JSON 블록 + data/base-courses.json 을 합쳐 data/courses.json 생성.
 
-- 좌표는 카카오 로컬 API(주소 검색 → 키워드 검색 순)로 채움. 키는 환경변수 KAKAO_REST_API_KEY.
+- 코스 지점(start·waypoints·end) 좌표는 data/osm-geocode-cache.json(OpenStreetMap Nominatim 결과 캐시)을 먼저 조회한다.
+  캐시에 없는 새 지점만 리포트 주소의 시·군·구·시·도 이름과 지점 이름으로 Nominatim에 묻는다(카카오 좌표는 입력으로 쓰지 않음).
+  찾으면 coordSource "osm", 못 찾거나 보류(hold)된 지점은 기존 data/courses.json 좌표를 유지하고 coordSource "unmatched".
+- 장소(foods·cafes·lodgings)는 카카오 로컬 키워드 검색 결과의 ID·좌표를 쓴다.
+  url·placeUrl은 https://place.map.kakao.com/{id}, kakaoPlaceId(문자열)를 함께 넣는다(ID가 없는 곳은 모두 null).
 - 출발·도착 좌표를 못 찾은 코스는 넣지 않고 로그에 남김.
 - 같은 id면 최신 리포트가 우선. addedAt(처음 들어온 날)은 기존 courses.json 값을 유지.
+- 카카오모빌리티 길찾기 재계산은 좌표가 500m 넘게 바뀐 코스만 한다(나머지는 기존 courseKmCalc 유지).
 - 표준 라이브러리만 사용.
 """
 import json
@@ -11,6 +16,8 @@ import math
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone, timedelta
@@ -20,6 +27,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REPORTS = ROOT / "reports"
 BASE = ROOT / "data" / "base-courses.json"
 OUT = ROOT / "data" / "courses.json"
+CACHE = ROOT / "data" / "osm-geocode-cache.json"
 
 MARKER = "<!-- motogacha-courses -->"
 TIERS = {"ONE_HOUR", "THREE_HOURS", "OVERNIGHT"}
@@ -27,6 +35,11 @@ MAX_WAYPOINTS = 2          # 카카오내비 경유지 3개 중 1개는 맛집 �
 MAX_SPREAD_KM = 150        # 한 코스 안의 지점이 출발점에서 이보다 멀면 잘못 찾은 것으로 봄
 MIN_SPREAD_KM = 10         # 라이딩 코스의 지점 사이 직선거리 합이 이보다 짧으면 경고
 CIRCULAR_KM = 0.05        # 출발과 도착이 이보다 가까우면 순환 코스로 봄 (50m)
+RECALC_THRESHOLD_M = 500   # 코스 지점 중 하나라도 이보다 많이 움직이면 길찾기를 다시 계산
+ATTRIBUTION = "© OpenStreetMap contributors"
+NOMINATIM_ENDPOINT = "https://nominatim.openstreetmap.org/search"
+NOMINATIM_UA = "MotoGachaCourses/1.0 (contact: iback0714@gmail.com)"
+NOMINATIM_SLEEP = 1.1
 KST = timezone(timedelta(hours=9))
 
 API_KEY = os.environ.get("KAKAO_REST_API_KEY", "").strip()
@@ -82,6 +95,7 @@ def find_place(spot: dict, region: str) -> dict | None:
         else:
             hit = next((d for d in docs if name.replace(" ", "") in d.get("place_name", "").replace(" ", "")), None)
         if hit:
+            place_url = f"https://place.map.kakao.com/{hit['id']}"
             return {
                 "name": hit["place_name"],
                 "lat": float(hit["y"]),
@@ -89,7 +103,9 @@ def find_place(spot: dict, region: str) -> dict | None:
                 "category": spot.get("category") or hit.get("category_name", "").split(">")[-1].strip(),
                 "hours": spot.get("hours"),
                 "note": spot.get("note"),
-                "url": f"http://place.map.kakao.com/{hit['id']}",
+                "url": place_url,
+                "kakaoPlaceId": str(hit["id"]),
+                "placeUrl": place_url,
             }
 
     # ID가 없을 때만 주소 좌표로 대체 (ID가 있는데 못 찾으면 잘못된 가게일 수 있어 제외)
@@ -97,8 +113,218 @@ def find_place(spot: dict, region: str) -> dict | None:
         pt = geocode(name, address, region)
         if pt:
             return {"name": name, "lat": pt[0], "lon": pt[1], "category": spot.get("category"),
-                    "hours": spot.get("hours"), "note": spot.get("note"), "url": None}
+                    "hours": spot.get("hours"), "note": spot.get("note"), "url": None,
+                    "kakaoPlaceId": None, "placeUrl": None}
     return None
+
+
+# ---------------- OSM(Nominatim) 코스 지점 좌표 ----------------
+# 카카오 좌표는 Nominatim 입력으로 절대 넘기지 않는다. 질의에는 리포트 주소에 적힌 이름과 시·군·구·시·도만 쓴다.
+
+PROV_VARIANTS = {
+    "강원": ["강원", "강원도", "강원특별자치도"],
+    "강원특별자치도": ["강원", "강원도", "강원특별자치도"],
+    "경기": ["경기", "경기도"],
+    "경남": ["경남", "경상남도"],
+    "경북": ["경북", "경상북도"],
+    "광주": ["광주", "광주광역시"],
+    "대구": ["대구", "대구광역시"],
+    "대전": ["대전", "대전광역시"],
+    "부산": ["부산", "부산광역시"],
+    "서울": ["서울", "서울특별시"],
+    "세종특별자치시": ["세종", "세종특별자치시"],
+    "울산": ["울산", "울산광역시"],
+    "인천": ["인천", "인천광역시"],
+    "전남": ["전남", "전라남도", "전남광주통합특별시"],
+    "전남광주통합특별시": ["전남", "전라남도", "전남광주통합특별시"],
+    "전북": ["전북", "전라북도", "전북특별자치도"],
+    "전북특별자치도": ["전북", "전라북도", "전북특별자치도"],
+    "제주": ["제주", "제주도", "제주특별자치도"],
+    "제주특별자치도": ["제주", "제주도", "제주특별자치도"],
+    "충남": ["충남", "충청남도"],
+    "충북": ["충북", "충청북도"],
+}
+
+_osm_cache: dict | None = None
+
+
+def now_iso() -> str:
+    return datetime.now(KST).isoformat(timespec="seconds")
+
+
+def load_osm_cache() -> dict:
+    global _osm_cache
+    if _osm_cache is None:
+        try:
+            _osm_cache = json.loads(CACHE.read_text(encoding="utf-8"))
+        except FileNotFoundError:
+            log(f"  ! OSM 캐시 파일 없음: {CACHE.name} — 새 지점은 Nominatim에 직접 묻습니다")
+            _osm_cache = {"meta": {"createdAt": now_iso(), "lastRequestAt": 0, "requests": 0}, "queries": {}}
+        if not isinstance(_osm_cache, dict):
+            _osm_cache = {}
+        _osm_cache.setdefault("meta", {})
+        _osm_cache.setdefault("queries", {})
+    return _osm_cache
+
+
+def save_osm_cache() -> None:
+    if _osm_cache is not None:
+        CACHE.write_text(json.dumps(_osm_cache, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def hold_keys(cache: dict) -> set:
+    """보류(hold) 지점: (courseId, kind, name). 캐시 결과를 채택하지 않고 기존 좌표를 유지한다."""
+    keys = set()
+    holds = cache.get("holds") or {}
+    for group in ("over_1km", "other"):
+        for h in holds.get(group) or []:
+            keys.add((h.get("courseId"), h.get("kind"), h.get("name")))
+    return keys
+
+
+def parse_address(address: str) -> tuple[str, list[str], str]:
+    """리포트 도로명 주소 → (시·도, [시·군·구], 읍·면)."""
+    toks = (address or "").split()
+    if not toks:
+        return "", [], ""
+    prov = toks[0]
+    admin: list[str] = []
+    em = ""
+    i = 1
+    if prov == "세종특별자치시":
+        admin.append(prov)
+    while i < len(toks) and toks[i].endswith(("시", "군", "구")) and not toks[i].endswith(("동", "가", "리")):
+        admin.append(toks[i])
+        i += 1
+    if i < len(toks) and toks[i].endswith(("읍", "면")):
+        em = toks[i]
+    return prov, admin, em
+
+
+def osm_candidates(point: dict) -> list[str]:
+    """질의 후보: 리포트 주소의 시·군·구 → 시·군·구+읍·면 → 시·도 → 이름 단독."""
+    name = point["name"]
+    admin = point["admin"]
+    em = point["em"]
+    prov = point["prov"]
+    names = [name]
+    stripped = re.sub(r"\s*\([^)]*\)\s*", " ", name).strip()
+    if stripped and stripped != name:
+        names.append(stripped)
+    out = []
+    if admin:
+        sg = " ".join(admin)
+        for n in names:
+            out.append(f"{n}, {sg}")
+            if em:
+                out.append(f"{n}, {sg} {em}")
+    if prov:
+        for n in names:
+            out.append(f"{n}, {prov}")
+    for n in names:
+        out.append(n)
+    seen, res = set(), []
+    for q in out:
+        if q not in seen:
+            seen.add(q)
+            res.append(q)
+    return res
+
+
+def norm_osm(s: str) -> str:
+    s = re.sub(r"\([^)]*\)|\[[^\]]*\]", "", s or "")
+    s = s.lower()
+    s = re.sub(r"[\s·.ㆍ,\-]+", "", s)
+    return s
+
+
+def name_ok_osm(point_name: str, display_name: str) -> bool:
+    """OSM 결과 이름이 지점 이름과 같은 대상인지 느슨하되 명백히 다른 곳은 거른다."""
+    first = (display_name or "").split(",")[0]
+    a, b = norm_osm(point_name), norm_osm(first)
+    if not a or not b:
+        return False
+    if a in b or b in a:
+        return True
+    toks = [t for t in re.split(r"\s+", re.sub(r"\([^)]*\)", "", point_name or "")) if t]
+    b_nospace = re.sub(r"\s+", "", first)
+    return bool(toks) and all(t in b_nospace for t in toks)
+
+
+def valid_osm(hit: dict, point: dict) -> bool:
+    dn = hit.get("display_name") or ""
+    if not dn:
+        return False
+    for tok in point["admin"]:
+        if tok not in dn:
+            return False
+    variants = PROV_VARIANTS.get(point["prov"], [point["prov"]])
+    if point["prov"] and not any(v in dn for v in variants):
+        return False
+    return name_ok_osm(point["name"], dn)
+
+
+def http_search_nominatim(query: str, cache: dict) -> dict:
+    """전역 1.1초 간격·고유 User-Agent·429/5xx 백오프로 Nominatim 1회 요청."""
+    meta = cache.setdefault("meta", {})
+    last = float(meta.get("lastRequestAt") or 0)
+    wait = NOMINATIM_SLEEP - (time.time() - last)
+    if wait > 0:
+        time.sleep(wait)
+    url = NOMINATIM_ENDPOINT + "?" + urllib.parse.urlencode({
+        "q": query, "format": "jsonv2", "countrycodes": "kr",
+        "accept-language": "ko", "limit": 1,
+    })
+    backoffs = [5, 15, 45]
+    for attempt in range(len(backoffs) + 1):
+        req = urllib.request.Request(url, headers={"User-Agent": NOMINATIM_UA})
+        try:
+            with urllib.request.urlopen(req, timeout=25) as r:
+                data = json.load(r)
+            meta["lastRequestAt"] = time.time()
+            meta["requests"] = int(meta.get("requests") or 0) + 1
+            return {"ok": True, "result": data[0] if data else None}
+        except urllib.error.HTTPError as e:
+            meta["lastRequestAt"] = time.time()
+            if e.code in (429, 500, 502, 503, 504) and attempt < len(backoffs):
+                time.sleep(backoffs[attempt])
+                meta["lastRequestAt"] = time.time()
+                continue
+            return {"ok": False, "error": f"HTTP {e.code}"}
+        except Exception as e:  # noqa: BLE001
+            meta["lastRequestAt"] = time.time()
+            if attempt < len(backoffs):
+                time.sleep(backoffs[attempt])
+                meta["lastRequestAt"] = time.time()
+                continue
+            return {"ok": False, "error": repr(e)}
+    return {"ok": False, "error": "failed"}
+
+
+def osm_lookup(name: str, address: str | None, cache: dict) -> tuple[str, float | None, float | None]:
+    """(coordSource, lat, lon). 캐시 우선, 캐시에 없는 질의만 Nominatim 호출."""
+    prov, admin, em = parse_address(address or "")
+    point = {"name": name, "prov": prov, "admin": admin, "em": em}
+    cands = osm_candidates(point)
+    qs = cache.setdefault("queries", {})
+    for q in cands:
+        e = qs.get(q)
+        if not e or not e.get("ok") or not e.get("result"):
+            continue
+        if e.get("hold_over_1km") or e.get("hold"):
+            continue
+        if valid_osm(e["result"], point):
+            return "osm", float(e["result"]["lat"]), float(e["result"]["lon"])
+    for q in cands:
+        if q in qs:
+            continue
+        r = http_search_nominatim(q, cache)
+        qs[q] = {"ts": now_iso(), **r}
+        save_osm_cache()
+        e = qs[q]
+        if e.get("ok") and e.get("result") and valid_osm(e["result"], point):
+            return "osm", float(e["result"]["lat"]), float(e["result"]["lon"])
+    return "unmatched", None, None
 
 
 def dist_km(a: tuple[float, float], b: tuple[float, float]) -> float:
@@ -113,22 +339,27 @@ def route_points(course: dict) -> list[dict]:
     return [course["entry"]] + list(course.get("waypoints") or []) + [course["exit"]]
 
 
-def same_route(a: dict, b: dict) -> bool:
-    """entry·waypoints·exit 좌표가 모두 같으면 같은 경로로 본다."""
-    pa, pb = route_points(a), route_points(b)
+def max_route_shift_m(course: dict, prev: dict | None) -> float | None:
+    """이전 코스 대비 지점 좌표가 가장 크게 움직인 거리(m). 이전 코스가 없거나 구조가 다르면 None."""
+    if not prev:
+        return None
+    pa, pb = route_points(course), route_points(prev)
     if len(pa) != len(pb):
-        return False
+        return None
+    shift = 0.0
     for x, y in zip(pa, pb):
-        if abs(float(x["lat"]) - float(y["lat"])) > 1e-5 or abs(float(x["lon"]) - float(y["lon"])) > 1e-5:
-            return False
-    return True
+        shift = max(shift, dist_km((float(x["lat"]), float(x["lon"])),
+                                   (float(y["lat"]), float(y["lon"]))) * 1000)
+    return shift
 
 
-def number_km(v) -> int | None:
-    """0보다 큰 숫자만 정수 km로 바꾼다 (bool 제외)."""
+def number_km(v, allow_zero: bool = False) -> int | None:
+    """숫자를 정수 km로 바꾼다 (bool 제외). allow_zero는 목적지형(destination) 코스만 True."""
     if isinstance(v, bool) or not isinstance(v, (int, float)):
         return None
-    if not math.isfinite(v) or v <= 0:
+    if not math.isfinite(v):
+        return None
+    if v < 0 or (v == 0 and not allow_zero):
         return None
     return int(round(v))
 
@@ -196,7 +427,8 @@ def direction_km(course: dict) -> int | None:
 
 def apply_km(course: dict, raw: dict, prev: dict | None) -> None:
     """리포트 courseKm 또는 카카오모빌리티 계산값으로 courseKm를 채운다."""
-    report_km = number_km(raw.get("courseKm"))
+    is_destination = (course.get("type") or "riding") == "destination"
+    report_km = number_km(raw.get("courseKm"), allow_zero=is_destination)
 
     # 경유지 없는 순환 코스는 길찾기 계산을 생략하고 리포트 값만 쓴다.
     pts = route_points(course)
@@ -206,18 +438,24 @@ def apply_km(course: dict, raw: dict, prev: dict | None) -> None:
         course["courseKmReport"] = report_km
         return
 
-    # 같은 id·같은 좌표로 이전에 계산해 둔 값이 있으면 API를 다시 부르지 않는다.
+    # 좌표가 500m 이하로만 바뀐 코스는 길찾기를 다시 부르지 않고 기존 계산값을 유지한다.
     calc_km = None
-    if prev and same_route(course, prev):
+    shift = max_route_shift_m(course, prev)
+    if prev is not None and shift is not None and shift <= RECALC_THRESHOLD_M:
         calc_km = number_km(prev.get("courseKmCalc"))
         if calc_km is None and report_km is None:
             calc_km = number_km(prev.get("courseKm"))
     if calc_km is None:
         calc_km = direction_km(course)
-
+        if calc_km is None:
+            log(f"  ! '{course['title']}': 좌표가 500m 넘게 바뀌어 길찾기를 다시 계산했지만 실패")
+            course["courseKm"] = report_km
+            course["courseKmCalc"] = None
+            course["courseKmCalcStatus"] = "recalc_failed"
+            course["courseKmReport"] = report_km
+            return
     course["courseKm"] = report_km if report_km is not None else calc_km
-    if calc_km is not None:
-        course["courseKmCalc"] = calc_km
+    course["courseKmCalc"] = calc_km
     course["courseKmReport"] = report_km
 
 
@@ -229,7 +467,8 @@ def norm_name(name) -> str:
 def check_course(course: dict) -> None:
     """최종 반영된 코스에 대해 겹침·직선거리·길이 경고를 로그에 남긴다."""
     title = course["title"]
-    report_km = number_km(course.get("courseKmReport"))
+    is_destination = (course.get("type") or "riding") == "destination"
+    report_km = number_km(course.get("courseKmReport"), allow_zero=is_destination)
     calc_km = number_km(course.get("courseKmCalc"))
 
     pts = route_points(course)
@@ -275,7 +514,7 @@ def extract_blocks(md: str) -> list[dict]:
     return out
 
 
-def convert(c: dict, report_date: str) -> dict | None:
+def convert(c: dict, report_date: str, cache: dict, holds: set, prev: dict | None) -> dict | None:
     cid = (c.get("id") or "").strip()
     title = c.get("title")
     tier = c.get("tier")
@@ -284,15 +523,49 @@ def convert(c: dict, report_date: str) -> dict | None:
         log(f"  - 건너뜀 '{title or cid}': 필수 항목(id/title/tier/start/end) 누락 또는 tier 값 오류")
         return None
 
-    def point(p: dict, label: str) -> dict | None:
-        pt = geocode(p.get("name") or "", p.get("address"), region)
-        if not pt:
-            log(f"  ! '{title}' {label} '{p.get('name')}' 좌표 못 찾음")
+    def prev_point(p: dict, kind: str, idx: int) -> dict | None:
+        """OSM에서 못 찾거나 보류된 지점의 기존 좌표 (기존 data/courses.json)."""
+        if not prev:
             return None
-        return {"name": p.get("name") or label, "lat": pt[0], "lon": pt[1]}
+        name = p.get("name") or ""
 
-    start = point(c["start"], "출발")
-    end = point(c["end"], "도착")
+        def ok(q: dict | None) -> bool:
+            return (isinstance(q, dict) and q.get("name") == name
+                    and isinstance(q.get("lat"), (int, float)) and isinstance(q.get("lon"), (int, float)))
+
+        if kind == "entry":
+            return prev.get("entry") if ok(prev.get("entry")) else None
+        if kind == "exit":
+            return prev.get("exit") if ok(prev.get("exit")) else None
+        wps = prev.get("waypoints") or []
+        if idx < len(wps) and ok(wps[idx]):
+            return wps[idx]
+        for q in wps:
+            if ok(q):
+                return q
+        return None
+
+    def point(p: dict, label: str, kind: str, idx: int) -> dict | None:
+        name = p.get("name") or ""
+        if (cid, kind, name) in holds:
+            fb = prev_point(p, kind, idx)
+            if fb:
+                log(f"  · '{title}' {label} '{name}': 보류 지점 — 기존 좌표 유지 (coordSource unmatched)")
+                return {"name": name, "lat": float(fb["lat"]), "lon": float(fb["lon"]), "coordSource": "unmatched"}
+            log(f"  ! '{title}' {label} '{name}': 보류 지점이지만 기존 좌표가 없음")
+            return None
+        src, lat, lon = osm_lookup(name, p.get("address"), cache)
+        if src == "osm":
+            return {"name": name, "lat": lat, "lon": lon, "coordSource": "osm"}
+        fb = prev_point(p, kind, idx)
+        if fb:
+            log(f"  · '{title}' {label} '{name}': OSM 미탐색 — 기존 좌표 유지 (coordSource unmatched)")
+            return {"name": name, "lat": float(fb["lat"]), "lon": float(fb["lon"]), "coordSource": "unmatched"}
+        log(f"  ! '{title}' {label} '{name}' 좌표 못 찾음")
+        return None
+
+    start = point(c["start"], "출발", "entry", 0)
+    end = point(c["end"], "도착", "exit", 0)
     if not start or not end:
         log(f"  - 건너뜀 '{title}': 출발 또는 도착 좌표 없음")
         return None
@@ -310,7 +583,7 @@ def convert(c: dict, report_date: str) -> dict | None:
 
     waypoints = []
     for i, w in enumerate((c.get("waypoints") or [])[:MAX_WAYPOINTS]):
-        p = near(point(w, f"경유{i + 1}"), f"경유{i + 1}")
+        p = near(point(w, f"경유{i + 1}", "waypoint", i), f"경유{i + 1}")
         if p:
             waypoints.append(p)
 
@@ -370,34 +643,52 @@ def main() -> int:
         except Exception:  # noqa: BLE001
             previous = {}
 
+    cache = load_osm_cache()
+    holds = hold_keys(cache)
+    log(f"## OSM 캐시: 질의 {len(cache.get('queries') or {})}개 · 보류 지점 {len(holds)}곳 · 이전 코스 {len(previous)}개")
+
     merged: dict[str, dict] = {}
     merged_raw: dict[str, dict] = {}
     for c in json.loads(BASE.read_text(encoding="utf-8")).get("courses", []):
         merged[c["id"]] = c
 
-    report_files = sorted(REPORTS.glob("*.md"))
-    for f in report_files:
-        log(f"## {f.name}")
+    # 리포트 블록을 먼저 모아 코스 id별로 최신 리포트(같은 날짜면 나중에 나온 파일)만 고른다.
+    # 옛 리포트 버전은 어차피 유지되므로 변환(카카오 조회·OSM 조회)하지 않는다.
+    winners: dict[str, tuple[str, str, dict, int]] = {}
+    order = 0
+    for f in sorted(REPORTS.glob("*.md")):
         for block in extract_blocks(f.read_text(encoding="utf-8")):
-            date = block.get("reportDate") or f.stem[:10]
+            date = str(block.get("reportDate") or f.stem[:10])
             for raw in block.get("courses") or []:
-                course = convert(raw, date)
-                if not course:
+                cid = (raw.get("id") or "").strip()
+                if not cid:
+                    convert(raw, date, cache, holds, None)
                     continue
-                old = merged.get(course["id"])
-                if old and str(old.get("updatedAt", "")) > date:
-                    log(f"  = '{course['title']}': 더 최신 리포트 값이 있어 유지")
+                old = winners.get(cid)
+                if old and old[0] > date:
                     continue
-                merged[course["id"]] = course
-                merged_raw[course["id"]] = raw
-                log(f"  + '{course['title']}' 반영 (경유 {len(course['waypoints'])} · 맛집 {len(course['fixedFoods'])} · 카페 {len(course['fixedCafes'])})")
+                winners[cid] = (date, f.name, raw, order)
+                order += 1
+
+    for cid, (date, fname, raw, _) in sorted(winners.items(), key=lambda kv: kv[1][3]):
+        title = raw.get("title") or cid
+        course = convert(raw, date, cache, holds, previous.get(cid))
+        if not course:
+            continue
+        old = merged.get(course["id"])
+        if old and str(old.get("updatedAt", "")) > date:
+            log(f"  = '{course['title']}': 더 최신 리포트 값이 있어 유지")
+            continue
+        merged[course["id"]] = course
+        merged_raw[course["id"]] = raw
+        log(f"  + '{course['title']}' 반영 ({fname} · 경유 {len(course['waypoints'])} · 맛집 {len(course['fixedFoods'])} · 카페 {len(course['fixedCafes'])})")
 
     # 처음 들어온 날짜는 유지
     for cid, c in merged.items():
         if cid in previous and previous[cid].get("addedAt"):
             c["addedAt"] = min(str(previous[cid]["addedAt"]), str(c.get("addedAt") or "9999"))
 
-    # 최종 반영된 코스만 길이를 채우고 검사해 경고를 남긴다 (예전 리포트 버전은 건너뜀).
+    # 최종 반영된 코스만 길이를 채우고 검사해 경고를 남긴다.
     log("## 코스 길이·검사")
     for cid, c in merged.items():
         apply_km(c, merged_raw.get(cid, {}), previous.get(cid))
@@ -407,7 +698,7 @@ def main() -> int:
 
     courses = sorted(merged.values(), key=lambda c: (str(c.get("addedAt") or ""), c["id"]), reverse=True)
     version = max((str(c.get("updatedAt") or "") for c in courses), default="")
-    new_doc = {"version": version, "courses": courses}
+    new_doc = {"attribution": ATTRIBUTION, "version": version, "courses": courses}
 
     old_doc = None
     if OUT.exists():
@@ -420,7 +711,8 @@ def main() -> int:
     if old_doc == new_doc:
         log("변경 없음")
     else:
-        new_doc_out = {"version": version, "generatedAt": datetime.now(KST).isoformat(timespec="seconds"), "courses": courses}
+        new_doc_out = {"attribution": ATTRIBUTION, "version": version,
+                       "generatedAt": datetime.now(KST).isoformat(timespec="seconds"), "courses": courses}
         OUT.write_text(json.dumps(new_doc_out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         log(f"courses.json 갱신: 코스 {len(courses)}개, version {version}")
 

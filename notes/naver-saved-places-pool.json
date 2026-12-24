@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-24",
   "source": "네이버 지도 저장 리스트 12개 폴더 공개 링크 (naver.me)",
-  "description": "2026-12-21 네이버 지도 저장 리스트 12개 폴더에서 추출한 음식점·카페·숙박 후보 전체 428곳. 이 가운데 109곳은 10km 이내로 data/courses.json의 30개 코스 foods·cafes·lodgings에 반영되어 attachedCourses에 해당 코스 id가 들어 있고, 나머지 319곳은 미부착(attachedCourses: [])이다. 매주 화요일 신규 코스 10곳에 10km 이내 장소를 자동 매칭·추가할 때 쓰는 풀. 2026-12-22 신규 코스 10곳에 8곳(경주 4·순천 3·임실 1)을 추가 부착했다.",
+  "description": "2026-12-21 네이버 지도 저장 리스트 12개 폴더에서 추출한 음식점·카페·숙박 후보 전체 437곳. 이 가운데 109곳은 10km 이내로 data/courses.json의 30개 코스 foods·cafes·lodgings에 반영되어 attachedCourses에 해당 코스 id가 들어 있고, 나머지 328곳은 미부착(attachedCourses: [])이다. 매주 화요일 신규 코스 10곳에 10km 이내 장소를 자동 매칭·추가할 때 쓰는 풀. 2026-12-22 신규 코스 10곳에 8곳(경주 4·순천 3·임실 1)을 추가 부착했다. 2026-12-24 코스에서 직선거리 10km를 넘던 장소 9곳을 풀로 반환해(attachedCourses: [], reason: over_10km) 437곳이 됐다(네이버 저장 폴더 출처가 아닌 기존 코스 장소라 byFolder에는 넣지 않음).",
   "criteria": {
     "distanceBasis": "Haversine 직선거리 — 장소 좌표에서 코스의 start·waypoints·end까지 최단 거리",
     "attached": "10.0km 이하 109곳 — 2026-12-21 101곳 + 2026-12-22에 신규 코스 10곳 기준 10km 이내 8곳(경주 4·순천 3·임실 1) 추가 부착, 30개 코스에 부착(attachedCourses에 코스 id)",
-    "unattached": "10.0km 초과 80곳 + 코스별 상한(맛집 5·카페 3·숙소 2) 초과 226곳 + 30km 초과 12곳 + 폐업 언급 제외 1곳 = 319곳 (attachedCourses: [])",
+    "unattached": "10.0km 초과 89곳 + 코스별 상한(맛집 5·카페 3·숙소 2) 초과 226곳 + 30km 초과 12곳 + 폐업 언급 제외 1곳 = 328곳 (attachedCourses: [])",
     "note": "lookedUp=false 인 항목은 카카오맵 상세 조회 전이라 kakaoPlaceId·hours가 비어 있고 좌표는 네이버 북마크 좌표입니다. lat/lng는 카카오맵 매칭이 있으면 그 좌표, 없으면 네이버 좌표입니다. 2026-12-22에 부착한 미조회 4곳(황오실비·이쁜여우핫도그·나루·육사 순희집밥)은 카카오맵에서 검증해 채웠고, 오르페우 순천은 카카오맵에서 확인되지 않아 부착하지 않았습니다."
   },
-  "count": 428,
+  "count": 437,
   "counts": {
-    "total": 428,
+    "total": 437,
     "attached": 109,
-    "unattached": 319,
+    "unattached": 328,
     "byAttachment": {
       "attached": 109,
-      "unattached": 319
+      "unattached": 328
     },
     "byReason": {
       "attached_within_10km": 109,
-      "over_10km": 80,
+      "over_10km": 89,
       "cap_exceeded": 226,
       "over_30km": 12,
       "closed_excluded": 1
     },
     "byBucket": {
-      "foods": 353,
-      "cafes": 60,
+      "foods": 359,
+      "cafes": 63,
       "lodgings": 15
     },
     "byFolder": {
@@ -11492,6 +11492,195 @@
       },
       "attachedCourses": [],
       "reason": "closed_excluded",
+      "lookedUp": false
+    },
+    {
+      "name": "포항특미물회",
+      "bucket": "foods",
+      "category": "물회",
+      "address": "경북 포항시 북구 동빈로 106",
+      "lat": 36.0464068636787,
+      "lng": 129.37012463935,
+      "kakaoPlaceId": "10890907",
+      "hours": "매일 09:00~20:30",
+      "note": "포항 시내 출발 전 점심. 주차권을 받아 병원 주차장에 세운다",
+      "url": "https://place.map.kakao.com/10890907",
+      "source": "courses_removed_2026-12-24",
+      "nearestCourse": {
+        "id": "pohang-homigot-yeongdeok-coast",
+        "title": "포항 호미곶·영덕 대게로 코스",
+        "distanceKm": 17.91
+      },
+      "attachedCourses": [],
+      "reason": "over_10km",
+      "lookedUp": false
+    },
+    {
+      "name": "종가찜닭",
+      "bucket": "foods",
+      "category": "안동찜닭",
+      "address": "경북 안동시 번영길 11",
+      "lat": 36.565643626645,
+      "lng": 128.727759729412,
+      "kakaoPlaceId": "25466113",
+      "hours": "매일 10:00~21:30",
+      "note": "안동찜닭골목. 주차는 구시장 공영주차장(최초 60분 500원)",
+      "url": "https://place.map.kakao.com/25466113",
+      "source": "courses_removed_2026-12-24",
+      "nearestCourse": {
+        "id": "andong-hahoe-bultangodo",
+        "title": "안동 하회마을·낙동강 코스",
+        "distanceKm": 16.64
+      },
+      "attachedCourses": [],
+      "reason": "over_10km",
+      "lookedUp": false
+    },
+    {
+      "name": "아차가",
+      "bucket": "cafes",
+      "category": "젤라또·커피",
+      "address": "경북 안동시 문화광장길 40-5",
+      "lat": 36.56492026553032,
+      "lng": 128.73128775015536,
+      "kakaoPlaceId": "501790577",
+      "hours": "12:00~18:00, 월 휴무",
+      "note": "안동 시내 문화광장 옆. 마무리 디저트",
+      "url": "https://place.map.kakao.com/501790577",
+      "source": "courses_removed_2026-12-24",
+      "nearestCourse": {
+        "id": "andong-hahoe-bultangodo",
+        "title": "안동 하회마을·낙동강 코스",
+        "distanceKm": 16.57
+      },
+      "attachedCourses": [],
+      "reason": "over_10km",
+      "lookedUp": false
+    },
+    {
+      "name": "396커피컴퍼니",
+      "bucket": "cafes",
+      "category": "로스터리 카페",
+      "address": "경북 안동시 옥동길 32",
+      "lat": 36.56003038289145,
+      "lng": 128.69992444167062,
+      "kakaoPlaceId": "1755664581",
+      "hours": "매일 09:00~21:00(일 18:00)",
+      "note": "안동 시내 로스터리. 주차가 편하다",
+      "url": "https://place.map.kakao.com/1755664581",
+      "source": "courses_removed_2026-12-24",
+      "nearestCourse": {
+        "id": "andong-hahoe-bultangodo",
+        "title": "안동 하회마을·낙동강 코스",
+        "distanceKm": 16.38
+      },
+      "attachedCourses": [],
+      "reason": "over_10km",
+      "lookedUp": false
+    },
+    {
+      "name": "곰소포구젓갈식당",
+      "bucket": "foods",
+      "category": "젓갈백반",
+      "address": "전북 부안군 진서면 곰소항길 69",
+      "lat": 35.5869006401346,
+      "lng": 126.607347745518,
+      "kakaoPlaceId": null,
+      "hours": "매일 09:00~19:00",
+      "note": "2일차 점심, 곰소젓갈시장 안",
+      "url": null,
+      "source": "courses_removed_2026-12-24",
+      "nearestCourse": {
+        "id": "saemangeum-janjado-buan",
+        "title": "새만금방조제~장자도~부안 1박 투어",
+        "distanceKm": 13.46
+      },
+      "attachedCourses": [],
+      "reason": "over_10km",
+      "lookedUp": false
+    },
+    {
+      "name": "평창대관령카페 6.55",
+      "bucket": "cafes",
+      "category": "카페",
+      "address": "강원 평창군 대관령면 올림픽로 1199",
+      "lat": 37.61578990492213,
+      "lng": 128.64653929690482,
+      "kakaoPlaceId": "47167026",
+      "hours": "매일 10:00~18:00(라스트오더 17:30)",
+      "note": "올림픽로변. 4.7점(31)",
+      "url": "https://place.map.kakao.com/47167026",
+      "source": "courses_removed_2026-12-24",
+      "nearestCourse": {
+        "id": "pyeongchang-daegwallyeong-woljeongsa",
+        "title": "평창 대관령·오대산 월정사 코스",
+        "distanceKm": 12.24
+      },
+      "attachedCourses": [],
+      "reason": "over_10km",
+      "lookedUp": false
+    },
+    {
+      "name": "지리산버거",
+      "bucket": "foods",
+      "category": "햄버거",
+      "address": "경남 산청군 시천면 지리산대로 473 1층",
+      "lat": 35.29547141288661,
+      "lng": 127.75370755522876,
+      "kakaoPlaceId": "81899896",
+      "hours": "월 10:30~18:00 · 화~수 휴무 · 목~일 10:30~18:00",
+      "note": "중산리 종점. 지리산흑돼지버거 9,500원. 무료 주차. 4.7점(36)",
+      "url": "https://place.map.kakao.com/81899896",
+      "source": "courses_removed_2026-12-24",
+      "nearestCourse": {
+        "id": "hamyang-jianjae-odoje",
+        "title": "함양 지안재·오도재 코스",
+        "distanceKm": 12.04
+      },
+      "attachedCourses": [],
+      "reason": "over_10km",
+      "lookedUp": false
+    },
+    {
+      "name": "회동집",
+      "bucket": "foods",
+      "category": "곤드레밥·메밀전",
+      "address": "강원 정선군 정선읍 5일장길 37-10",
+      "lat": 37.38093421250798,
+      "lng": 128.66464629951471,
+      "kakaoPlaceId": "9633072",
+      "hours": "09:00~18:00 (휴무일은 카카오맵 확인)",
+      "note": "정선 5일장 골목. 주차는 시장 공영주차장을 쓰고 도보 2분",
+      "url": "https://place.map.kakao.com/9633072",
+      "source": "courses_removed_2026-12-24",
+      "nearestCourse": {
+        "id": "jeongseon-donggang-yeongwol",
+        "title": "정선 동강·영월 청령포 코스",
+        "distanceKm": 11.41
+      },
+      "attachedCourses": [],
+      "reason": "over_10km",
+      "lookedUp": false
+    },
+    {
+      "name": "산마을",
+      "bucket": "foods",
+      "category": "산채 정식·황태구이",
+      "address": "강원 인제군 북면 미시령로 1205-20",
+      "lat": 38.20300575450672,
+      "lng": 128.34689700463122,
+      "kakaoPlaceId": "1507346146",
+      "hours": "월~수·금~일 10:00~18:00(라스트오더 17:00), 목 휴무",
+      "note": "미시령 옛길 초입. 고개 오르기 전 든든하게 먹는 집",
+      "url": "https://place.map.kakao.com/1507346146",
+      "source": "courses_removed_2026-12-24",
+      "nearestCourse": {
+        "id": "inje-misiryeong-sokcho",
+        "title": "인제 미시령 옛길·속초 코스",
+        "distanceKm": 12.48
+      },
+      "attachedCourses": [],
+      "reason": "over_10km",
       "lookedUp": false
     }
   ]
