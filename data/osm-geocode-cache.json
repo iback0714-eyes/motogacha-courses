@@ -6023,7 +6023,7 @@
   "updatedAt": "2026-12-24",
   "source": "OSM Overpass API 일치 후보 23곳 (/workspace/work/motogacha/policy2/overpass-preview.json)",
   "validation": "카카오모빌리티 길찾기 car_type=7, priority=RECOMMEND, summary=true 사전 검증 (/workspace/work/motogacha/policy2/route_validation_23.json)",
-  "description": "2026-12-24 Overpass 일치 후보 23곳 중 길찾기 검증을 통과한 21곳을 리포트 start/waypoints/end 에 lat·lon·\"coordSource\": \"osm-manual\"·\"osmId\"로 기록한 이력. build_courses.py 는 리포트의 lat/lon 을 읽어 coordSource osm-manual 로 쓰며 이 섹션은 이력용이다(기존 queries·holds 불변). 검증 실패 2곳(내촌IC result_code 1, 소금산 그랜드밸리 매표소 result_code 104)은 반영하지 않고 unmatched 로 남겼다.",
+  "description": "2026-12-24 Overpass 일치 후보 23곳 중 길찾기 검증을 통과한 21곳을 리포트 start/waypoints/end 에 lat·lon·\"coordSource\": \"osm-manual\"·\"osmId\"로 기록한 이력. build_courses.py 는 리포트의 lat/lon 을 읽어 coordSource osm-manual 로 쓰며 이 섹션은 이력용이다(기존 queries·holds 불변). 검증 실패 2곳 중 내촌IC(result_code 1)는 호리님 선택으로 내촌면사무소(node/7825510314)로 대체(excluded에 replaced 이력 유지), 소금산 그랜드밸리 매표소(result_code 104)는 build_courses.py destination 길찾기 예외로 채택해 entries에 추가했다. 총 entries 23건.",
   "entries": [
    {
     "courseId": "busan-gijang-songjeong",
@@ -6268,6 +6268,25 @@
     "flags": []
    },
    {
+    "courseId": "pocheon-gwangneung-sanjeong",
+    "title": "포천 광릉숲·산정호수",
+    "kind": "exit",
+    "name": "내촌면사무소",
+    "report": "2026-12-21.md",
+    "reportDate": "2026-12-21",
+    "lat": 37.7862115,
+    "lon": 127.2286302,
+    "coordSource": "osm-manual",
+    "osmId": "node/7825510314",
+    "osmName": "내촌면사무소",
+    "osmUrl": "https://www.openstreetmap.org/node/7825510314",
+    "distanceM": 1448.5,
+    "match": "full",
+    "flags": [
+     "기존 내촌IC(node/11591154026, result_code 1) 대체 — 호리님 선택(내촌면사무소). 길찾기 검증 88,034m·result_code 0"
+    ]
+   },
+   {
     "courseId": "sacheon-bito-samcheonpo",
     "title": "사천 비토섬·삼천포대교",
     "kind": "entry",
@@ -6374,6 +6393,25 @@
     ]
    },
    {
+    "courseId": "wonju-sogeumsan-grandvalley",
+    "title": "원주 소금산 그랜드밸리",
+    "kind": "entry",
+    "name": "소금산 그랜드밸리 매표소",
+    "report": "2026-12-04.md",
+    "reportDate": "2026-12-04",
+    "lat": 37.3627468,
+    "lon": 127.8348827,
+    "coordSource": "osm-manual",
+    "osmId": "node/12636148861",
+    "osmName": "소금산 그랜드밸리",
+    "osmUrl": "https://www.openstreetmap.org/node/12636148861",
+    "distanceM": 14.4,
+    "match": "full",
+    "flags": [
+     "기존 excluded(result_code 104, 출발=도착 0m) → build_courses.py destination 길찾기 예외로 채택"
+    ]
+   },
+   {
     "courseId": "yangyang-hajodae-namae",
     "title": "양양 하조대·남애 해안 코스",
     "kind": "entry",
@@ -6402,21 +6440,15 @@
     "osmId": "node/11591154026",
     "osmUrl": "https://www.openstreetmap.org/node/11591154026",
     "distanceM": 686.0,
-    "result": "excluded_not_adopted",
-    "reason": "result_code 1 (길찾기 결과를 찾을 수 없음) — car_type=7 도착지로 경로 없음"
-   },
-   {
-    "courseId": "wonju-sogeumsan-grandvalley",
-    "title": "원주 소금산 그랜드밸리",
-    "kind": "entry",
-    "name": "소금산 그랜드밸리 매표소",
-    "lat": 37.3627468,
-    "lon": 127.8348827,
-    "osmId": "node/12636148861",
-    "osmUrl": "https://www.openstreetmap.org/node/12636148861",
-    "distanceM": 14.4,
-    "result": "excluded_not_adopted",
-    "reason": "result_code 104 (출발지와 도착지가 5 m 이내) — 후보 node가 코스 exit와 같은 좌표(0m)가 됨"
+    "result": "replaced_by_user_choice",
+    "reason": "result_code 1 (길찾기 결과를 찾을 수 없음) — car_type=7 도착지로 경로 없음. 호리님이 대체 지점 내촌면사무소(node/7825510314)를 선택해 replaced",
+    "replacedBy": {
+     "name": "내촌면사무소",
+     "lat": 37.7862115,
+     "lon": 127.2286302,
+     "osmId": "node/7825510314",
+     "osmUrl": "https://www.openstreetmap.org/node/7825510314"
+    }
    }
   ]
  }

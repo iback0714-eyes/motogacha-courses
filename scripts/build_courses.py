@@ -432,6 +432,12 @@ def apply_km(course: dict, raw: dict, prev: dict | None) -> None:
     is_destination = (course.get("type") or "riding") == "destination"
     report_km = number_km(raw.get("courseKm"), allow_zero=is_destination)
 
+    # 목적지형 코스는 출발=도착(0m)이어도 길찾기를 호출하지 않고 리포트 값만 쓴다.
+    if is_destination:
+        course["courseKm"] = report_km
+        course["courseKmReport"] = report_km
+        return
+
     # 경유지 없는 순환 코스는 길찾기 계산을 생략하고 리포트 값만 쓴다.
     pts = route_points(course)
     if (not (course.get("waypoints") or [])
