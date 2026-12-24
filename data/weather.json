@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:07:56+09:00",
+  "generatedAt": "2026-12-24T22:35:16+09:00",
   "base": "20261224 2000",
   "source": "기상청 단기예보",
   "courses": {
@@ -3491,7 +3491,7 @@
       {
         "date": "2026-12-24",
         "tmin": -1,
-        "tmax": 0,
+        "tmax": -1,
         "am": {
           "sky": null,
           "rain": null,
@@ -3530,8 +3530,8 @@
       },
       {
         "date": "2026-12-26",
-        "tmin": -15,
-        "tmax": -7,
+        "tmin": -16,
+        "tmax": -8,
         "am": {
           "sky": "맑음",
           "rain": null,
@@ -3543,7 +3543,7 @@
           "pop": 0
         },
         "popMax": 0,
-        "windMax": 4.6,
+        "windMax": 4.7,
         "flags": [
           "ice"
         ]
