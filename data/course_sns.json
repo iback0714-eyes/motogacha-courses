@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-24",
-  "updatedAt": "2026-12-24T20:35:09+09:00",
+  "version": "2026-12-25",
+  "updatedAt": "2026-12-25T18:46:59+09:00",
   "items": [
     {
       "courseId": "changwon-machang-guisan",
@@ -85,6 +85,34 @@
       ],
       "blogFile": "notes/sns-riding-packages/2026-12-24-sacheon-bito-samcheonpo-blog.md",
       "instaFile": "notes/sns-riding-packages/2026-12-24-sacheon-bito-samcheonpo-insta.md"
+    },
+    {
+      "courseId": "geoje-windyhill-hakdong",
+      "issue": 4,
+      "date": "2026-12-25",
+      "title": "거제 바람의언덕·학동 몽돌해변",
+      "region": "경남",
+      "status": "packaged",
+      "blogUrl": "",
+      "instaUrl": "",
+      "landmarks": [
+        {
+          "name": "신선대 (신선대 전망대)",
+          "address": "경남 거제시 남부면 갈곶리 산 21-21",
+          "kakaoUrl": "https://place.map.kakao.com/7832592",
+          "kakaoPlaceId": "7832592",
+          "note": "상시 개방·연중무휴·입장료 무료·주차 가능(전망대 앞 소형). 도로명 주소 없음 — 내비게이션 '신선대전망대'. 바람의언덕에서 직선 약 0.6km. 문의 거제관광안내소 055-639-4178"
+        },
+        {
+          "name": "거제 해금강 (해금강유람선)",
+          "address": "경남 거제시 남부면 해금강로 270",
+          "kakaoUrl": "https://place.map.kakao.com/17787105",
+          "kakaoPlaceId": "17787105",
+          "note": "명승 제2호. 선상코스 약 50분·해금강+외도보타니아 약 2시간 40분. 대인 선상코스 온라인 주중 16,000원·주말 17,000원 / 현장 주중 17,000원·주말 18,000원. 출항 시간표는 hggtour.net 확인, 승선 시 신분증 지참. 문의 1577-6951"
+        }
+      ],
+      "blogFile": "notes/sns-riding-packages/2026-12-25-geoje-windyhill-hakdong-blog.md",
+      "instaFile": "notes/sns-riding-packages/2026-12-25-geoje-windyhill-hakdong-insta.md"
     }
   ]
 }
