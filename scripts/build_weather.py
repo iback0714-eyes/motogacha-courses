@@ -33,6 +33,7 @@ FORECAST_DAYS = 4  # 오늘 포함 4일(오늘~+3일)
 SLEEP_BETWEEN = 0.2
 MAX_TRIES = 3  # 실패 시 재시도 포함 최대 시도 횟수
 TIMEOUT = 20
+OUTAGE_GRIDS = 5  # 처음부터 연달아 이만큼 격자가 실패하면 기상청 장애로 보고 바로 중단
 SOURCE = "기상청 단기예보"
 
 # 인증 키 자체 오류 — 재시도·이전 발표 시각 시도 없이 바로 중단
@@ -80,6 +81,10 @@ class AuthError(Exception):
         super().__init__(f"resultCode={code}, resultMsg={msg}")
         self.code = code
         self.msg = msg
+
+
+class OutageError(Exception):
+    """기상청 서버 장애로 보이는 경우(처음 격자들이 연달아 실패)."""
 
 
 class FetchError(Exception):
@@ -510,6 +515,8 @@ def build(now: datetime) -> tuple[dict, dict]:
             raise
         if items is None or used is None:
             failed_grids.append(g)
+            if not grid_items and len(failed_grids) >= OUTAGE_GRIDS:
+                raise OutageError(f"처음 격자 {len(failed_grids)}곳 연속 실패")
             continue
         grid_items[g] = items
         grid_base[g] = used
@@ -564,6 +571,9 @@ def main() -> int:
         payload, stats = build(now)
     except AuthError as e:
         log(f"인증 키 오류로 중단: resultCode={e.code}, resultMsg={e.msg}")
+        return 1
+    except OutageError as e:
+        log(f"기상청 응답 없음으로 중단({e}). 기존 data/weather.json 을 유지합니다.")
         return 1
     except Exception as e:  # noqa: BLE001
         log(f"오류: {type(e).__name__}: {mask(e)}")
