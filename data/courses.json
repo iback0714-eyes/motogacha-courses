@@ -1,7 +1,7 @@
 {
   "attribution": "© OpenStreetMap contributors",
   "version": "2026-12-22",
-  "generatedAt": "2026-12-24T22:35:02+09:00",
+  "generatedAt": "2026-12-26T14:56:33+09:00",
   "courses": [
     {
       "id": "yesan-yedangho-deoksan",
@@ -976,6 +976,28 @@
           "url": "https://place.map.kakao.com/24581041",
           "kakaoPlaceId": "24581041",
           "placeUrl": "https://place.map.kakao.com/24581041"
+        },
+        {
+          "name": "건계정",
+          "lat": 35.6926596594784,
+          "lon": 127.879207059536,
+          "category": "해물찜닭·백숙",
+          "hours": "매일 11:00~21:00",
+          "note": "귀가길 거창읍. 수승대에서 약 8.5km. 해물찜닭 46,000원. 식당 앞·인근 공영주차장. 5.0점(1)",
+          "url": "https://place.map.kakao.com/23851598",
+          "kakaoPlaceId": "23851598",
+          "placeUrl": "https://place.map.kakao.com/23851598"
+        },
+        {
+          "name": "흥부골남원추어탕",
+          "lat": 35.459734919377,
+          "lon": 127.605196108615,
+          "category": "추어탕",
+          "hours": "월·화·목·금·토·일 09:50~15:00 (라스트오더 14:30) · 수 휴무",
+          "note": "오도재 넘어 인월 — 점심 영업. 추어탕 12,000원·흥부정식 20,000원(2인 이상)·미꾸리깻잎튀김 20,000원. 무료 주차. 4.4점(51)",
+          "url": "https://place.map.kakao.com/10967467",
+          "kakaoPlaceId": "10967467",
+          "placeUrl": "https://place.map.kakao.com/10967467"
         }
       ],
       "fixedCafes": [
@@ -3203,6 +3225,50 @@
           "url": "https://place.map.kakao.com/751862121",
           "kakaoPlaceId": "751862121",
           "placeUrl": "https://place.map.kakao.com/751862121"
+        },
+        {
+          "name": "옥산장돌과이야기",
+          "lat": 37.473263963689455,
+          "lon": 128.7262727119343,
+          "category": "곤드레밥 한정식·더덕구이",
+          "hours": "화~일 08:00~19:30 (브레이크 15:00~16:30) · 월 휴무",
+          "note": "아우라지 인근. 곤드레밥 한정식 20,000원·제육볶음·더덕구이·감자전 각 10,000원. 무료 전용 주차장. 4.5점(104)",
+          "url": "https://place.map.kakao.com/8905893",
+          "kakaoPlaceId": "8905893",
+          "placeUrl": "https://place.map.kakao.com/8905893"
+        },
+        {
+          "name": "사랑방식당",
+          "lat": 37.1794051202848,
+          "lon": 128.457940585977,
+          "category": "오징어불백·돼지불백",
+          "hours": "월~토 11:00~19:30 · 일 휴무 · 15시 이후 포장판매만",
+          "note": "점심 권장 — 15시 이후엔 포장만(비조리). 오징어불백 14,000원·돼지불백 12,000원(공기밥 포함). 무료 주차. 4.2점(97)",
+          "url": "https://place.map.kakao.com/26341186",
+          "kakaoPlaceId": "26341186",
+          "placeUrl": "https://place.map.kakao.com/26341186"
+        },
+        {
+          "name": "일미닭강정",
+          "lat": 37.183027813938125,
+          "lon": 128.46678218354845,
+          "category": "닭강정",
+          "hours": "화~일 09:30~18:50 · 월 휴무",
+          "note": "간식·포장. 일미닭강정 소 16,000원·중 26,000원·대 52,000원. 유료 주차. 3.4점(160)",
+          "url": "https://place.map.kakao.com/15773806",
+          "kakaoPlaceId": "15773806",
+          "placeUrl": "https://place.map.kakao.com/15773806"
+        },
+        {
+          "name": "동강다슬기 영월본점",
+          "lat": 37.18268806518071,
+          "lon": 128.4803332160191,
+          "category": "다슬기 해장국·정식",
+          "hours": "매일 08:00~19:00 (라스트오더 18:30) · 연중무휴",
+          "note": "다슬기 해장국 12,000원·다슬기 순두부 12,000원·다슬기 비빔밥 15,000원. 전용 주차 없음(가게 앞·맞은편 공영, 영월역 공영 무료). 리뷰 225",
+          "url": "https://place.map.kakao.com/7835033",
+          "kakaoPlaceId": "7835033",
+          "placeUrl": "https://place.map.kakao.com/7835033"
         }
       ],
       "fixedCafes": [
@@ -4338,6 +4404,17 @@
           "url": "https://place.map.kakao.com/17290092",
           "kakaoPlaceId": "17290092",
           "placeUrl": "https://place.map.kakao.com/17290092"
+        },
+        {
+          "name": "도봉산갈비",
+          "lat": 35.4436967560103,
+          "lon": 126.492075677549,
+          "category": "갈비탕·제육",
+          "hours": "월~토 11:00~21:00 (라스트오더 20:00) · 일 휴무(예약 시 가능)",
+          "note": "계마항에서 약 10km, 행정구역은 전북 고창. 인삼갈비탕 15,000원·삼겹제육볶음 14,000원·소머리국밥 10,000원·백반 9,000원. 식당 근처 공터 주차. 3.8점(5)",
+          "url": "https://place.map.kakao.com/16430827",
+          "kakaoPlaceId": "16430827",
+          "placeUrl": "https://place.map.kakao.com/16430827"
         }
       ],
       "fixedCafes": [
@@ -4833,6 +4910,17 @@
           "url": "https://place.map.kakao.com/19380080",
           "kakaoPlaceId": "19380080",
           "placeUrl": "https://place.map.kakao.com/19380080"
+        },
+        {
+          "name": "화정소바",
+          "lat": 35.31889147136486,
+          "lon": 128.26065586651688,
+          "category": "소바",
+          "hours": "매일 10:00~20:00 (라스트오더 19:20)",
+          "note": "의령군청 인근. 들기름소바 11,000원·온소바·냉소바·비빔소바 각 10,000원. 가게 앞 무료 주차, 의령전통시장 공영주차장 권장. 4.3점(84)",
+          "url": "https://place.map.kakao.com/1187864317",
+          "kakaoPlaceId": "1187864317",
+          "placeUrl": "https://place.map.kakao.com/1187864317"
         }
       ],
       "fixedCafes": [
@@ -4933,6 +5021,50 @@
           "url": "https://place.map.kakao.com/804544924",
           "kakaoPlaceId": "804544924",
           "placeUrl": "https://place.map.kakao.com/804544924"
+        },
+        {
+          "name": "케네디홀레스토랑",
+          "lat": 34.8336145510565,
+          "lon": 128.410882257039,
+          "category": "경양식·돈까스 안주",
+          "hours": "매일 11:30~22:00 (라스트오더 21:00) · 연중무휴",
+          "note": "저녁 영업 · 숙박 시 추천. 통영대교 인근. 돈까스 안주 25,000원·비후까스 안주 35,000원·왕새우 후라이 46,000원·케네디홀 스페샬 65,000원. 가게 앞뒤 주차 가능. 4.3점(12)",
+          "url": "https://place.map.kakao.com/8105189",
+          "kakaoPlaceId": "8105189",
+          "placeUrl": "https://place.map.kakao.com/8105189"
+        },
+        {
+          "name": "서울식당",
+          "lat": 34.840696597181854,
+          "lon": 128.42499170223698,
+          "category": "낙지요리",
+          "hours": "화~일 11:00~15:00 (라스트오더 14:20) · 월 휴무",
+          "note": "점심 영업. 도남관광단지 인근. 낙지볶음 12,000원·낙지새우·낙지삼겹·낙지차돌. 인근 공영주차장(관광공사 자료는 주차 불가 표기). 5.0점(9)",
+          "url": "https://place.map.kakao.com/9107771",
+          "kakaoPlaceId": "9107771",
+          "placeUrl": "https://place.map.kakao.com/9107771"
+        },
+        {
+          "name": "한려곰장어",
+          "lat": 34.8430832045196,
+          "lon": 128.431443544656,
+          "category": "곰장어구이·자연산 매운탕",
+          "hours": "월~금 06:00~20:00 · 토~일 06:00~19:30 · 격주 월 휴무",
+          "note": "아침·해장. 곰장어 두루치기·쏨뱅이 18,000원·탱수 18,000원·쑤기미·뽈락구이. 무료 주차. 4.4점(14)",
+          "url": "https://place.map.kakao.com/15425595",
+          "kakaoPlaceId": "15425595",
+          "placeUrl": "https://place.map.kakao.com/15425595"
+        },
+        {
+          "name": "한려갈비",
+          "lat": 34.8418037232888,
+          "lon": 128.417869910491,
+          "category": "돼지갈비·갈비찜",
+          "hours": "매일 10:50~22:00 · 명절 다음날 휴무(전화 문의)",
+          "note": "저녁 영업 · 숙박 시 추천. 통영대교 인근. 돼지갈비(150g) 10,000원·소갈비찜(중) 40,000원·해물소갈비찜(중) 45,000원·갈비탕 8,000원. 서호복개천 무료 공영주차장 122m. 4.8점(4)",
+          "url": "https://place.map.kakao.com/10112960",
+          "kakaoPlaceId": "10112960",
+          "placeUrl": "https://place.map.kakao.com/10112960"
         }
       ],
       "fixedCafes": [
@@ -7154,6 +7286,17 @@
           "url": "https://place.map.kakao.com/8470936",
           "kakaoPlaceId": "8470936",
           "placeUrl": "https://place.map.kakao.com/8470936"
+        },
+        {
+          "name": "지리산식당",
+          "lat": 35.2435442504393,
+          "lon": 127.488184468289,
+          "category": "산채정식·흑돼지",
+          "hours": "매일 07:30~21:00",
+          "note": "천은사에서 약 3.6km, 화엄사 입구 길. 흑돼지(200g) 17,000원·산채더덕구이정식 19,000원·산채비빔밥 10,000원·송이버섯전. 매장 앞 소규모 주차, 화엄사 공영주차장. 3.9점(7)",
+          "url": "https://place.map.kakao.com/646611750",
+          "kakaoPlaceId": "646611750",
+          "placeUrl": "https://place.map.kakao.com/646611750"
         }
       ],
       "fixedCafes": [
