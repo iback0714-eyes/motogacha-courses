@@ -1,7 +1,7 @@
 {
   "attribution": "© OpenStreetMap contributors",
   "version": "2026-12-29",
-  "generatedAt": "2026-12-30T22:52:02+09:00",
+  "generatedAt": "2026-12-31T15:50:37+09:00",
   "courses": [
     {
       "id": "palgongsan-hantijae",
@@ -639,26 +639,26 @@
       },
       "waypoints": [
         {
-          "name": "양촌리",
-          "lat": 35.03626,
-          "lon": 128.45901,
+          "name": "양촌리 입구",
+          "lat": 35.0427183,
+          "lon": 128.4632257,
           "coordSource": "osm-manual"
         }
       ],
       "exit": {
-        "name": "용정리",
-        "lat": 35.0189,
-        "lon": 128.4747,
+        "name": "용정리 입구",
+        "lat": 35.01408,
+        "lon": 128.47856,
         "coordSource": "osm-manual"
       },
       "foodZone": {
-        "lat": 35.0189,
-        "lon": 128.4747,
+        "lat": 35.01408,
+        "lon": 128.47856,
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 35.0189,
-        "lon": 128.4747,
+        "lat": 35.01408,
+        "lon": 128.47856,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -742,7 +742,7 @@
       "addedAt": "2026-12-29",
       "updatedAt": "2026-12-29",
       "courseKm": 12,
-      "courseKmCalc": 12
+      "courseKmCalc": 10
     },
     {
       "id": "gangneung-heonhwa-ro",
@@ -2613,12 +2613,6 @@
           "lat": 37.7319368,
           "lon": 128.5919951,
           "coordSource": "osm"
-        },
-        {
-          "name": "효석문화마을",
-          "lat": 37.612208,
-          "lon": 128.3684384,
-          "coordSource": "osm-manual"
         }
       ],
       "exit": {
@@ -4564,19 +4558,19 @@
         }
       ],
       "exit": {
-        "name": "안동호 선성수상길",
-        "lat": 36.6978282,
-        "lon": 128.8198207,
+        "name": "선성수상길 주차장",
+        "lat": 36.6979296,
+        "lon": 128.8137008,
         "coordSource": "osm-manual"
       },
       "foodZone": {
-        "lat": 36.6978282,
-        "lon": 128.8198207,
+        "lat": 36.6979296,
+        "lon": 128.8137008,
         "radiusM": 5000
       },
       "landmarkZone": {
-        "lat": 36.6978282,
-        "lon": 128.8198207,
+        "lat": 36.6979296,
+        "lon": 128.8137008,
         "radiusM": 10000
       },
       "lodgingZone": null,
@@ -6522,9 +6516,9 @@
       },
       "waypoints": [
         {
-          "name": "물건리 방조어부림",
-          "lat": 34.78986,
-          "lon": 128.03953,
+          "name": "물건리 입구",
+          "lat": 34.784173,
+          "lon": 128.0428007,
           "coordSource": "osm-manual"
         },
         {
