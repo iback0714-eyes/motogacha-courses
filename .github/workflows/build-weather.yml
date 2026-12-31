@@ -1,3 +1,4 @@
+# hourly weather build
 name: Build MotoGacha Weather JSON
 
 on:
