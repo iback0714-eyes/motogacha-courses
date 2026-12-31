@@ -2,13 +2,18 @@
 data/courses.json 의 모든 코스(entry·exit 좌표)와 주요 도시 21곳(시청 좌표, CITIES)에 대해
 기상청 단기예보(getVilageFcst)를 받아 오늘~3일 뒤 날씨 요약을 data/weather.json 으로 생성한다.
 
-- 좌표 → 기상청 격자(nx, ny) LCC(DFS) 변환, 격자당 1번만 호출(0.2초 간격, 실패 시 최대 3회 시도).
+- 좌표 → 기상청 격자(nx, ny) LCC(DFS) 변환, 격자당 1번만 호출(실패 시 최대 3회 시도).
   도시 격자가 코스 격자와 같으면 그 격자는 한 번만 호출한다.
+- 동시 요청 3개(ThreadPoolExecutor). 요청 간격 0.2초는 전체(전역 rate limiter + Lock) 기준으로 지킨다.
+- 시간 예산 20분: 스크립트 시작(time.monotonic()) 후 TIME_BUDGET 초가 지나면 새 격자 요청을 중단하고 받은 데까지 저장한다.
+  못 받은 코스·도시는 기존 data/weather.json 의 값을 그대로 유지하되, 오늘(KST) 이전 날짜는 제거한다.
+- 첫 바퀴에서 실패한 격자는 끝에 한 번 더 재시도한다(시간 예산 안에서만).
+- 처음 격자 5곳이 연달아 실패하면(아직 하나도 못 받은 상태) 기상청 장애로 보고 즉시 중단(OutageError).
 - 코스의 두 격자(entry/exit)는 '더 나쁜 쪽' 기준으로 합친다.
 - 도시는 격자 하나라 보정 없이 summarize_grid_day 결과를 그대로 쓴다.
-- 예보가 없는 날은 빼고, 날씨를 하나도 못 받은 코스·도시는 뺀다.
-- 출력: generatedAt, base, source, courses, cities(도시별 name·lat·lon·days).
-- 전체 실패(키 오류·모든 격자 실패 등)면 기존 data/weather.json 을 그대로 두고 종료코드 1.
+- 예보가 없는 날은 빼고, 날씨를 하나도 못 받은 코스·도시는 기존 값이 있으면 유지한다.
+- 출력: generatedAt, base(이번에 받은 격자 기준), source, courses, cities(도시별 name·lat·lon·days).
+- 전체 실패(키 오류·모든 격자 실패 등)나 이번에 받은 코스가 0이면 기존 data/weather.json 을 그대로 두고 종료코드 1.
 - generatedAt 을 뺀 내용이 이전과 같으면 파일을 덮어쓰지 않고 종료.
 - 키는 환경변수 KMA_SERVICE_KEY(공공데이터포털 Decoding 키). 로그/예외에 키나 키가 든 URL 을 남기지 않는다.
 - 표준 라이브러리만 사용.
@@ -18,10 +23,12 @@ import math
 import os
 import re
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -37,7 +44,13 @@ SLEEP_BETWEEN = 0.2
 MAX_TRIES = 3  # 실패 시 재시도 포함 최대 시도 횟수
 TIMEOUT = 20
 OUTAGE_GRIDS = 5  # 처음부터 연달아 이만큼 격자가 실패하면 기상청 장애로 보고 바로 중단
+TIME_BUDGET = 20 * 60  # 스크립트 시작 후 이 초가 지나면 새 격자 요청을 중단하고 받은 데까지 저장
+MAX_WORKERS = 3  # 동시 요청 수 (요청 간격 0.2초는 전역 기준으로 유지)
+MIN_CALL_BUDGET = 1.0  # 남은 시간이 이보다 적으면 새 호출을 하지 않는다
 SOURCE = "기상청 단기예보"
+
+# 시간 예산의 기준점 — 스크립트 시작 시점
+START_TIME = time.monotonic()
 
 # 주요 도시 21곳 — 앱 '출발 도우미'용. 시청 위치 좌표(위도, 경도).
 # 출처: OpenStreetMap(Nominatim/Overpass, ODbL) 시청 건물·노드 좌표를 소수 4자리로 반올림.
@@ -99,9 +112,15 @@ PTY_RANK = {
 
 SERVICE_KEY = os.environ.get("KMA_SERVICE_KEY", "").strip()
 
-# 실행 중 채워지는 카운터
+# 실행 중 채워지는 상태 (스레드 공용 — 반드시 락으로 보호)
 call_count = 0
-_last_call_at = 0.0
+_state_lock = threading.Lock()
+_log_lock = threading.Lock()
+_stop_event = threading.Event()  # 인증 오류·장애로 인한 즉시 중단
+_auth_error: "AuthError | None" = None
+_outage_error: "OutageError | None" = None
+_budget_hit = False
+_next_slot_at = 0.0  # 전역 0.2초 간격 예약 시각
 
 
 class AuthError(Exception):
@@ -121,8 +140,34 @@ class FetchError(Exception):
     """일시적 호출 실패(네트워크, HTTP 5xx 등)."""
 
 
+class BudgetExceeded(Exception):
+    """20분 시간 예산을 넘겨 새 호출을 하지 않음."""
+
+
+class StopFetching(Exception):
+    """다른 요청에서 인증 오류·장애가 확인돼 더 이상 격자를 받지 않음."""
+
+
 def log(msg: str) -> None:
-    print(msg, flush=True)
+    with _log_lock:
+        print(msg, flush=True)
+
+
+def _remaining() -> float:
+    """시간 예산에 남은 초."""
+    return TIME_BUDGET - (time.monotonic() - START_TIME)
+
+
+def _reset_run_state() -> None:
+    """한 번의 빌드에 쓸 공용 상태를 초기화한다."""
+    global call_count, _auth_error, _outage_error, _budget_hit, _next_slot_at
+    with _state_lock:
+        call_count = 0
+        _auth_error = None
+        _outage_error = None
+        _budget_hit = False
+        _next_slot_at = time.monotonic()
+    _stop_event.clear()
 
 
 def mask(text: object) -> str:
@@ -243,12 +288,34 @@ def _is_auth_error(code: str, msg: str) -> bool:
     return any(marker in up for marker in AUTH_ERROR_MARKERS)
 
 
+def _reserve_rate_slot() -> float:
+    """전역 0.2초 간격: 이 요청이 시작될 수 있는 시각을 예약하고 대기할 초를 반환한다."""
+    global _next_slot_at
+    with _state_lock:
+        now = time.monotonic()
+        slot = max(now, _next_slot_at)
+        _next_slot_at = slot + SLEEP_BETWEEN
+    return slot - now
+
+
 def _call_api(nx: int, ny: int, base: datetime) -> tuple[str, str, list[dict]]:
-    global call_count, _last_call_at
-    if call_count > 0:
-        wait = SLEEP_BETWEEN - (time.monotonic() - _last_call_at)
-        if wait > 0:
-            time.sleep(wait)
+    global call_count
+    if _stop_event.is_set():
+        raise StopFetching()
+    remaining = _remaining()
+    if remaining < MIN_CALL_BUDGET:
+        raise BudgetExceeded()
+    wait = _reserve_rate_slot()
+    if wait > 0:
+        if wait > remaining - MIN_CALL_BUDGET:
+            raise BudgetExceeded()
+        time.sleep(wait)
+    if _stop_event.is_set():
+        raise StopFetching()
+    remaining = _remaining()
+    if remaining < MIN_CALL_BUDGET:
+        raise BudgetExceeded()
+    timeout = min(TIMEOUT, remaining)
     params = {
         "serviceKey": SERVICE_KEY,
         "dataType": "JSON",
@@ -261,10 +328,10 @@ def _call_api(nx: int, ny: int, base: datetime) -> tuple[str, str, list[dict]]:
     }
     url = API_URL + "?" + urllib.parse.urlencode(params, safe="")
     req = urllib.request.Request(url, headers={"Accept": "application/json"})
-    call_count += 1
-    _last_call_at = time.monotonic()
+    with _state_lock:
+        call_count += 1
     try:
-        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
             raw = r.read().decode("utf-8", errors="replace")
     except urllib.error.HTTPError as e:
         body = ""
@@ -287,7 +354,8 @@ def _call_api(nx: int, ny: int, base: datetime) -> tuple[str, str, list[dict]]:
 def fetch_grid(nx: int, ny: int, bases: tuple[datetime, datetime]) -> tuple[list[dict] | None, datetime | None]:
     """
     한 격자의 예보를 받는다. 최신 발표 시각 → (데이터 없음/오류) 이전 발표 시각 한 번 더.
-    일시 오류는 최대 3회 시도. 인증 키 오류면 AuthError 를 그대로 올린다.
+    일시 오류는 최대 3회 시도. 인증 키 오류면 AuthError, 시간 예산 소진은 BudgetExceeded,
+    다른 요청의 중단(인증 오류·장애)은 StopFetching 을 올린다.
     """
     latest, prev = bases
     for base in (latest, prev):
@@ -297,9 +365,13 @@ def fetch_grid(nx: int, ny: int, bases: tuple[datetime, datetime]) -> tuple[list
                 code, msg, items = _call_api(nx, ny, base)
             except AuthError:
                 raise
+            except (BudgetExceeded, StopFetching):
+                raise
             except FetchError as e:
                 transient += 1
                 log(f"  ! 격자 ({nx},{ny}) {base:%Y%m%d %H%M} 호출 실패 {transient}/{MAX_TRIES}: {mask(e)}")
+                if _stop_event.is_set():
+                    raise StopFetching()
                 continue
             if code == "00" and items:
                 return items, base
@@ -315,6 +387,157 @@ def fetch_grid(nx: int, ny: int, bases: tuple[datetime, datetime]) -> tuple[list
             # 일시 오류 3회 시도 모두 실패
             return None, None
     return None, None
+
+
+def _run_batch(grids: list[tuple[int, int]], bases: tuple[datetime, datetime], first_pass: bool) -> list:
+    """
+    격자 목록을 MAX_WORKERS 스레드로 받는다.
+    outcomes[i]: ("ok", items, used) | ("fail",) | ("skipped",) | ("stopped",) | None(미시도)
+    첫 바퀴(first_pass)에서는 앞 격자부터 결과를 따져 성공이 나오기 전에 OUTAGE_GRIDS 곳이 연달아 실패하면
+    장애로 보고 중단한다(기존 순차 로직과 같은 판정).
+    """
+    global _auth_error, _outage_error, _budget_hit
+    n = len(grids)
+    outcomes: list = [None] * n
+    next_idx = 0
+    idx_lock = threading.Lock()
+    progress_lock = threading.Lock()
+    resolved: dict[int, bool] = {}  # 인덱스 → 성공 여부 (첫 바퀴 장애 판정용)
+    prefix = 0  # 아직 결과가 안 나온 첫 격자 위치
+    prefix_broken = False  # 앞쪽에서 성공이 하나 나왔는지 = "처음부터 연달아 실패" 아님
+    prefix_fails = 0
+
+    def record(i: int, outcome: tuple, ok: bool) -> None:
+        global _outage_error
+        nonlocal prefix, prefix_broken, prefix_fails
+        outcomes[i] = outcome
+        if not first_pass:
+            return
+        with progress_lock:
+            resolved[i] = ok
+            if prefix_broken:
+                return
+            # 순서대로 격자 0,1,2... 를 보며 결과가 나온 대로 따져, 성공이 먼저 나오기 전에
+            # 앞에서부터 OUTAGE_GRIDS 곳이 연달아 실패하면 장애로 본다(기존 순차 로직과 동일한 판정).
+            while prefix < n and prefix in resolved:
+                if resolved[prefix]:
+                    prefix_broken = True
+                    return
+                prefix += 1
+                prefix_fails += 1
+                if prefix_fails >= OUTAGE_GRIDS:
+                    _outage_error = OutageError(f"처음 격자 {prefix_fails}곳 연속 실패")
+                    _stop_event.set()
+                    return
+
+    def worker() -> None:
+        global _auth_error, _budget_hit
+        nonlocal next_idx
+        while True:
+            if _stop_event.is_set():
+                return
+            if _remaining() < MIN_CALL_BUDGET:
+                with progress_lock:
+                    _budget_hit = True
+                return
+            with idx_lock:
+                i = next_idx
+                if i >= n:
+                    return
+                next_idx += 1
+            g = grids[i]
+            try:
+                items, used = fetch_grid(g[0], g[1], bases)
+            except AuthError as e:
+                with _state_lock:
+                    if _auth_error is None:
+                        _auth_error = e
+                _stop_event.set()
+                outcomes[i] = ("stopped",)
+                return
+            except BudgetExceeded:
+                with progress_lock:
+                    _budget_hit = True
+                outcomes[i] = ("skipped",)
+                return
+            except StopFetching:
+                outcomes[i] = ("stopped",)
+                return
+            except Exception as e:  # noqa: BLE001
+                # 한 격자의 예상 못한 오류가 전체 실행을 죽이지 않게 그 격자만 실패로 센다
+                log(f"  ! 격자 ({g[0]},{g[1]}) 처리 오류: {type(e).__name__}: {mask(e)}")
+                record(i, ("fail",), False)
+                continue
+            if items is None or used is None:
+                record(i, ("fail",), False)
+            else:
+                log(f"  · 격자 ({g[0]},{g[1]}) {used:%Y%m%d %H%M}: 항목 {len(items)}개")
+                record(i, ("ok", items, used), True)
+
+    if n == 0:
+        return outcomes
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS, thread_name_prefix="kma-grid") as ex:
+        futures = [ex.submit(worker) for _ in range(min(MAX_WORKERS, n))]
+        for fut in futures:
+            fut.result()
+    return outcomes
+
+
+def fetch_all_grids(all_grids: list[tuple[int, int]], bases: tuple[datetime, datetime]) -> dict:
+    """
+    1차로 모든 격자를 받고, 첫 바퀴에서 실패한 격자는 끝에 한 번 더 재시도한다(시간 예산 안에서만).
+    인증 오류·장애(OutageError)는 그대로 올린다.
+    """
+    outcomes = _run_batch(all_grids, bases, first_pass=True)
+    if _auth_error is not None:
+        raise _auth_error
+    if _outage_error is not None:
+        raise _outage_error
+
+    grid_items: dict[tuple[int, int], list[dict]] = {}
+    grid_base: dict[tuple[int, int], datetime] = {}
+    failed: list[tuple[int, int]] = []
+    skipped: list[tuple[int, int]] = []
+    for g, oc in zip(all_grids, outcomes):
+        if oc is None:
+            skipped.append(g)
+        elif oc[0] == "ok":
+            grid_items[g] = oc[1]
+            grid_base[g] = oc[2]
+        elif oc[0] == "fail":
+            failed.append(g)
+        else:  # skipped / stopped by budget
+            skipped.append(g)
+
+    retried = 0
+    retry_ok = 0
+    if failed and not _stop_event.is_set() and _remaining() >= MIN_CALL_BUDGET:
+        retried = len(failed)
+        log(f"실패 격자 {retried}개 재시도 시작 (남은 시간 {_remaining():.0f}초)")
+        retry_outcomes = _run_batch(failed, bases, first_pass=False)
+        if _auth_error is not None:
+            raise _auth_error
+        still_failed: list[tuple[int, int]] = []
+        for g, oc in zip(failed, retry_outcomes):
+            if oc is not None and oc[0] == "ok":
+                grid_items[g] = oc[1]
+                grid_base[g] = oc[2]
+                retry_ok += 1
+            else:  # 다시 실패 / 재시도도 예산으로 못 함
+                still_failed.append(g)
+        log(f"재시도 결과: {retried}개 중 {retry_ok}개 성공, {len(still_failed)}개 실패")
+        failed = still_failed
+    elif failed:
+        log(f"실패 격자 {len(failed)}개 — 시간 예산 소진/중단으로 재시도하지 않음")
+
+    return {
+        "grid_items": grid_items,
+        "grid_base": grid_base,
+        "failed": failed,
+        "skipped": skipped,
+        "retried": retried,
+        "retry_ok": retry_ok,
+    }
 
 
 # ---------------- 날씨 요약 ----------------
@@ -510,8 +733,40 @@ def course_grids(course: dict) -> list[tuple[int, int]]:
     return grids
 
 
+def _load_old_weather() -> tuple[dict, dict]:
+    """기존 data/weather.json 의 courses·cities (없거나 깨졌으면 빈 dict)."""
+    if not OUT.exists():
+        return {}, {}
+    try:
+        with open(OUT, encoding="utf-8") as f:
+            old = json.load(f)
+    except Exception:  # noqa: BLE001
+        return {}, {}
+    if not isinstance(old, dict):
+        return {}, {}
+    old_courses = old.get("courses")
+    old_cities = old.get("cities")
+    return (
+        old_courses if isinstance(old_courses, dict) else {},
+        old_cities if isinstance(old_cities, dict) else {},
+    )
+
+
+def _recent_days(days: object, today_str: str) -> list[dict]:
+    """기존 값에서 오늘(KST) 이전 날짜를 제거한 일별 목록. 오늘 이후만 남긴다."""
+    if not isinstance(days, list):
+        return []
+    return [
+        d
+        for d in days
+        if isinstance(d, dict) and isinstance(d.get("date"), str) and d["date"] >= today_str
+    ]
+
+
 def build(now: datetime) -> tuple[dict, dict]:
     """weather.json 내용과 카운터 반환."""
+    _reset_run_state()
+
     with open(COURSES, encoding="utf-8") as f:
         courses_data = json.load(f)
     courses = courses_data.get("courses") or []
@@ -539,64 +794,66 @@ def build(now: datetime) -> tuple[dict, dict]:
             all_grids.append(g)
             new_city_grids += 1
 
+    old_courses, old_cities = _load_old_weather()
+
     bases = base_times(now)
     log(f"기준 시각(KST): {now.astimezone(KST).isoformat(timespec='seconds')}")
     log(f"발표 시각: 최신 {bases[0]:%Y%m%d %H%M} / 이전 {bases[1]:%Y%m%d %H%M}")
     log(
         f"코스 {len(per_course)}개, 도시 {len(city_grids)}곳(새 격자 {new_city_grids}개), "
-        f"격자 {len(all_grids)}개"
+        f"격자 {len(all_grids)}개 (동시 {MAX_WORKERS}, 시간 예산 {TIME_BUDGET:.0f}초)"
     )
 
-    grid_items: dict[tuple[int, int], list[dict]] = {}
-    grid_base: dict[tuple[int, int], datetime] = {}
-    failed_grids: list[tuple[int, int]] = []
-
-    for g in all_grids:
-        try:
-            items, used = fetch_grid(g[0], g[1], bases)
-        except AuthError:
-            raise
-        if items is None or used is None:
-            failed_grids.append(g)
-            if not grid_items and len(failed_grids) >= OUTAGE_GRIDS:
-                raise OutageError(f"처음 격자 {len(failed_grids)}곳 연속 실패")
-            continue
-        grid_items[g] = items
-        grid_base[g] = used
-        log(
-            f"  · 격자 ({g[0]},{g[1]}) {used:%Y%m%d %H%M}: 항목 {len(items)}개"
-        )
+    fetched = fetch_all_grids(all_grids, bases)
+    grid_items: dict[tuple[int, int], list[dict]] = fetched["grid_items"]
+    grid_base: dict[tuple[int, int], datetime] = fetched["grid_base"]
+    failed_grids: list[tuple[int, int]] = fetched["failed"]
+    skipped_grids: list[tuple[int, int]] = fetched["skipped"]
 
     today = now.astimezone(KST).date()
+    today_str = today.isoformat()
     dates = [(today + timedelta(days=i)).isoformat() for i in range(FORECAST_DAYS)]
 
     out_courses: dict[str, list[dict]] = {}
+    refreshed_courses = 0
+    kept_course_ids: list[str] = []
+    expired_courses = 0
     for cid, grids in per_course:
         ok_grids = [g for g in grids if g in grid_items]
-        if not ok_grids:
-            continue
         days_out: list[dict] = []
-        for date_str in dates:
-            day_parts = []
-            for g in ok_grids:
-                s = summarize_grid_day(grid_items[g], date_str)
-                if s is not None:
-                    day_parts.append(s)
-            if day_parts:
-                days_out.append(merge_day_summaries(day_parts))
+        if ok_grids:
+            for date_str in dates:
+                day_parts = []
+                for g in ok_grids:
+                    s = summarize_grid_day(grid_items[g], date_str)
+                    if s is not None:
+                        day_parts.append(s)
+                if day_parts:
+                    days_out.append(merge_day_summaries(day_parts))
         if days_out:
             out_courses[cid] = days_out
+            refreshed_courses += 1
+            continue
+        # 못 받은 코스 → 기존 값 유지(오늘 이전 날짜 제거)
+        kept_days = _recent_days(old_courses.get(cid), today_str)
+        if kept_days:
+            out_courses[cid] = kept_days
+            kept_course_ids.append(cid)
+        elif cid in old_courses:
+            expired_courses += 1
 
     # 도시 날씨 — 도시는 격자 하나라 merge 없이 summarize_grid_day 그대로
     out_cities: dict[str, dict] = {}
+    refreshed_cities = 0
+    kept_city_ids: list[str] = []
+    expired_cities = 0
     for cid, name, lat, lon, g in city_grids:
-        if g not in grid_items:
-            continue
         days_out = []
-        for date_str in dates:
-            s = summarize_grid_day(grid_items[g], date_str)
-            if s is not None:
-                days_out.append(s)
+        if g in grid_items:
+            for date_str in dates:
+                s = summarize_grid_day(grid_items[g], date_str)
+                if s is not None:
+                    days_out.append(s)
         if days_out:
             out_cities[cid] = {
                 "name": name,
@@ -604,7 +861,20 @@ def build(now: datetime) -> tuple[dict, dict]:
                 "lon": lon,
                 "days": days_out,
             }
+            refreshed_cities += 1
+            continue
+        # 못 받은 도시 → 기존 값 유지(오늘 이전 날짜 제거)
+        old_city = old_cities.get(cid)
+        kept_days = _recent_days(old_city.get("days") if isinstance(old_city, dict) else None, today_str)
+        if kept_days and isinstance(old_city, dict):
+            kept_city = dict(old_city)
+            kept_city["days"] = kept_days
+            out_cities[cid] = kept_city
+            kept_city_ids.append(cid)
+        elif cid in old_cities:
+            expired_cities += 1
 
+    # base 는 이번에 받은 격자 기준
     used_bases = [grid_base[g] for g in grid_items]
     base = max(used_bases) if used_bases else bases[0]
     payload = {
@@ -617,8 +887,21 @@ def build(now: datetime) -> tuple[dict, dict]:
     stats = {
         "grids": len(all_grids),
         "calls": call_count,
+        "refreshed_grids": len(grid_items),
         "failed_grids": len(failed_grids),
-        "failed_calls": call_count - len(grid_items),  # 참고용
+        "skipped_grids": len(skipped_grids),
+        "retried_grids": fetched["retried"],
+        "retry_success": fetched["retry_ok"],
+        "budget_hit": _budget_hit,
+        "elapsed": time.monotonic() - START_TIME,
+        "refreshed_courses": refreshed_courses,
+        "kept_courses": len(kept_course_ids),
+        "expired_courses": expired_courses,
+        "kept_course_ids": kept_course_ids,
+        "refreshed_cities": refreshed_cities,
+        "kept_cities": len(kept_city_ids),
+        "expired_cities": expired_cities,
+        "kept_city_ids": kept_city_ids,
         "cities": len(out_cities),
         "missing_cities": [c[0] for c in city_grids if c[0] not in out_cities],
     }
@@ -644,16 +927,29 @@ def main() -> int:
         return 1
 
     log(
-        f"격자 수: {stats['grids']}, 호출 수: {stats['calls']}, 실패 수: {stats['failed_grids']}"
+        f"격자 수: {stats['grids']}, 갱신 격자: {stats['refreshed_grids']}, 호출 수: {stats['calls']}, "
+        f"실패 수: {stats['failed_grids']}, 미시도: {stats['skipped_grids']}, "
+        f"재시도: {stats['retried_grids']}개(성공 {stats['retry_success']})"
     )
     log(
-        f"  (실패 수 = 예보를 끝내 받지 못한 격자 수, 재시도 포함 실패한 호출 수: {stats.get('failed_calls', 0)})"
+        f"소요: {stats['elapsed']:.1f}초 / 예산 {TIME_BUDGET:.0f}초"
+        + (" — 시간 예산 도달로 새 격자 요청 중단" if stats["budget_hit"] else "")
     )
+    log(
+        f"갱신 {stats['refreshed_courses'] + stats['refreshed_cities']} / 유지 {stats['kept_courses'] + stats['kept_cities']} "
+        f"— 코스: 갱신 {stats['refreshed_courses']} / 유지 {stats['kept_courses']} (지난 날짜 제외 {stats['expired_courses']}), "
+        f"도시: 갱신 {stats['refreshed_cities']} / 유지 {stats['kept_cities']} (지난 날짜 제외 {stats['expired_cities']}), "
+        f"격자: 갱신 {stats['refreshed_grids']} / 전체 {stats['grids']}"
+    )
+    if stats["kept_course_ids"]:
+        log(f"  유지 코스: {', '.join(stats['kept_course_ids'])}")
+    if stats["kept_city_ids"]:
+        log(f"  유지 도시: {', '.join(stats['kept_city_ids'])}")
     log(f"도시 날씨: {stats['cities']}/{len(CITIES)}개" + (
         f" (누락: {', '.join(stats['missing_cities'])})" if stats["missing_cities"] else ""
     ))
 
-    if not payload["courses"]:
+    if stats["refreshed_courses"] == 0:
         log("오류: 날씨를 받은 코스가 없습니다. 기존 data/weather.json 을 유지합니다.")
         return 1
 
