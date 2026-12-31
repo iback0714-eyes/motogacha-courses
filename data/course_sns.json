@@ -1,0 +1,174 @@
+{
+  "version": "2026-12-30",
+  "updatedAt": "2026-12-30T18:44:51+09:00",
+  "items": [
+    {
+      "courseId": "changwon-machang-guisan",
+      "issue": 1,
+      "date": "2026-12-23",
+      "title": "창원 마창대교·귀산 바다길",
+      "region": "경남",
+      "status": "packaged",
+      "blogUrl": "",
+      "instaUrl": "",
+      "landmarks": [
+        {
+          "name": "가포해안변공원",
+          "address": "경남 창원시 마산합포구 드림베이대로 361",
+          "note": "상시 개방·연중무휴·입장료 무료·주차 가능. 스카이워크 전망대에서 마창대교가 정면으로 보임. 문의 055-220-4507"
+        },
+        {
+          "name": "돝섬해상유원지",
+          "address": "경남 창원시 마산합포구 돝섬2길 101",
+          "note": "동절기 09:00~17:30·30분 간격, 돝섬 가는 마지막 배 16:30·나오는 배 17:30. 유람선 왕복 대인 12,000원, 바이크는 터미널 주차장에 두고 승선(신분증 지참). 매표소: 마산합포구 제2부두로 56 (055-245-4451)"
+        }
+      ],
+      "blogFile": "notes/sns-riding-packages/2026-12-23-changwon-machang-guisan.md",
+      "instaFile": "notes/sns-riding-packages/2026-12-23-changwon-machang-guisan.md"
+    },
+    {
+      "courseId": "jinhae-coastal-loop",
+      "issue": 2,
+      "date": "2026-12-23",
+      "title": "진해 해안도로 (소죽도~행암~제덕~사도)",
+      "region": "경남",
+      "status": "packaged",
+      "blogUrl": "",
+      "instaUrl": "",
+      "landmarks": [
+        {
+          "name": "진해해양공원",
+          "address": "경남 창원시 진해구 명동로 62",
+          "note": "09:00~18:00(매표마감 17:00)·매주 월요일 휴관(야외 시설 개방). 야외 산책로 무료·창원솔라타워 어른 3,500원(창원시민 2,000원). 문의 055-712-0425"
+        },
+        {
+          "name": "진해루해변공원",
+          "address": "경남 창원시 진해구 진희로 142",
+          "note": "상시 개방·연중무휴·입장료 무료·주차 가능. 진해루 누각에서 진해만 전망, 소죽도공원에서 직선 약 0.7km. 진해루 야외공연장은 정비공사로 2026-12-31까지 이용 제한. 문의 055-225-3707"
+        }
+      ],
+      "blogFile": "notes/sns-riding-packages/2026-12-23-jinhae-coastal-loop-blog.md",
+      "instaFile": "notes/sns-riding-packages/2026-12-23-jinhae-coastal-loop-insta.md"
+    },
+    {
+      "courseId": "sacheon-bito-samcheonpo",
+      "issue": 3,
+      "date": "2026-12-24",
+      "title": "사천 비토섬·삼천포대교",
+      "region": "경남",
+      "status": "packaged",
+      "blogUrl": "",
+      "instaUrl": "",
+      "landmarks": [
+        {
+          "name": "사천바다케이블카",
+          "address": "경남 사천시 사천대로 18",
+          "note": "월~목 09:30~18:00(매표 17:00)·금 09:30~19:00·토 09:00~19:00·일 09:00~18:00. 일반캐빈 왕복 대인 18,000원·크리스탈캐빈 23,000원. 당일 현장발권·문의 055-831-7300"
+        },
+        {
+          "name": "비토섬 · 비토어촌체험휴양마을",
+          "address": "경남 사천시 서포면 거북길 447",
+          "note": "별주부전의 무대가 된 섬, 비토섬 갯벌은 사천 8경·썰물 때 월등도 바닷길이 열림. 비토해양낚시공원 동계 07:00~17:00·단순 입장 성인 2,000원. 문의 055-855-7888"
+        }
+      ],
+      "blogFile": "notes/sns-riding-packages/2026-12-24-sacheon-bito-samcheonpo-blog.md",
+      "instaFile": "notes/sns-riding-packages/2026-12-24-sacheon-bito-samcheonpo-insta.md"
+    },
+    {
+      "courseId": "geoje-windyhill-hakdong",
+      "issue": 4,
+      "date": "2026-12-25",
+      "title": "거제 바람의언덕·학동 몽돌해변",
+      "region": "경남",
+      "status": "packaged",
+      "blogUrl": "",
+      "instaUrl": "",
+      "landmarks": [
+        {
+          "name": "신선대 (신선대 전망대)",
+          "address": "경남 거제시 남부면 갈곶리 산 21-21",
+          "note": "상시 개방·연중무휴·입장료 무료·주차 가능(전망대 앞 소형). 도로명 주소 없음 — 내비게이션 '신선대전망대'. 바람의언덕에서 직선 약 0.6km. 문의 거제관광안내소 055-639-4178"
+        },
+        {
+          "name": "거제 해금강 (해금강유람선)",
+          "address": "경남 거제시 남부면 해금강로 270",
+          "note": "명승 제2호. 선상코스 약 50분·해금강+외도보타니아 약 2시간 40분. 대인 선상코스 온라인 주중 16,000원·주말 17,000원 / 현장 주중 17,000원·주말 18,000원. 출항 시간표는 hggtour.net 확인, 승선 시 신분증 지참. 문의 1577-6951"
+        }
+      ],
+      "blogFile": "notes/sns-riding-packages/2026-12-25-geoje-windyhill-hakdong-blog.md",
+      "instaFile": "notes/sns-riding-packages/2026-12-25-geoje-windyhill-hakdong-insta.md"
+    },
+    {
+      "courseId": "gangneung-jumunjin-jeongdongjin-coast",
+      "issue": 5,
+      "date": "2026-12-28",
+      "title": "강릉 주문진·정동진·안목 해안 코스",
+      "region": "강원",
+      "status": "packaged",
+      "blogUrl": "",
+      "instaUrl": "",
+      "landmarks": [
+        {
+          "name": "모래시계공원 (정동진)",
+          "address": "강원특별자치도 강릉시 강동면 헌화로 990-1",
+          "note": "상시 개방·연중무휴·입장료 무료·주차 무료. 1999년 새천년 밀레니엄 기념 공원, 1년에 한 번 뒤집는 모래시계. 정동진역에서 직선 약 0.7km. 문의 033-640-4533"
+        },
+        {
+          "name": "하슬라아트월드",
+          "address": "강원특별자치도 강릉시 강동면 율곡로 1441",
+          "note": "09:00~18:00·연중무휴·주차 무료. 일반 관람권 성인 17,000원(온라인 15,000원)·통합 관람권 22,000원(오션스퀘어관 포함). 정동진역에서 직선 약 2.6km, 안목해변에서 약 9.4km. 문의 033-644-9411"
+        }
+      ],
+      "blogFile": "notes/sns-riding-packages/2026-12-28-gangneung-jumunjin-jeongdongjin-coast-blog.md",
+      "instaFile": "notes/sns-riding-packages/2026-12-28-gangneung-jumunjin-jeongdongjin-coast-insta.md"
+    },
+    {
+      "courseId": "yeosu-dolsan-baekri-seomsum",
+      "issue": 6,
+      "date": "2026-12-29",
+      "title": "여수 돌산 백리섬섬길·향일암",
+      "region": "전남",
+      "status": "packaged",
+      "blogUrl": "",
+      "instaUrl": "",
+      "landmarks": [
+        {
+          "name": "향일암",
+          "address": "전남광주통합특별시 여수시 돌산읍 향일암로 1",
+          "note": "05:00~19:00·연중무휴·입장료 무료. 공영주차장 1시간 무료·이후 10분당 200원·1일 최대 5,000원. 국가지정문화재 명승 '여수 금오산 향일암 일원', 남해 일출 명소. 문의 061-644-4742"
+        },
+        {
+          "name": "오동도",
+          "address": "전남광주통합특별시 여수시 오동도로 222 (수정동 1-2)",
+          "note": "섬 상시 개방·연중무휴·입장료 무료. 동백열차 동절기(11~2월) 09:30~17:00(편도 1,000원·12~13시 미운행). 주차 최초 30분 무료·이후 30분당 500원·1일 최대 5,000원. 768m 방파제·동백나무 3,000여 그루. 문의 061-659-1822"
+        }
+      ],
+      "blogFile": "notes/sns-riding-packages/2026-12-29-yeosu-dolsan-baekri-seomsum-blog.md",
+      "instaFile": "notes/sns-riding-packages/2026-12-29-yeosu-dolsan-baekri-seomsum-insta.md"
+    },
+    {
+      "courseId": "gyeongju-bomun-gampo",
+      "issue": 7,
+      "date": "2026-12-30",
+      "title": "경주 보문호·감포 해안 코스",
+      "region": "경북",
+      "status": "packaged",
+      "blogUrl": "",
+      "instaUrl": "",
+      "landmarks": [
+        {
+          "name": "경주 문무대왕릉",
+          "address": "경북 경주시 문무대왕면 봉길리 30-1",
+          "note": "상시 개방·연중무휴·관람료 무료·주차 무료(봉길리 846-4). 사적 제158호 문무왕 수중릉, 봉길대왕암해변에서 대왕암 조망. 문의 054-779-8166"
+        },
+        {
+          "name": "경주 양남 주상절리 (주상절리 전망대)",
+          "address": "경북 경주시 양남면 동해안로 498-13",
+          "note": "전망대 09:00~18:00(입장마감 17:00)·매주 월 휴무·입장료 무료. 전망대 자체 주차장 없음 — 읍천항(조망타워)·하서항 공용주차장 이용(무료). 천연기념물 제536호, 2017년 개소. 문의 054-775-6366"
+        }
+      ],
+      "blogFile": "notes/sns-riding-packages/2026-12-30-gyeongju-bomun-gampo-blog.md",
+      "instaFile": "notes/sns-riding-packages/2026-12-30-gyeongju-bomun-gampo-insta.md"
+    }
+  ]
+}

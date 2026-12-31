@@ -1,0 +1,48 @@
+name: Build MotoGacha Courses JSON
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "reports/**"
+      - "data/base-courses.json"
+      - "scripts/build_courses.py"
+      - ".github/workflows/build-courses.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-courses
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build data/courses.json
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+     
+        run: python scripts/build_courses.py
+
+      - name: Commit if changed
+        run: |
+          if git status --porcelain data/courses.json data/osm-geocode-cache.json | grep -q .; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/courses.json data/osm-geocode-cache.json
+            git commit -m "courses.json 자동 갱신"
+            git pull --rebase origin main
+            git push
+          else
+            echo "courses.json 변경 없음"
+          fi
