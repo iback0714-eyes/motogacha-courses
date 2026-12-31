@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-30",
-  "updatedAt": "2026-12-30T18:44:51+09:00",
+  "version": "2026-12-31",
+  "updatedAt": "2026-12-31T18:45:00+09:00",
   "items": [
     {
       "courseId": "changwon-machang-guisan",
@@ -169,6 +169,30 @@
       ],
       "blogFile": "notes/sns-riding-packages/2026-12-30-gyeongju-bomun-gampo-blog.md",
       "instaFile": "notes/sns-riding-packages/2026-12-30-gyeongju-bomun-gampo-insta.md"
+    },
+    {
+      "courseId": "jeju-gujwa-sumbi-coastal",
+      "issue": 8,
+      "date": "2026-12-31",
+      "title": "제주 구좌 숨비해안로 코스",
+      "region": "제주",
+      "status": "packaged",
+      "blogUrl": "",
+      "instaUrl": "",
+      "landmarks": [
+        {
+          "name": "만장굴",
+          "address": "제주특별자치도 제주시 구좌읍 만장굴길 182",
+          "note": "09:00~18:00(매표·입장 마감 17:00)·매월 첫째 수요일 휴무·입장료 성인 4,000원·청소년·군인·어린이 2,000원·주차 무료(대형 60·소형 75대). 유네스코 세계자연유산 '제주 화산섬과 용암동굴'·천연기념물 제98호, 2026-05-30 재개방, 제2입구~약 1km 공개 구간·7.6m 용암석주. 문의 064-710-7903"
+        },
+        {
+          "name": "별방진",
+          "address": "제주특별자치도 제주시 구좌읍 해맞이해안로 1708",
+          "note": "상시 개방·입장료 무료(야외 성곽 유적). 제주특별자치도 기념물 제24호, 1510년(중종 5) 축성·성 둘레 약 950m. 지번 하도리 3354. 문의 064-710-6704"
+        }
+      ],
+      "blogFile": "notes/sns-riding-packages/2026-12-31-jeju-gujwa-sumbi-coastal-blog.md",
+      "instaFile": "notes/sns-riding-packages/2026-12-31-jeju-gujwa-sumbi-coastal-insta.md"
     }
   ]
 }
