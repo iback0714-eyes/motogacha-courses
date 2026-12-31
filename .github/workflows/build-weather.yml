@@ -3,7 +3,7 @@ name: Build MotoGacha Weather JSON
 
 on:
   schedule:
-    - cron: "20 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
