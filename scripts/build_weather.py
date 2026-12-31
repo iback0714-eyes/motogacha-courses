@@ -5,10 +5,10 @@ data/courses.json 의 모든 코스(entry·exit 좌표)와 주요 도시 21곳(�
 - 좌표 → 기상청 격자(nx, ny) LCC(DFS) 변환, 격자당 1번만 호출(실패 시 최대 3회 시도).
   도시 격자가 코스 격자와 같으면 그 격자는 한 번만 호출한다.
 - 순차 요청 1개(MAX_WORKERS=1). 요청 간격 0.2초는 전역 rate limiter + Lock 기준으로 지킨다.
-- 요청 순서: data/weather.json 기존 값만 보고 '오래된순'으로 격자를 정렬한다
-  (기존 값이 없거나 오늘 이후 날짜가 없는 격자 → 그다음 오래된 예보 날짜 순, 빠진 날짜 많은 순).
-  같은 오래됨이면 도시 21곳(CITIES) 격자를 코스 격자보다 먼저 둔다(홈 날씨 카드가 도시 기준).
-  기존 값의 날짜만 쓰므로 weather.json 스키마는 그대로다.
+- 요청 순서: data/weather.json 최상위 updated 만 보고 격자를 정렬한다.
+  각 격자에 매핑되는 항목(도시·코스)의 updated 중 '없음' 또는 가장 오래된 값이 그 격자의 기준이다.
+  updated 없음 → 오래된 'yyyyMMdd HHmm' 순 → 같으면 도시 21곳(CITIES) 격자를 코스 격자보다 먼저
+  (홈 날씨 카드가 도시 기준) → 그래도 같으면 원래 순서.
 - 시간 예산 20분: 스크립트 시작(time.monotonic()) 후 TIME_BUDGET 초가 지나면 새 격자 요청을 중단하고 받은 데까지 저장한다.
   못 받은 코스·도시는 기존 data/weather.json 의 값을 그대로 유지하되, 오늘(KST) 이전 날짜는 제거한다.
 - 첫 바퀴에서 실패한 격자는 끝에 한 번 더 재시도한다(시간 예산 안에서만).
@@ -17,7 +17,9 @@ data/courses.json 의 모든 코스(entry·exit 좌표)와 주요 도시 21곳(�
 - 코스의 두 격자(entry/exit)는 '더 나쁜 쪽' 기준으로 합친다.
 - 도시는 격자 하나라 보정 없이 summarize_grid_day 결과를 그대로 쓴다.
 - 예보가 없는 날은 빼고, 날씨를 하나도 못 받은 코스·도시는 기존 값이 있으면 유지한다.
-- 출력: generatedAt, base(이번에 받은 격자 기준), source, courses, cities(도시별 name·lat·lon·days).
+- 출력: generatedAt, base(이번에 받은 격자 기준), source, courses, cities(도시별 name·lat·lon·days),
+  updated(항목별 마지막으로 새로 받아온 KMA 발표 시각 'yyyyMMdd HHmm', 코스id·'city:도시id' 키).
+  이번에 못 받아 기존 값을 유지한 항목은 updated 도 예전 값 그대로 둔다(없었으면 넣지 않는다).
 - 전체 실패(키 오류·모든 격자 실패 등)나 이번에 받은 코스가 0이면 기존 data/weather.json 을 그대로 두고 종료코드 1.
 - generatedAt 을 뺀 내용이 이전과 같으면 파일을 덮어쓰지 않고 종료.
 - 키는 환경변수 KMA_SERVICE_KEY(공공데이터포털 Decoding 키). 로그/예외에 키나 키가 든 URL 을 남기지 않는다.
@@ -34,7 +36,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date, datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -738,120 +740,96 @@ def course_grids(course: dict) -> list[tuple[int, int]]:
     return grids
 
 
-# ---------------- 요청 순서 (오래된순 → 동률이면 도시 먼저) ----------------
+# ---------------- 요청 순서 (updated 없음 → 오래된순 → 동률이면 도시 먼저) ----------------
 
-NEVER_FETCHED_AGE = 10 ** 6  # 기존 값이 없거나 오늘 이후 날짜가 하나도 없는 격자의 '오래됨' 값
+def _clean_updated(value: object) -> str | None:
+    """기존 weather.json updated 값 중 쓸 수 있는 'yyyyMMdd HHmm' 문자열만."""
+    if isinstance(value, str):
+        s = value.strip()
+        if s:
+            return s
+    return None
 
 
-def _valid_dates(days: object, today_str: str) -> list[str]:
-    """기존 weather.json 값(일별 목록)의 날짜 중 오늘(KST) 이후 날짜만."""
-    out: list[str] = []
-    if isinstance(days, list):
-        for d in days:
-            if isinstance(d, dict) and isinstance(d.get("date"), str) and d["date"] >= today_str:
-                out.append(d["date"])
+def grid_updated(
+    per_course: list[tuple[str, list[tuple[int, int]]]],
+    city_grids: list[tuple[str, str, float, float, tuple[int, int]]],
+    old_updated: dict,
+) -> dict[tuple[int, int], str | None]:
+    """
+    격자별 기준 updated: 그 격자에 매핑되는 항목(도시·코스)의 기존 updated 중
+    '없음' 또는 가장 오래된 값. 항목이 여럿이고 하나라도 updated 가 없으면 None(최우선).
+    """
+    vals: dict[tuple[int, int], list[str | None]] = {}
+    old = old_updated if isinstance(old_updated, dict) else {}
+    for cid, grids in per_course:
+        u = _clean_updated(old.get(cid))
+        for g in grids:
+            vals.setdefault(g, []).append(u)
+    for cid, _name, _lat, _lon, g in city_grids:
+        u = _clean_updated(old.get(f"city:{cid}"))
+        vals.setdefault(g, []).append(u)
+    out: dict[tuple[int, int], str | None] = {}
+    for g, us in vals.items():
+        out[g] = None if any(u is None for u in us) else min(us)  # type: ignore[type-var]
     return out
 
 
-def grid_ages(
-    per_course: list[tuple[str, list[tuple[int, int]]]],
-    city_grids: list[tuple[str, str, float, float, tuple[int, int]]],
-    old_courses: dict,
-    old_cities: dict,
-    dates: list[str],
-) -> dict[tuple[int, int], tuple[int, int]]:
-    """
-    격자별 오래됨 (age_days, missing_days) 을 기존 data/weather.json 의 코스·도시 값으로 계산한다.
-    별도 내부 필드를 저장하지 않고 기존 값의 날짜(오늘~+3일)만 본다.
-      - age_days: 기대한 마지막 예보 날짜(dates[-1])에서 기존 값의 마지막 날짜까지 지난 날 수.
-        0 이면 가장 최신(오늘~+3일 날짜를 다 채움). 오늘 이후 날짜가 없으면 NEVER_FETCHED_AGE.
-      - missing_days: 오늘~+3일 중 기존 값에 빠진 날짜 수.
-    한 격자에 코스·도시가 여럿 붙어 있으면 가장 오래된(age·missing 이 큰) 쪽을 쓴다.
-    (코스 값은 entry·exit 두 격자의 합쳐진 요약이라, 두 격자 모두 같은 값으로 본다.)
-    """
-    today_str = dates[0]
-    last_date = date.fromisoformat(dates[-1])
-    expected = set(dates)
-    ages: dict[tuple[int, int], tuple[int, int]] = {}
-
-    def apply(grids: list[tuple[int, int]], days: object) -> None:
-        valid = _valid_dates(days, today_str)
-        if not valid:
-            age, missing = NEVER_FETCHED_AGE, len(dates)
-        else:
-            latest = date.fromisoformat(max(valid))
-            age = max(0, (last_date - latest).days)
-            missing = len(expected - set(valid))
-        for g in grids:
-            prev = ages.get(g)
-            if prev is None or (age, missing) > prev:
-                ages[g] = (age, missing)
-
-    for cid, grids in per_course:
-        apply(grids, old_courses.get(cid))
-    for cid, _name, _lat, _lon, g in city_grids:
-        old_city = old_cities.get(cid)
-        apply([g], old_city.get("days") if isinstance(old_city, dict) else None)
-    return ages
-
-
-def order_grids_by_age(
+def order_grids_by_updated(
     all_grids: list[tuple[int, int]],
     per_course: list[tuple[str, list[tuple[int, int]]]],
     city_grids: list[tuple[str, str, float, float, tuple[int, int]]],
-    old_courses: dict,
-    old_cities: dict,
-    dates: list[str],
-) -> tuple[list[tuple[int, int]], dict[tuple[int, int], tuple[int, int]]]:
+    old_updated: dict,
+) -> tuple[list[tuple[int, int]], dict[tuple[int, int], str | None]]:
     """
-    격자 요청 순서: 오래된순(age·missing 큰 것 먼저) → 같은 오래됨이면 도시 21곳(CITIES) 격자 먼저
-    → 그래도 같으면 원래 순서(코스 순서, 그다음 새 도시 격자).
+    격자 요청 순서: updated 없음(최우선) → 'yyyyMMdd HHmm' 오름차순(오래된 시각 먼저)
+    → 0(도시 격자) / 1(코스 격자) → 원래 순서(코스 순서, 그다음 새 도시 격자).
     """
-    ages = grid_ages(per_course, city_grids, old_courses, old_cities, dates)
+    upd = grid_updated(per_course, city_grids, old_updated)
     city_set = {latlon_to_grid(lat, lon) for _cid, _name, lat, lon in CITIES}
 
-    def key(item: tuple[int, tuple[int, int]]) -> tuple[int, int, int, int]:
+    def key(item: tuple[int, tuple[int, int]]) -> tuple[int, str, int, int]:
         idx, g = item
-        age, missing = ages.get(g, (NEVER_FETCHED_AGE, len(dates)))
-        return (-age, -missing, 0 if g in city_set else 1, idx)
+        u = upd.get(g)
+        return (0 if u is None else 1, u or "", 0 if g in city_set else 1, idx)
 
     ordered = [g for _idx, g in sorted(enumerate(all_grids), key=key)]
-    return ordered, ages
+    return ordered, upd
 
 
 def request_order_summary(
     ordered: list[tuple[int, int]],
-    ages: dict[tuple[int, int], tuple[int, int]],
+    upd: dict[tuple[int, int], str | None],
 ) -> str:
     """로그용 요청 순서 요약."""
     city_set = {latlon_to_grid(lat, lon) for _cid, _name, lat, lon in CITIES}
-    never = sum(1 for g in ordered if ages.get(g, (NEVER_FETCHED_AGE, 0))[0] >= NEVER_FETCHED_AGE)
-    late = sum(1 for g in ordered if 0 < ages.get(g, (0, 0))[0] < NEVER_FETCHED_AGE)
-    fresh = len(ordered) - never - late
+    never = sum(1 for g in ordered if upd.get(g) is None)
     city_n = sum(1 for g in ordered if g in city_set)
     head = ", ".join(f"({g[0]},{g[1]})" for g in ordered[:3])
     return (
-        f"요청 순서: 격자 {len(ordered)}개 오래된순 — 기존 값 없음 {never} · 1일 이상 오래됨 {late} · "
-        f"오늘 날짜 있음 {fresh}; 같은 오래됨이면 도시 격자 {city_n}개 먼저 (앞 3곳: {head})"
+        f"요청 순서: 격자 {len(ordered)}개 — updated 없음 {never} · 오래된순 "
+        f"(같은 updated면 도시 격자 {city_n}개 먼저); 앞 3곳: {head}"
     )
 
 
-def _load_old_weather() -> tuple[dict, dict]:
-    """기존 data/weather.json 의 courses·cities (없거나 깨졌으면 빈 dict)."""
+def _load_old_weather() -> tuple[dict, dict, dict]:
+    """기존 data/weather.json 의 courses·cities·updated (없거나 깨졌으면 빈 dict)."""
     if not OUT.exists():
-        return {}, {}
+        return {}, {}, {}
     try:
         with open(OUT, encoding="utf-8") as f:
             old = json.load(f)
     except Exception:  # noqa: BLE001
-        return {}, {}
+        return {}, {}, {}
     if not isinstance(old, dict):
-        return {}, {}
+        return {}, {}, {}
     old_courses = old.get("courses")
     old_cities = old.get("cities")
+    old_updated = old.get("updated")
     return (
         old_courses if isinstance(old_courses, dict) else {},
         old_cities if isinstance(old_cities, dict) else {},
+        old_updated if isinstance(old_updated, dict) else {},
     )
 
 
@@ -897,15 +875,15 @@ def build(now: datetime) -> tuple[dict, dict]:
             all_grids.append(g)
             new_city_grids += 1
 
-    old_courses, old_cities = _load_old_weather()
+    old_courses, old_cities, old_updated = _load_old_weather()
 
     today = now.astimezone(KST).date()
     today_str = today.isoformat()
     dates = [(today + timedelta(days=i)).isoformat() for i in range(FORECAST_DAYS)]
 
-    # 요청 순서: 기존 weather.json 값 기준 오래된순, 같은 오래됨이면 도시 격자 먼저
-    ordered_grids, grid_ages_map = order_grids_by_age(
-        all_grids, per_course, city_grids, old_courses, old_cities, dates
+    # 요청 순서: updated 없음 → 오래된순, 같으면 도시 격자 먼저
+    ordered_grids, grid_upd_map = order_grids_by_updated(
+        all_grids, per_course, city_grids, old_updated
     )
 
     bases = base_times(now)
@@ -915,7 +893,7 @@ def build(now: datetime) -> tuple[dict, dict]:
         f"코스 {len(per_course)}개, 도시 {len(city_grids)}곳(새 격자 {new_city_grids}개), "
         f"격자 {len(all_grids)}개 (순차 {MAX_WORKERS}, 시간 예산 {TIME_BUDGET:.0f}초)"
     )
-    log(request_order_summary(ordered_grids, grid_ages_map))
+    log(request_order_summary(ordered_grids, grid_upd_map))
 
     fetched = fetch_all_grids(ordered_grids, bases)
     grid_items: dict[tuple[int, int], list[dict]] = fetched["grid_items"]
@@ -924,6 +902,7 @@ def build(now: datetime) -> tuple[dict, dict]:
     skipped_grids: list[tuple[int, int]] = fetched["skipped"]
 
     out_courses: dict[str, list[dict]] = {}
+    out_updated: dict[str, str] = {}
     refreshed_courses = 0
     kept_course_ids: list[str] = []
     expired_courses = 0
@@ -941,12 +920,17 @@ def build(now: datetime) -> tuple[dict, dict]:
                     days_out.append(merge_day_summaries(day_parts))
         if days_out:
             out_courses[cid] = days_out
+            # 이번에 새로 받아온 발표 시각(여러 격자면 가장 최근)
+            out_updated[cid] = f"{max(grid_base[g] for g in ok_grids):%Y%m%d %H%M}"
             refreshed_courses += 1
             continue
-        # 못 받은 코스 → 기존 값 유지(오늘 이전 날짜 제거)
+        # 못 받은 코스 → 기존 값 유지(오늘 이전 날짜 제거). updated 도 예전 값 그대로(없으면 없음)
         kept_days = _recent_days(old_courses.get(cid), today_str)
         if kept_days:
             out_courses[cid] = kept_days
+            prev_u = _clean_updated(old_updated.get(cid))
+            if prev_u is not None:
+                out_updated[cid] = prev_u
             kept_course_ids.append(cid)
         elif cid in old_courses:
             expired_courses += 1
@@ -970,15 +954,19 @@ def build(now: datetime) -> tuple[dict, dict]:
                 "lon": lon,
                 "days": days_out,
             }
+            out_updated[f"city:{cid}"] = f"{grid_base[g]:%Y%m%d %H%M}"
             refreshed_cities += 1
             continue
-        # 못 받은 도시 → 기존 값 유지(오늘 이전 날짜 제거)
+        # 못 받은 도시 → 기존 값 유지(오늘 이전 날짜 제거). updated 도 예전 값 그대로(없으면 없음)
         old_city = old_cities.get(cid)
         kept_days = _recent_days(old_city.get("days") if isinstance(old_city, dict) else None, today_str)
         if kept_days and isinstance(old_city, dict):
             kept_city = dict(old_city)
             kept_city["days"] = kept_days
             out_cities[cid] = kept_city
+            prev_u = _clean_updated(old_updated.get(f"city:{cid}"))
+            if prev_u is not None:
+                out_updated[f"city:{cid}"] = prev_u
             kept_city_ids.append(cid)
         elif cid in old_cities:
             expired_cities += 1
@@ -992,6 +980,7 @@ def build(now: datetime) -> tuple[dict, dict]:
         "source": SOURCE,
         "courses": out_courses,
         "cities": out_cities,
+        "updated": out_updated,
     }
     stats = {
         "grids": len(all_grids),
@@ -1062,7 +1051,7 @@ def main() -> int:
         log("오류: 날씨를 받은 코스가 없습니다. 기존 data/weather.json 을 유지합니다.")
         return 1
 
-    BODY_KEYS = ("base", "source", "courses", "cities")
+    BODY_KEYS = ("base", "source", "courses", "cities", "updated")
     new_body = {k: payload[k] for k in BODY_KEYS}
     if OUT.exists():
         try:
