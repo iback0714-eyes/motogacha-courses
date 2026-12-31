@@ -4,11 +4,16 @@ data/courses.json 의 모든 코스(entry·exit 좌표)와 주요 도시 21곳(�
 
 - 좌표 → 기상청 격자(nx, ny) LCC(DFS) 변환, 격자당 1번만 호출(실패 시 최대 3회 시도).
   도시 격자가 코스 격자와 같으면 그 격자는 한 번만 호출한다.
-- 동시 요청 3개(ThreadPoolExecutor). 요청 간격 0.2초는 전체(전역 rate limiter + Lock) 기준으로 지킨다.
+- 순차 요청 1개(MAX_WORKERS=1). 요청 간격 0.2초는 전역 rate limiter + Lock 기준으로 지킨다.
+- 요청 순서: data/weather.json 기존 값만 보고 '오래된순'으로 격자를 정렬한다
+  (기존 값이 없거나 오늘 이후 날짜가 없는 격자 → 그다음 오래된 예보 날짜 순, 빠진 날짜 많은 순).
+  같은 오래됨이면 도시 21곳(CITIES) 격자를 코스 격자보다 먼저 둔다(홈 날씨 카드가 도시 기준).
+  기존 값의 날짜만 쓰므로 weather.json 스키마는 그대로다.
 - 시간 예산 20분: 스크립트 시작(time.monotonic()) 후 TIME_BUDGET 초가 지나면 새 격자 요청을 중단하고 받은 데까지 저장한다.
   못 받은 코스·도시는 기존 data/weather.json 의 값을 그대로 유지하되, 오늘(KST) 이전 날짜는 제거한다.
 - 첫 바퀴에서 실패한 격자는 끝에 한 번 더 재시도한다(시간 예산 안에서만).
-- 처음 격자 5곳이 연달아 실패하면(아직 하나도 못 받은 상태) 기상청 장애로 보고 즉시 중단(OutageError).
+- 요청 순서상 처음 격자 5곳이 연달아 실패하면(아직 하나도 못 받은 상태) 기상청 장애로 보고 즉시 중단(OutageError).
+  도시 격자가 앞에 오므로 처음 5곳이 도시 격자인 경우가 많다.
 - 코스의 두 격자(entry/exit)는 '더 나쁜 쪽' 기준으로 합친다.
 - 도시는 격자 하나라 보정 없이 summarize_grid_day 결과를 그대로 쓴다.
 - 예보가 없는 날은 빼고, 날씨를 하나도 못 받은 코스·도시는 기존 값이 있으면 유지한다.
@@ -29,7 +34,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -45,7 +50,7 @@ MAX_TRIES = 3  # 실패 시 재시도 포함 최대 시도 횟수
 TIMEOUT = 20
 OUTAGE_GRIDS = 5  # 처음부터 연달아 이만큼 격자가 실패하면 기상청 장애로 보고 바로 중단
 TIME_BUDGET = 20 * 60  # 스크립트 시작 후 이 초가 지나면 새 격자 요청을 중단하고 받은 데까지 저장
-MAX_WORKERS = 3  # 동시 요청 수 (요청 간격 0.2초는 전역 기준으로 유지)
+MAX_WORKERS = 1  # 동시 요청 수 — 1 = 순차 실행 (요청 간격 0.2초는 전역 기준으로 유지)
 MIN_CALL_BUDGET = 1.0  # 남은 시간이 이보다 적으면 새 호출을 하지 않는다
 SOURCE = "기상청 단기예보"
 
@@ -733,6 +738,104 @@ def course_grids(course: dict) -> list[tuple[int, int]]:
     return grids
 
 
+# ---------------- 요청 순서 (오래된순 → 동률이면 도시 먼저) ----------------
+
+NEVER_FETCHED_AGE = 10 ** 6  # 기존 값이 없거나 오늘 이후 날짜가 하나도 없는 격자의 '오래됨' 값
+
+
+def _valid_dates(days: object, today_str: str) -> list[str]:
+    """기존 weather.json 값(일별 목록)의 날짜 중 오늘(KST) 이후 날짜만."""
+    out: list[str] = []
+    if isinstance(days, list):
+        for d in days:
+            if isinstance(d, dict) and isinstance(d.get("date"), str) and d["date"] >= today_str:
+                out.append(d["date"])
+    return out
+
+
+def grid_ages(
+    per_course: list[tuple[str, list[tuple[int, int]]]],
+    city_grids: list[tuple[str, str, float, float, tuple[int, int]]],
+    old_courses: dict,
+    old_cities: dict,
+    dates: list[str],
+) -> dict[tuple[int, int], tuple[int, int]]:
+    """
+    격자별 오래됨 (age_days, missing_days) 을 기존 data/weather.json 의 코스·도시 값으로 계산한다.
+    별도 내부 필드를 저장하지 않고 기존 값의 날짜(오늘~+3일)만 본다.
+      - age_days: 기대한 마지막 예보 날짜(dates[-1])에서 기존 값의 마지막 날짜까지 지난 날 수.
+        0 이면 가장 최신(오늘~+3일 날짜를 다 채움). 오늘 이후 날짜가 없으면 NEVER_FETCHED_AGE.
+      - missing_days: 오늘~+3일 중 기존 값에 빠진 날짜 수.
+    한 격자에 코스·도시가 여럿 붙어 있으면 가장 오래된(age·missing 이 큰) 쪽을 쓴다.
+    (코스 값은 entry·exit 두 격자의 합쳐진 요약이라, 두 격자 모두 같은 값으로 본다.)
+    """
+    today_str = dates[0]
+    last_date = date.fromisoformat(dates[-1])
+    expected = set(dates)
+    ages: dict[tuple[int, int], tuple[int, int]] = {}
+
+    def apply(grids: list[tuple[int, int]], days: object) -> None:
+        valid = _valid_dates(days, today_str)
+        if not valid:
+            age, missing = NEVER_FETCHED_AGE, len(dates)
+        else:
+            latest = date.fromisoformat(max(valid))
+            age = max(0, (last_date - latest).days)
+            missing = len(expected - set(valid))
+        for g in grids:
+            prev = ages.get(g)
+            if prev is None or (age, missing) > prev:
+                ages[g] = (age, missing)
+
+    for cid, grids in per_course:
+        apply(grids, old_courses.get(cid))
+    for cid, _name, _lat, _lon, g in city_grids:
+        old_city = old_cities.get(cid)
+        apply([g], old_city.get("days") if isinstance(old_city, dict) else None)
+    return ages
+
+
+def order_grids_by_age(
+    all_grids: list[tuple[int, int]],
+    per_course: list[tuple[str, list[tuple[int, int]]]],
+    city_grids: list[tuple[str, str, float, float, tuple[int, int]]],
+    old_courses: dict,
+    old_cities: dict,
+    dates: list[str],
+) -> tuple[list[tuple[int, int]], dict[tuple[int, int], tuple[int, int]]]:
+    """
+    격자 요청 순서: 오래된순(age·missing 큰 것 먼저) → 같은 오래됨이면 도시 21곳(CITIES) 격자 먼저
+    → 그래도 같으면 원래 순서(코스 순서, 그다음 새 도시 격자).
+    """
+    ages = grid_ages(per_course, city_grids, old_courses, old_cities, dates)
+    city_set = {latlon_to_grid(lat, lon) for _cid, _name, lat, lon in CITIES}
+
+    def key(item: tuple[int, tuple[int, int]]) -> tuple[int, int, int, int]:
+        idx, g = item
+        age, missing = ages.get(g, (NEVER_FETCHED_AGE, len(dates)))
+        return (-age, -missing, 0 if g in city_set else 1, idx)
+
+    ordered = [g for _idx, g in sorted(enumerate(all_grids), key=key)]
+    return ordered, ages
+
+
+def request_order_summary(
+    ordered: list[tuple[int, int]],
+    ages: dict[tuple[int, int], tuple[int, int]],
+) -> str:
+    """로그용 요청 순서 요약."""
+    city_set = {latlon_to_grid(lat, lon) for _cid, _name, lat, lon in CITIES}
+    never = sum(1 for g in ordered if ages.get(g, (NEVER_FETCHED_AGE, 0))[0] >= NEVER_FETCHED_AGE)
+    late = sum(1 for g in ordered if 0 < ages.get(g, (0, 0))[0] < NEVER_FETCHED_AGE)
+    fresh = len(ordered) - never - late
+    city_n = sum(1 for g in ordered if g in city_set)
+    head = ", ".join(f"({g[0]},{g[1]})" for g in ordered[:3])
+    return (
+        f"요청 순서: 격자 {len(ordered)}개 오래된순 — 기존 값 없음 {never} · 1일 이상 오래됨 {late} · "
+        f"오늘 날짜 있음 {fresh}; 같은 오래됨이면 도시 격자 {city_n}개 먼저 (앞 3곳: {head})"
+    )
+
+
 def _load_old_weather() -> tuple[dict, dict]:
     """기존 data/weather.json 의 courses·cities (없거나 깨졌으면 빈 dict)."""
     if not OUT.exists():
@@ -796,23 +899,29 @@ def build(now: datetime) -> tuple[dict, dict]:
 
     old_courses, old_cities = _load_old_weather()
 
+    today = now.astimezone(KST).date()
+    today_str = today.isoformat()
+    dates = [(today + timedelta(days=i)).isoformat() for i in range(FORECAST_DAYS)]
+
+    # 요청 순서: 기존 weather.json 값 기준 오래된순, 같은 오래됨이면 도시 격자 먼저
+    ordered_grids, grid_ages_map = order_grids_by_age(
+        all_grids, per_course, city_grids, old_courses, old_cities, dates
+    )
+
     bases = base_times(now)
     log(f"기준 시각(KST): {now.astimezone(KST).isoformat(timespec='seconds')}")
     log(f"발표 시각: 최신 {bases[0]:%Y%m%d %H%M} / 이전 {bases[1]:%Y%m%d %H%M}")
     log(
         f"코스 {len(per_course)}개, 도시 {len(city_grids)}곳(새 격자 {new_city_grids}개), "
-        f"격자 {len(all_grids)}개 (동시 {MAX_WORKERS}, 시간 예산 {TIME_BUDGET:.0f}초)"
+        f"격자 {len(all_grids)}개 (순차 {MAX_WORKERS}, 시간 예산 {TIME_BUDGET:.0f}초)"
     )
+    log(request_order_summary(ordered_grids, grid_ages_map))
 
-    fetched = fetch_all_grids(all_grids, bases)
+    fetched = fetch_all_grids(ordered_grids, bases)
     grid_items: dict[tuple[int, int], list[dict]] = fetched["grid_items"]
     grid_base: dict[tuple[int, int], datetime] = fetched["grid_base"]
     failed_grids: list[tuple[int, int]] = fetched["failed"]
     skipped_grids: list[tuple[int, int]] = fetched["skipped"]
-
-    today = now.astimezone(KST).date()
-    today_str = today.isoformat()
-    dates = [(today + timedelta(days=i)).isoformat() for i in range(FORECAST_DAYS)]
 
     out_courses: dict[str, list[dict]] = {}
     refreshed_courses = 0
