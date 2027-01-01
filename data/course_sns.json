@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-31",
-  "updatedAt": "2026-12-31T18:45:00+09:00",
+  "version": "2027-01-01",
+  "updatedAt": "2027-01-01T18:45:00+09:00",
   "items": [
     {
       "courseId": "changwon-machang-guisan",
@@ -193,6 +193,30 @@
       ],
       "blogFile": "notes/sns-riding-packages/2026-12-31-jeju-gujwa-sumbi-coastal-blog.md",
       "instaFile": "notes/sns-riding-packages/2026-12-31-jeju-gujwa-sumbi-coastal-insta.md"
+    },
+    {
+      "courseId": "taean-anmyeondo-coastal",
+      "issue": 9,
+      "date": "2027-01-01",
+      "title": "태안 안면도 해안 코스",
+      "region": "충남",
+      "status": "packaged",
+      "blogUrl": "",
+      "instaUrl": "",
+      "landmarks": [
+        {
+          "name": "할미할아비바위",
+          "address": "충남 태안군 안면읍 송림길 123-1",
+          "note": "상시 개방·연중무휴·입장료 무료·주차 가능. 서해 3대 낙조 명소, 꽃지해변 북쪽. 꽃지해수욕장에서 직선 약 0.4km. 문의 041-670-2114"
+        },
+        {
+          "name": "안면도자연휴양림",
+          "address": "충남 태안군 안면읍 안면대로 3195-6",
+          "note": "동절기(11~2월) 09:00~17:00(입장 마감 16:00)·매월 첫째 수요일 휴관(공휴일이면 다음 날)·입장료 일반 1,500원·청소년·군인 1,300원·어린이 700원·주차 소·중형 3,000원. 안면송 430ha·안면도수목원 42ha. 문의 041-674-5019"
+        }
+      ],
+      "blogFile": "notes/sns-riding-packages/2027-01-01-taean-anmyeondo-coastal-blog.md",
+      "instaFile": "notes/sns-riding-packages/2027-01-01-taean-anmyeondo-coastal-insta.md"
     }
   ]
 }
