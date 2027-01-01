@@ -1,9 +1,7 @@
-# hourly weather build
+# 토리가 3시간마다(02:20~23:20) workflow_dispatch로 실행 — GitHub schedule은 불안정해서 뺌
 name: Build MotoGacha Weather JSON
 
 on:
-  schedule:
-    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -37,8 +35,12 @@ jobs:
             git add data/weather.json
             BASE=$(python3 -c "import json; print(json.load(open('data/weather.json', encoding='utf-8'))['base'])")
             git commit -m "weather: ${BASE}"
-            git pull --rebase origin main
-            git push
+            if git pull --rebase origin main; then
+              git push
+            else
+              git rebase --abort
+              echo "다른 실행이 먼저 weather.json을 저장함 — 이번 결과는 건너뜀"
+            fi
           else
             echo "weather.json 변경 없음"
           fi
